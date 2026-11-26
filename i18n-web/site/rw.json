@@ -555,8 +555,8 @@
       "text": "Ushobora kureba nta konti. Porogaramu ikora umwirondoro wa Radar utazwi kuri telefoni yawe, kandi konti ya imeli ni ubushake."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Niwemera aho uri, porogaramu iharukoresha gusa igihe uyikoresha: gutondeka ahantu ho gufatira hafi, kumenya umujyi wawe, no kugenzura ko uri aho hantu igihe wohereza raporo y'ako kanya. Ntitubika aho uri hamwe na raporo zawe."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Niwemera aho uri, porogaramu iharukoresha gusa igihe uyikoresha: gutondeka ahantu ho gufatira hafi, kumenya umujyi wawe, no kugenzura ko uri aho hantu igihe wohereza raporo y'ako kanya. Ntitubika aho uri hamwe na raporo zawe. Hamwe na raporo z'igihe cyo gutegereza z'ako kanya, tubika kandi uko aho telefoni yawe yerekanye hari hanoze (nk'urugero) kandi, kuri Android, niba telefoni yawe yarahagaragaje nk'ahantu h'impimbano. Ibi ntibigaragaza aho wari uri."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

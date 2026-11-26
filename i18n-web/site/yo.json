@@ -555,8 +555,8 @@
       "text": "O lè wo àpù láìsí àkọọ́lẹ̀. Àpù náà ń ṣẹ̀dá profaili Radar aláìlórúkọ fún fóònù rẹ, àkọọ́lẹ̀ í-meèlì sì jẹ́ àṣàyàn."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Tí o bá gba ààyè ipò, àpù náà ń lò ó nìkan nígbà tí o bá ń lò ó: láti to àwọn ibi gbígbé tó wà nítòsí, láti mọ ìlú rẹ, àti láti ṣàyẹ̀wò pé o wà níbi náà nígbà tí o bá ń fi ìjábọ̀ àsìkò-gidi ránṣẹ́. A kì í tọ́jú ipò rẹ pẹ̀lú àwọn ìjábọ̀ rẹ."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Tí o bá gba ààyè ipò, àpù náà ń lò ó nìkan nígbà tí o bá ń lò ó: láti to àwọn ibi gbígbé tó wà nítòsí, láti mọ ìlú rẹ, àti láti ṣàyẹ̀wò pé o wà níbi náà nígbà tí o bá ń fi ìjábọ̀ àsìkò-gidi ránṣẹ́. A kì í tọ́jú ipò rẹ pẹ̀lú àwọn ìjábọ̀ rẹ. Pẹ̀lú àwọn ìjábọ̀ àkókò ìdúró àsìkò-gidi, a tún ń tọ́jú bí ipò fóònù rẹ ṣe péye tó (gẹ́gẹ́ bí ìwọ̀n) àti, lórí Android, bóyá fóònù rẹ sàmì sí i gẹ́gẹ́ bí ipò àfarawé. Ìwọ̀nyí kò fi ibi tí o wà hàn."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

@@ -555,8 +555,8 @@
       "text": "ගිණුමක් නොමැතිව බ්‍රවුස් කළ හැක. යෙදුම ඔබේ දුරකථනය සඳහා නිර්නාමික Radar පැතිකඩක් සාදයි; ඊමේල් ගිණුම අත්‍යවශ්‍ය නොවේ."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "ඔබ ස්ථානයට අවසර දෙන්නේ නම්, යෙදුම එය භාවිත කරන්නේ භාවිතයේදී පමණි: අසල ඇති ලබා ගැනීමේ ස්ථාන පෙළගැස්වීමට, ඔබේ නගරය හඳුනා ගැනීමට, සහ සජීවී වාර්තාවක් යවන විට ඔබ ස්ථානයේ සිටින බව පරීක්ෂා කිරීමට. ඔබේ ස්ථානය වාර්තා සමඟ අප සුරකින්නේ නැත."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "ඔබ ස්ථානයට අවසර දෙන්නේ නම්, යෙදුම එය භාවිත කරන්නේ භාවිතයේදී පමණි: අසල ඇති ලබා ගැනීමේ ස්ථාන පෙළගැස්වීමට, ඔබේ නගරය හඳුනා ගැනීමට, සහ සජීවී වාර්තාවක් යවන විට ඔබ ස්ථානයේ සිටින බව පරීක්ෂා කිරීමට. ඔබේ ස්ථානය වාර්තා සමඟ අප සුරකින්නේ නැත. සජීවී රැඳී සිටීමේ වාර්තා සමඟ, ඔබේ දුරකථනයේ ස්ථානය කොතරම් නිවැරදි වූයේද (පරාසයක් ලෙස) සහ Android හි ඔබේ දුරකථනය එය අනුකරණය කළ ස්ථානයක් ලෙස සලකුණු කළේද යන්නද අපි සුරකිමු. මේවායින් ඔබ සිටි තැන නොපෙන්වයි."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

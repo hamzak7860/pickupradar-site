@@ -555,8 +555,8 @@
       "text": "Makabrowse ka bisan walay account. Maghimo ang app og anonymous nga Radar profile para sa imong phone, ug opsyonal ang email account."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Kon tugotan nimo ang lokasyon, gamiton lang kini sa app samtang gigamit nimo kini: aron ihan-ay ang duol nga mga pickup spot, mailhan ang imong siyudad, ug masusi nga naa ka sa venue kon magpadala og live nga report. Dili namo i-save ang imong lokasyon uban sa imong mga report."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Kon tugotan nimo ang lokasyon, gamiton lang kini sa app samtang gigamit nimo kini: aron ihan-ay ang duol nga mga pickup spot, mailhan ang imong siyudad, ug masusi nga naa ka sa venue kon magpadala og live nga report. Dili namo i-save ang imong lokasyon uban sa imong mga report. Uban sa live nga mga report sa paghulat, among i-save usab kon unsa ka tukma ang lokasyon sa imong telepono (isip usa ka range) ug, sa Android, kon gimarkahan ba kini sa imong telepono nga simulated. Kini wala magpakita kon asa ka."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

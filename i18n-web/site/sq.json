@@ -555,8 +555,8 @@
       "text": "Mund të shfletoni pa llogari. Aplikacioni krijon një profil anonim Radar për telefonin tuaj, dhe llogaria me email është opsionale."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Nëse lejoni vendndodhjen, aplikacioni e përdor vetëm gjatë përdorimit: për të renditur pikat e marrjes aty pranë, për të gjetur qytetin tuaj dhe për të kontrolluar që jeni në lokal kur dërgoni një raport të drejtpërdrejtë. Nuk e ruajmë vendndodhjen tuaj bashkë me raportet."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Nëse lejoni vendndodhjen, aplikacioni e përdor vetëm gjatë përdorimit: për të renditur pikat e marrjes aty pranë, për të gjetur qytetin tuaj dhe për të kontrolluar që jeni në lokal kur dërgoni një raport të drejtpërdrejtë. Nuk e ruajmë vendndodhjen tuaj bashkë me raportet. Bashkë me raportet e pritjes në kohë reale ruajmë gjithashtu sa e saktë ishte vendndodhja e telefonit tuaj (si interval) dhe, në Android, nëse telefoni e shënoi atë si të simuluar. Këto nuk tregojnë se ku ishit."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

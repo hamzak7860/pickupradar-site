@@ -555,8 +555,8 @@
       "text": "Tu dikarî bê hesab bigerî. Sepan ji bo telefona te profîleke Radar a bênav çêdike, û hesabê e-nameyê vebijarkî ye."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Heke tu destûra cihê bidî, sepan wê tenê dema bikaranînê bikar tîne: ji bo rêzkirina cihên wergirtinê yên nêzîk, naskirina bajarê te û kontrolkirina ku tu li cih î dema raporeke zindî dişînî. Em cihê te bi raporên te re tomar nakin."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Heke tu destûra cihê bidî, sepan wê tenê dema bikaranînê bikar tîne: ji bo rêzkirina cihên wergirtinê yên nêzîk, naskirina bajarê te û kontrolkirina ku tu li cih î dema raporeke zindî dişînî. Em cihê te bi raporên te re tomar nakin. Bi raporên dema bendemayînê yên zindî re, em her wiha tomar dikin ka cihê telefona te çiqas rast bû (wek navberek) û, li ser Android, ka telefona te ew wek cihê sexte nîşan kiribû an na. Ev nîşan nadin ku tu li ku bûyî."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

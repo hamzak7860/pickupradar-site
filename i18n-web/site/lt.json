@@ -555,8 +555,8 @@
       "text": "Galite naršyti be paskyros. Programėlė sukuria anoniminį Radar profilį jūsų telefonui, o el. pašto paskyra neprivaloma."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Jei leisite naudoti vietą, programėlė ją naudoja tik kol ja naudojatės: kad surikiuotų netoliese esančias atsiėmimo vietas, nustatytų jūsų miestą ir patikrintų, ar esate vietoje, kai siunčiate tiesioginį pranešimą. Jūsų vietos kartu su pranešimais nesaugome."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Jei leisite naudoti vietą, programėlė ją naudoja tik kol ja naudojatės: kad surikiuotų netoliese esančias atsiėmimo vietas, nustatytų jūsų miestą ir patikrintų, ar esate vietoje, kai siunčiate tiesioginį pranešimą. Jūsų vietos kartu su pranešimais nesaugome. Kartu su tiesioginiais laukimo pranešimais taip pat saugome, kiek tiksli buvo jūsų telefono vieta (kaip intervalą), ir „Android“ įrenginiuose – ar telefonas ją pažymėjo kaip imituotą. Šie duomenys nerodo, kur buvote."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

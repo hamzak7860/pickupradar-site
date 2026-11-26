@@ -555,8 +555,8 @@
       "text": "تاسو پرته له حساب څخه کتنه کولی شئ. اپلیکیشن ستاسو د ټیلیفون لپاره یو بې نومه Radar پروفایل جوړوي، او د برېښنالیک حساب اختیاري دی."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "که تاسو د ځای اجازه ورکړئ، اپلیکیشن یې یوازې د کارونې پر مهال کاروي: د نږدې اخیستو ځایونو ترتیبولو، ستاسو د ښار پېژندلو، او د ژوندي راپور لېږلو پر مهال دا معلومولو لپاره چې تاسو په ځای کې یاست. موږ ستاسو ځای له راپورونو سره نه خوندي کوو."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "که تاسو د ځای اجازه ورکړئ، اپلیکیشن یې یوازې د کارونې پر مهال کاروي: د نږدې اخیستو ځایونو ترتیبولو، ستاسو د ښار پېژندلو، او د ژوندي راپور لېږلو پر مهال دا معلومولو لپاره چې تاسو په ځای کې یاست. موږ ستاسو ځای له راپورونو سره نه خوندي کوو. د انتظار د ژوندیو راپورونو سره موږ دا هم خوندي کوو چې ستاسو د تلیفون ځای څومره دقیق و (د یوې اندازې په توګه) او، په Android کې، ایا ستاسو تلیفون هغه جعلي ځای په توګه نښه کړی و. دا نه ښيي چې تاسو چېرته وئ."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

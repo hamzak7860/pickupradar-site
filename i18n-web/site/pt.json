@@ -555,8 +555,8 @@
       "text": "Você pode navegar sem criar uma conta. O app cria um perfil Radar anônimo para o seu telefone, e a conta com e-mail é opcional."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Se você permitir a localização, o app a usa enquanto você o está usando: para ordenar os pontos de retirada próximos, detectar sua cidade e verificar que você está no local quando envia um relato ao vivo. Não salvamos sua localização com seus relatos."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Se você permitir a localização, o app a usa enquanto você o está usando: para ordenar os pontos de retirada próximos, detectar sua cidade e verificar que você está no local quando envia um relato ao vivo. Não salvamos sua localização com seus relatos. Com os relatos de espera ao vivo, também salvamos a precisão da localização do seu telefone (como uma faixa) e, no Android, se o telefone a marcou como simulada. Essas informações não mostram onde você estava."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

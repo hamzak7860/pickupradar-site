@@ -555,8 +555,8 @@
       "text": "Unogona kutarisa usina akaundi. App inogadzira purofira yeRadar isina zita yefoni yako, uye akaundi yeemail ndeyekuzvisarudzira."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Kana ukabvumira nzvimbo, app inoishandisa chete paunenge uchiishandisa: kuronga nzvimbo dzekutora dziri pedyo, kuziva guta rako, uye kuona kuti uri panzvimbo paunotumira shumo yepanguva iyoyo. Hatichengete nzvimbo yako pamwe neshumo dzako."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Kana ukabvumira nzvimbo, app inoishandisa chete paunenge uchiishandisa: kuronga nzvimbo dzekutora dziri pedyo, kuziva guta rako, uye kuona kuti uri panzvimbo paunotumira shumo yepanguva iyoyo. Hatichengete nzvimbo yako pamwe neshumo dzako. Neshumo dzekumirira dzepanguva iyoyo, tinochengetawo kuti nzvimbo yefoni yako yakanga yakarurama sei (sechikamu) uye, paAndroid, kana foni yako yakaiisa mucherechedzo senzvimbo yekunyepedzera. Izvi hazviratidze kwawanga uri."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

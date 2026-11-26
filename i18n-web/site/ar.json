@@ -555,8 +555,8 @@
       "text": "يمكنك التصفح دون إنشاء حساب. ينشئ التطبيق ملف Radar مجهول الهوية لهاتفك، والحساب بالبريد الإلكتروني اختياري."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "إذا سمحت بالوصول إلى الموقع، يستخدمه التطبيق أثناء استخدامك له فقط: لترتيب نقاط الاستلام القريبة، ومعرفة مدينتك، والتحقق من وجودك في المحل عند إرسال بلاغ مباشر. لا نحفظ موقعك مع بلاغاتك."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "إذا سمحت بالوصول إلى الموقع، يستخدمه التطبيق أثناء استخدامك له فقط: لترتيب نقاط الاستلام القريبة، ومعرفة مدينتك، والتحقق من وجودك في المحل عند إرسال بلاغ مباشر. لا نحفظ موقعك مع بلاغاتك. ومع بلاغات الانتظار المباشرة نحفظ أيضًا مدى دقة موقع هاتفك (كنطاق تقريبي)، وعلى أجهزة Android ما إذا كان هاتفك قد وسم الموقع بأنه مُحاكى. ولا تُظهر هذه المعلومات مكان وجودك."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

@@ -555,8 +555,8 @@
       "text": "不需要帳戶也能瀏覽。App 會為你的手機建立匿名 Radar 個人檔案，電子郵件帳戶為選用。"
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "若你允許位置存取，App 只會在使用期間使用位置：用來排序附近的取餐點、判斷你所在的城市，以及在你傳送即時回報時確認你在店家現場。我們不會將你的位置與回報一起儲存。"
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "若你允許位置存取，App 只會在使用期間使用位置：用來排序附近的取餐點、判斷你所在的城市，以及在你傳送即時回報時確認你在店家現場。我們不會將你的位置與回報一起儲存。對於即時等候回報，我們也會儲存手機定位的精確度（以範圍表示），以及在 Android 上手機是否將該位置標記為模擬位置。這些資訊無法顯示你當時所在的位置。"
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
