@@ -555,8 +555,8 @@
       "text": "계정 없이도 둘러볼 수 있습니다. 앱은 휴대폰에 익명 Radar 프로필을 만들며, 이메일 계정은 선택 사항입니다."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "위치 권한을 허용하면 앱은 사용 중에만 위치를 이용합니다. 주변 픽업 장소 정렬, 도시 확인, 실시간 신고를 보낼 때 매장에 있는지 확인하기 위해서입니다. 위치는 신고와 함께 저장하지 않습니다."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "위치 권한을 허용하면 앱은 사용 중에만 위치를 이용합니다. 주변 픽업 장소 정렬, 도시 확인, 실시간 신고를 보낼 때 매장에 있는지 확인하기 위해서입니다. 위치는 신고와 함께 저장하지 않습니다. 실시간 대기 신고에는 휴대폰 위치의 정확도(범위로 표시)와, Android의 경우 휴대폰이 위치를 모의 위치로 표시했는지 여부도 함께 저장합니다. 이 정보로는 어디에 있었는지 알 수 없습니다."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

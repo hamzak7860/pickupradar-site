@@ -555,8 +555,8 @@
       "text": "Hesap olmadan gezinebilirsiniz. Uygulama telefonunuz için anonim bir Radar profili oluşturur; e-posta hesabı isteğe bağlıdır."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Konum iznini verirseniz uygulama konumu yalnızca kullanım sırasında kullanır: yakındaki teslim alma noktalarını sıralamak, şehrinizi belirlemek ve canlı bildirim gönderirken mekânda olduğunuzu kontrol etmek için. Konumunuzu bildirimlerinizle birlikte kaydetmeyiz."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Konum iznini verirseniz uygulama konumu yalnızca kullanım sırasında kullanır: yakındaki teslim alma noktalarını sıralamak, şehrinizi belirlemek ve canlı bildirim gönderirken mekânda olduğunuzu kontrol etmek için. Konumunuzu bildirimlerinizle birlikte kaydetmeyiz. Canlı bekleme bildirimleriyle birlikte telefonunuzun konumunun ne kadar doğru olduğunu (bir aralık olarak) ve Android'de telefonunuzun konumu simüle edilmiş olarak işaretleyip işaretlemediğini de kaydederiz. Bunlar nerede olduğunuzu göstermez."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

@@ -555,8 +555,8 @@
       "text": "तपाईं खाताबिना ब्राउज गर्न सक्नुहुन्छ। एपले तपाईंको फोनका लागि बेनामी Radar प्रोफाइल बनाउँछ, र इमेल खाता ऐच्छिक हो।"
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "यदि तपाईं लोकेसनको अनुमति दिनुहुन्छ भने, एपले यसलाई प्रयोग गर्दा मात्र चलाउँछ: नजिकका पिकअप ठाउँहरू क्रमबद्ध गर्न, तपाईंको सहर पत्ता लगाउन र लाइभ रिपोर्ट पठाउँदा तपाईं ठाउँमै हुनुहुन्छ भनी जाँच गर्न। हामी तपाईंको लोकेसन रिपोर्टहरूसँग सेभ गर्दैनौँ।"
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "यदि तपाईं लोकेसनको अनुमति दिनुहुन्छ भने, एपले यसलाई प्रयोग गर्दा मात्र चलाउँछ: नजिकका पिकअप ठाउँहरू क्रमबद्ध गर्न, तपाईंको सहर पत्ता लगाउन र लाइभ रिपोर्ट पठाउँदा तपाईं ठाउँमै हुनुहुन्छ भनी जाँच गर्न। हामी तपाईंको लोकेसन रिपोर्टहरूसँग सेभ गर्दैनौँ। लाइभ प्रतीक्षा रिपोर्टहरूसँग हामी तपाईंको फोनको लोकेसन कति सटीक थियो (एउटा दायराका रूपमा) र Android मा तपाईंको फोनले त्यसलाई सिमुलेटेड भनेर चिन्ह लगाएको थियो कि थिएन भन्ने पनि सेभ गर्छौँ। यिनले तपाईं कहाँ हुनुहुन्थ्यो भनेर देखाउँदैनन्।"
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

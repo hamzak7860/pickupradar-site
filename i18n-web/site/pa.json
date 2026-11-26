@@ -555,8 +555,8 @@
       "text": "ਤੁਸੀਂ ਖਾਤੇ ਤੋਂ ਬਿਨਾਂ ਬ੍ਰਾਊਜ਼ ਕਰ ਸਕਦੇ ਹੋ। ਐਪ ਤੁਹਾਡੇ ਫ਼ੋਨ ਲਈ ਇੱਕ ਗੁਮਨਾਮ Radar ਪ੍ਰੋਫ਼ਾਈਲ ਬਣਾਉਂਦੀ ਹੈ, ਅਤੇ ਈਮੇਲ ਖਾਤਾ ਵਿਕਲਪਿਕ ਹੈ।"
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "ਜੇ ਤੁਸੀਂ ਟਿਕਾਣੇ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦੇ ਹੋ, ਤਾਂ ਐਪ ਇਸਨੂੰ ਸਿਰਫ਼ ਵਰਤੋਂ ਦੌਰਾਨ ਵਰਤਦੀ ਹੈ: ਨੇੜਲੇ ਪਿਕਅੱਪ ਪੁਆਇੰਟ ਤਰਤੀਬ ਦੇਣ, ਤੁਹਾਡਾ ਸ਼ਹਿਰ ਪਛਾਣਨ ਅਤੇ ਲਾਈਵ ਰਿਪੋਰਟ ਭੇਜਣ ਵੇਲੇ ਇਹ ਜਾਂਚਣ ਲਈ ਕਿ ਤੁਸੀਂ ਥਾਂ 'ਤੇ ਹੋ। ਅਸੀਂ ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਨਾਲ ਸੇਵ ਨਹੀਂ ਕਰਦੇ।"
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "ਜੇ ਤੁਸੀਂ ਟਿਕਾਣੇ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦੇ ਹੋ, ਤਾਂ ਐਪ ਇਸਨੂੰ ਸਿਰਫ਼ ਵਰਤੋਂ ਦੌਰਾਨ ਵਰਤਦੀ ਹੈ: ਨੇੜਲੇ ਪਿਕਅੱਪ ਪੁਆਇੰਟ ਤਰਤੀਬ ਦੇਣ, ਤੁਹਾਡਾ ਸ਼ਹਿਰ ਪਛਾਣਨ ਅਤੇ ਲਾਈਵ ਰਿਪੋਰਟ ਭੇਜਣ ਵੇਲੇ ਇਹ ਜਾਂਚਣ ਲਈ ਕਿ ਤੁਸੀਂ ਥਾਂ 'ਤੇ ਹੋ। ਅਸੀਂ ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਤੁਹਾਡੀਆਂ ਰਿਪੋਰਟਾਂ ਨਾਲ ਸੇਵ ਨਹੀਂ ਕਰਦੇ। ਲਾਈਵ ਉਡੀਕ ਰਿਪੋਰਟਾਂ ਨਾਲ ਅਸੀਂ ਇਹ ਵੀ ਸੇਵ ਕਰਦੇ ਹਾਂ ਕਿ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦਾ ਟਿਕਾਣਾ ਕਿੰਨਾ ਸਹੀ ਸੀ (ਇੱਕ ਰੇਂਜ ਵਜੋਂ) ਅਤੇ Android 'ਤੇ ਤੁਹਾਡੇ ਫ਼ੋਨ ਨੇ ਉਸਨੂੰ ਸਿਮੂਲੇਟਿਡ ਵਜੋਂ ਨਿਸ਼ਾਨਬੱਧ ਕੀਤਾ ਸੀ ਜਾਂ ਨਹੀਂ। ਇਹ ਨਹੀਂ ਦਿਖਾਉਂਦੇ ਕਿ ਤੁਸੀਂ ਕਿੱਥੇ ਸੀ।"
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

@@ -60,7 +60,7 @@
       </nav>
       <article class="w-doc">
         <h1 class="w-display w-display-page" data-site-i18n="legal.privacyPolicy">Privacy Policy</h1>
-        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-11-14">14 November 2026</time></div>
+        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-11-26">26 November 2026</time></div>
         <p class="w-legal-note" data-site-translated-only hidden data-site-i18n="privacy.notice">The summary and section headings are translated. The full privacy policy is in English, which is the official version.</p>
 
         <section>
@@ -68,7 +68,7 @@
         <ul>
         <li data-site-i18n="privacy.sum.what">PickupRadar helps delivery drivers see and report pickup wait times and venue problems.</li>
         <li data-site-i18n="privacy.sum.account">You can browse without creating an account. The app creates an anonymous Radar profile for your phone, and an email account is optional.</li>
-        <li data-site-i18n="privacy.sum.location">If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.</li>
+        <li data-site-i18n="privacy.sum.location">If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.</li>
         <li data-site-i18n="privacy.sum.saved">Your saved pickup points stay on your phone.</li>
         <li data-site-i18n="privacy.sum.noSale">We do not sell your personal information and the app contains no advertising or analytics trackers.</li>
         <li data-site-i18n="privacy.sum.delete">You can delete your Radar profile or account in the app, or ask us by email. See <a data-site-slot="link" href="delete-account.html" data-site-i18n="delete.h1">Delete your account or data</a>.</li>
@@ -102,6 +102,12 @@
         to our server with the report, the server checks the distance, and the coordinates are not saved in our database.</li>
         </ul>
         <p lang="en" dir="ltr">You can turn location off in your phone&rsquo;s settings. You can still browse, but live reporting needs location.</p>
+        <p lang="en" dir="ltr"><strong>Location checks saved with wait reports.</strong> When you send a live wait report, the app also sends how accurate your phone says
+        your location is and, on Android, whether your phone marks the location as coming from a mock-location app (an app that fakes your location).
+        We save only the accuracy as a range (within 20 m (65 ft), 20&ndash;50 m (65&ndash;165 ft), 50&ndash;100 m (165&ndash;330 ft) or more than
+        100 m (330 ft)) and, on Android, a yes or no for the mock-location check. We do not save your coordinates, and these checks do not show where
+        you were. We use them only to check report quality and to prevent false or abusive reports. They are not shown to other drivers and are kept
+        with the report (see <a href="#how-long-we-keep-information">How long we keep information</a>).</p>
         <p lang="en" dir="ltr"><strong>Reports you submit.</strong> When you report a wait, we store the venue, the wait range, whether you left early, whether the order
         started after you arrived, the delivery app you chose (optional), and when you observed and sent the report. We also store status reports
         (such as &ldquo;Closed now&rdquo; or &ldquo;Not receiving orders&rdquo;), driver tags, venue problem reports and any note you add, and
@@ -169,7 +175,7 @@
         <ul lang="en" dir="ltr">
         <li><strong>Legitimate interests</strong>: running a useful and reliable pickup-information service for drivers, keeping reports accurate
         (including using your location, if you have allowed the app to access it, to sort nearby pickup points, detect your city and check
-        that live reports are made at the venue), preventing abuse, running RadarPoints, the leaderboard, referrals and
+        that live reports are made at the venue, and the location checks saved with wait reports), preventing abuse, running RadarPoints, the leaderboard, referrals and
         in-app messages, and responding to support requests;</li>
         <li><strong>Providing the service you asked for</strong>: your optional email account;</li>
         <li><strong>Consent</strong>: city launch alerts, early-access emails and the optional email updates you choose on the early-access form. You can
@@ -215,7 +221,7 @@
         <li><strong>Radar profile, Radar name, RadarPoints, contribution history, device links, referral records and message read status</strong>:
         until you delete your Radar profile or account.</li>
         <li><strong>Email account</strong>: until you delete your account.</li>
-        <li><strong>Reports, tags, notes and venue suggestions</strong>: kept to provide venue history and statistics. We do not currently delete them
+        <li><strong>Reports (including the location checks saved with wait reports), tags, notes and venue suggestions</strong>: kept to provide venue history and statistics. We do not currently delete them
         after a fixed period. When you delete your profile or account, we replace the device ID on the records linked to your profile with a
         random value and erase the notes on your problem reports and suggestions. The remaining records are de-identified rather than fully
         anonymous (they still show the venue and time, for example), and we may keep them for venue history.</li>

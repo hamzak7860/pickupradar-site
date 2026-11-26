@@ -555,8 +555,8 @@
       "text": "Μπορείτε να περιηγηθείτε χωρίς λογαριασμό. Η εφαρμογή δημιουργεί ένα ανώνυμο προφίλ Radar για το τηλέφωνό σας, και ο λογαριασμός με email είναι προαιρετικός."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Αν επιτρέψετε την πρόσβαση στην τοποθεσία, η εφαρμογή τη χρησιμοποιεί μόνο όσο τη χρησιμοποιείτε: για να ταξινομεί τα κοντινά σημεία παραλαβής, να εντοπίζει την πόλη σας και να ελέγχει ότι βρίσκεστε στο κατάστημα όταν στέλνετε αναφορά σε πραγματικό χρόνο. Δεν αποθηκεύουμε την τοποθεσία σας μαζί με τις αναφορές σας."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Αν επιτρέψετε την πρόσβαση στην τοποθεσία, η εφαρμογή τη χρησιμοποιεί μόνο όσο τη χρησιμοποιείτε: για να ταξινομεί τα κοντινά σημεία παραλαβής, να εντοπίζει την πόλη σας και να ελέγχει ότι βρίσκεστε στο κατάστημα όταν στέλνετε αναφορά σε πραγματικό χρόνο. Δεν αποθηκεύουμε την τοποθεσία σας μαζί με τις αναφορές σας. Με τις αναφορές αναμονής σε πραγματικό χρόνο αποθηκεύουμε επίσης πόσο ακριβής ήταν η τοποθεσία του τηλεφώνου σας (ως εύρος) και, σε Android, αν το τηλέφωνό σας την είχε επισημάνει ως προσομοιωμένη. Αυτά δεν δείχνουν πού βρισκόσασταν."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

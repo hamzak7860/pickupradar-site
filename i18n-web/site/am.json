@@ -555,8 +555,8 @@
       "text": "ያለ መለያ ማሰስ ይችላሉ። መተግበሪያው ለስልክዎ ስም-አልባ የRadar መገለጫ ይፈጥራል፤ የኢሜይል መለያ አማራጭ ነው።"
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "አካባቢን ከፈቀዱ፣ መተግበሪያው የሚጠቀመው እየተጠቀሙበት ሳሉ ብቻ ነው፦ በአቅራቢያ ያሉ የመውሰጃ ቦታዎችን ለመደርደር፣ ከተማዎን ለማወቅ እና የቀጥታ ሪፖርት ሲልኩ በቦታው መሆንዎን ለማረጋገጥ። አካባቢዎን ከሪፖርቶችዎ ጋር አናስቀምጥም።"
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "አካባቢን ከፈቀዱ፣ መተግበሪያው የሚጠቀመው እየተጠቀሙበት ሳሉ ብቻ ነው፦ በአቅራቢያ ያሉ የመውሰጃ ቦታዎችን ለመደርደር፣ ከተማዎን ለማወቅ እና የቀጥታ ሪፖርት ሲልኩ በቦታው መሆንዎን ለማረጋገጥ። አካባቢዎን ከሪፖርቶችዎ ጋር አናስቀምጥም። በቀጥታ የመጠበቂያ ጊዜ ሪፖርቶች ደግሞ የስልክዎ አካባቢ ምን ያህል ትክክለኛ እንደነበር (በግምት ክልል) እና በAndroid ላይ ስልክዎ አካባቢውን አስመሳይ ብሎ ምልክት አድርጎት እንደሆነ እናስቀምጣለን። እነዚህ የት እንደነበሩ አያሳዩም።"
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

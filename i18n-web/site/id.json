@@ -555,8 +555,8 @@
       "text": "Anda bisa menjelajah tanpa akun. Aplikasi membuat profil Radar anonim untuk ponsel Anda, dan akun email bersifat opsional."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Jika Anda mengizinkan akses lokasi, aplikasi hanya menggunakannya saat dipakai: untuk mengurutkan titik pengambilan terdekat, mendeteksi kota Anda, dan memeriksa bahwa Anda berada di lokasi saat mengirim laporan langsung. Kami tidak menyimpan lokasi Anda bersama laporan."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Jika Anda mengizinkan akses lokasi, aplikasi hanya menggunakannya saat dipakai: untuk mengurutkan titik pengambilan terdekat, mendeteksi kota Anda, dan memeriksa bahwa Anda berada di lokasi saat mengirim laporan langsung. Kami tidak menyimpan lokasi Anda bersama laporan. Bersama laporan waktu tunggu langsung, kami juga menyimpan seberapa akurat lokasi ponsel Anda (sebagai rentang) dan, di Android, apakah ponsel Anda menandainya sebagai lokasi simulasi. Data ini tidak menunjukkan di mana Anda berada."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

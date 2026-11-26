@@ -555,8 +555,8 @@
       "text": "Wobɛtumi ahwehwɛ a wonni akawnt. App no yɛ Radar profaele a enni din ma wo fon, na imeel akawnt yɛ wo ara apɛdeɛ."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Sɛ woma ho kwan ma wo beaeɛ a, app no de di dwuma berɛ a woredi ho dwuma nko ara: de hyehyɛ beaeɛ a wɔfa nneɛma a ɛbɛn, de hunu wo kuropɔn, na de hwɛ sɛ wowɔ beaeɛ hɔ berɛ a woresoma amanneɛbɔ ntɛm ara. Yɛnkora wo beaeɛ ne wo amanneɛbɔ nkaa."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Sɛ woma ho kwan ma wo beaeɛ a, app no de di dwuma berɛ a woredi ho dwuma nko ara: de hyehyɛ beaeɛ a wɔfa nneɛma a ɛbɛn, de hunu wo kuropɔn, na de hwɛ sɛ wowɔ beaeɛ hɔ berɛ a woresoma amanneɛbɔ ntɛm ara. Yɛnkora wo beaeɛ ne wo amanneɛbɔ nkaa. Sɛ woresoma amanneɛbɔ a ɛfa twɛn ho ntɛm ara a, yɛkora sɛnea wo fon no beaeɛ no yɛ pɛpɛɛpɛ fa (sɛ ntotoeɛ bi) ne, wɔ Android so, sɛ wo fon no kyerɛɛ sɛ ɛnyɛ beaeɛ ankasa anaa. Yeinom nkyerɛ baabi a na wowɔ."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

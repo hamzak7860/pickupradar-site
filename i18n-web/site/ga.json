@@ -555,8 +555,8 @@
       "text": "Is féidir leat brabhsáil gan chuntas. Cruthaíonn an aip próifíl Radar gan ainm do d'fhón, agus is roghnach cuntas ríomhphoist."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Má cheadaíonn tú suíomh, ní úsáideann an aip é ach fad atá tú á húsáid: chun pointí bailiúcháin in aice láimhe a shórtáil, do chathair a aithint agus a sheiceáil go bhfuil tú ag an ionad nuair a sheolann tú tuairisc bheo. Ní shábhálaimid do shuíomh le do thuairiscí."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Má cheadaíonn tú suíomh, ní úsáideann an aip é ach fad atá tú á húsáid: chun pointí bailiúcháin in aice láimhe a shórtáil, do chathair a aithint agus a sheiceáil go bhfuil tú ag an ionad nuair a sheolann tú tuairisc bheo. Ní shábhálaimid do shuíomh le do thuairiscí. Le tuairiscí beo feithimh, sábhálaimid freisin cé chomh cruinn is a bhí suíomh do ghutháin (mar raon) agus, ar Android, ar mharcáil do ghuthán é mar shuíomh ionsamhlaithe. Ní thaispeánann siad seo cá raibh tú."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

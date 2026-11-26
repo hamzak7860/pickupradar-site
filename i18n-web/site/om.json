@@ -555,8 +555,8 @@
       "text": "Herrega malee sakatta'uu ni dandeessa. Appiin bilbila keetiif profaayilii Radar maqaa hin qabne uuma; herregni imeelii immoo filannoo dha."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Yoo bakka akka beekamu hayyamte, appiin yeroo itti fayyadamtu qofa itti fayyadama: bakkeewwan fudhannaa dhiyoo jiran tartiibessuuf, magaalaa kee adda baasuuf, fi yeroo gabaasa kallattii ergitu bakka sana jiraachuu kee mirkaneessuuf. Bakka kee gabaasota kee waliin hin olkaa'innu."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Yoo bakka akka beekamu hayyamte, appiin yeroo itti fayyadamtu qofa itti fayyadama: bakkeewwan fudhannaa dhiyoo jiran tartiibessuuf, magaalaa kee adda baasuuf, fi yeroo gabaasa kallattii ergitu bakka sana jiraachuu kee mirkaneessuuf. Bakka kee gabaasota kee waliin hin olkaa'innu. Gabaasota yeroo eegumsaa kallattii wajjin, bakki bilbila keetii hammam sirrii akka ture (akka hangaatti) fi, Android irratti, bilbilli kee bakka sana akka bakka fakkeessaatti mallatteessuu isaa illee ni olkaa'na. Kunneen bakka turte hin agarsiisan."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

@@ -555,8 +555,8 @@
       "text": "Waad daalacan kartaa adigoon akoon lahayn. Abka wuxuu taleefankaaga u sameeyaa astaan Radar oo qarsoodi ah, akoonka iimaylkuna waa ikhtiyaari."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Haddii aad oggolaato goobta, abku wuxuu isticmaalaa oo keliya inta aad isticmaalayso: si uu u habeeyo goobaha qaadashada ee kuu dhow, u ogaado magaaladaada, una hubiyo inaad joogto goobta marka aad dirayso warbixin toos ah. Goobtaada kuma kaydino warbixinnadaada."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Haddii aad oggolaato goobta, abku wuxuu isticmaalaa oo keliya inta aad isticmaalayso: si uu u habeeyo goobaha qaadashada ee kuu dhow, u ogaado magaaladaada, una hubiyo inaad joogto goobta marka aad dirayso warbixin toos ah. Goobtaada kuma kaydino warbixinnadaada. Warbixinnada waqtiga sugitaanka ee tooska ah, waxaan sidoo kale kaydinnaa sida ay saxda u ahayd goobta taleefankaaga (sida xad) iyo, Android-ka, haddii taleefankaagu ku calaamadeeyay goob la jilay. Kuwani ma muujiyaan meesha aad joogtay."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

@@ -555,8 +555,8 @@
       "text": "Пользоваться приложением можно без аккаунта. Приложение создаёт для вашего телефона анонимный профиль Radar, а аккаунт с электронной почтой необязателен."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Если вы разрешите доступ к геопозиции, приложение использует её только во время работы: чтобы сортировать ближайшие точки выдачи, определять ваш город и проверять, что вы находитесь у заведения, когда отправляете отчёт в реальном времени. Мы не сохраняем вашу геопозицию вместе с отчётами."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Если вы разрешите доступ к геопозиции, приложение использует её только во время работы: чтобы сортировать ближайшие точки выдачи, определять ваш город и проверять, что вы находитесь у заведения, когда отправляете отчёт в реальном времени. Мы не сохраняем вашу геопозицию вместе с отчётами. С отчётами об ожидании в реальном времени мы также сохраняем, насколько точной была геопозиция вашего телефона (в виде диапазона), а на Android — пометил ли телефон её как имитированную. По этим данным нельзя узнать, где вы были."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

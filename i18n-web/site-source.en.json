@@ -912,8 +912,8 @@
       "note": "Privacy summary point. Keep Radar as a name. Translate the meaning exactly."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "note": "Privacy summary point. Translate the meaning exactly: location is used only while the app is in use, and is not saved with reports."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "note": "Privacy summary point. Translate the meaning exactly: location is used only while the app is in use and is not saved with reports; with live wait reports only an accuracy range and (on Android) whether the phone marked the location as simulated are saved, and these do not show where the driver was."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",

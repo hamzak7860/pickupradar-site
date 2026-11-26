@@ -555,8 +555,8 @@
       "text": "Możesz przeglądać bez zakładania konta. Aplikacja tworzy anonimowy profil Radar dla Twojego telefonu, a konto z adresem e-mail jest opcjonalne."
     },
     "privacy.sum.location": {
-      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports.",
-      "text": "Jeśli zezwolisz na lokalizację, aplikacja używa jej tylko podczas korzystania z niej: do sortowania pobliskich punktów odbioru, rozpoznania miasta i sprawdzenia, czy jesteś w lokalu, gdy wysyłasz zgłoszenie na żywo. Nie zapisujemy Twojej lokalizacji razem ze zgłoszeniami."
+      "en": "If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.",
+      "text": "Jeśli zezwolisz na lokalizację, aplikacja używa jej tylko podczas korzystania z niej: do sortowania pobliskich punktów odbioru, rozpoznania miasta i sprawdzenia, czy jesteś w lokalu, gdy wysyłasz zgłoszenie na żywo. Nie zapisujemy Twojej lokalizacji razem ze zgłoszeniami. Przy zgłoszeniach czasu oczekiwania na żywo zapisujemy też, jak dokładna była lokalizacja Twojego telefonu (jako przedział), a na Androidzie – czy telefon oznaczył ją jako symulowaną. Te dane nie pokazują, gdzie byłeś."
     },
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
