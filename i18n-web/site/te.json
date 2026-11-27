@@ -563,8 +563,8 @@
       "text": "మీరు సేవ్ చేసిన పికప్ స్థలాలు మీ ఫోన్‌లోనే ఉంటాయి."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "ప్రతి ఫోన్ యాప్‌ను ఏ రోజుల్లో ఉపయోగిస్తుందో దాని సాధారణ రికార్డును మా సర్వర్ ఉంచుతుంది, తద్వారా ఎంతమంది డ్రైవర్లు PickupRadar ఉపయోగిస్తున్నారో, వారు మళ్లీ వస్తున్నారో లేదో మేము లెక్కించగలం. ఇందులో ఎలాంటి లొకేషన్ ఉండదు, దీన్ని 13 నెలలు ఉంచుతాం."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "మీరు యాప్‌లో వినియోగ గణాంకాలను అనుమతించాలని ఎంచుకుంటే, మీ ఫోన్ యాప్‌ను ఉపయోగించే రోజుల సాధారణ రికార్డును మరియు కొన్ని యాప్ వివరాలను మా సర్వర్ ఉంచుతుంది, తద్వారా ఎంతమంది డ్రైవర్లు PickupRadar ఉపయోగిస్తున్నారో, వారు మళ్లీ వస్తున్నారో లేదో మేము లెక్కించగలం. ఇందులో మీ ఫోన్ లొకేషన్ ఏదీ ఉండదు, మరియు మీరు యాప్‌లో ఎప్పుడైనా దీన్ని ఆఫ్ చేయవచ్చు."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

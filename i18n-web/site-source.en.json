@@ -920,8 +920,8 @@
       "note": "Privacy summary point."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "note": "Privacy summary point. Keep PickupRadar. Translate the meaning exactly: the server records only which days each phone uses the app, to count users and returning users; no location; kept 13 months."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "note": "Privacy summary point. Keep PickupRadar. Translate the meaning exactly: only if the driver allows usage statistics in the app, the server records which days the phone uses the app and a few app details, to count users and returning users; no location from the phone; can be switched off any time in the app."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "Mae'r mannau casglu rydych wedi'u cadw yn aros ar eich ffôn."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Mae ein gweinydd yn cadw cofnod syml o’r dyddiau y mae pob ffôn yn defnyddio’r ap, er mwyn i ni allu cyfrif faint o yrwyr sy’n defnyddio PickupRadar ac a ydyn nhw’n dod yn ôl. Nid yw’n cynnwys unrhyw leoliad ac mae’n cael ei gadw am 13 mis."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Os byddwch yn dewis caniatáu ystadegau defnydd yn yr ap, mae ein gweinydd yn cadw cofnod syml o’r dyddiau y mae eich ffôn yn defnyddio’r ap ac ychydig o fanylion am yr ap, er mwyn i ni allu cyfrif faint o yrwyr sy’n defnyddio PickupRadar ac a ydyn nhw’n dod yn ôl. Nid yw’n cynnwys unrhyw leoliad o’ch ffôn, a gallwch ei ddiffodd unrhyw bryd yn yr ap."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

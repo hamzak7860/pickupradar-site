@@ -563,8 +563,8 @@
       "text": "तपाईंले सेभ गरेका पिकअप ठाउँहरू तपाईंको फोनमै रहन्छन्।"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "प्रत्येक फोनले एप कुन कुन दिन प्रयोग गर्छ भन्ने एउटा साधारण रेकर्ड हाम्रो सर्भरले राख्छ, ताकि कति चालकहरूले PickupRadar प्रयोग गर्छन् र उनीहरू फेरि फर्किन्छन् कि भनेर हामी गन्न सकौँ। यसमा कुनै स्थान हुँदैन र यसलाई १३ महिनासम्म राखिन्छ।"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "यदि तपाईंले एपमा प्रयोग तथ्याङ्कको अनुमति दिने छनोट गर्नुभयो भने, तपाईंको फोनले एप कुन कुन दिन प्रयोग गर्छ भन्ने साधारण रेकर्ड र एपका केही विवरण हाम्रो सर्भरले राख्छ, ताकि कति चालकहरूले PickupRadar प्रयोग गर्छन् र उनीहरू फेरि फर्किन्छन् कि भनेर हामी गन्न सकौँ। यसमा तपाईंको फोनको कुनै स्थान हुँदैन, र तपाईं एपमा जुनसुकै बेला यसलाई बन्द गर्न सक्नुहुन्छ।"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

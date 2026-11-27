@@ -563,8 +563,8 @@
       "text": "Punctele de ridicare salvate rămân pe telefonul dvs."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Serverul nostru păstrează o evidență simplă a zilelor în care fiecare telefon folosește aplicația, ca să putem număra câți șoferi folosesc PickupRadar și dacă revin. Nu conține nicio locație și este păstrată 13 luni."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Dacă alegi să permiți statisticile de utilizare în aplicație, serverul nostru păstrează o evidență simplă a zilelor în care telefonul tău folosește aplicația și câteva detalii despre aplicație, ca să putem număra câți șoferi folosesc PickupRadar și dacă revin. Nu conține nicio locație de pe telefonul tău și o poți dezactiva oricând din aplicație."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "Zapisane punkty odbioru pozostają na Twoim telefonie."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Nasz serwer prowadzi prosty zapis dni, w których każdy telefon korzysta z aplikacji, abyśmy mogli policzyć, ilu kierowców używa PickupRadar i czy do niego wracają. Nie zawiera żadnej lokalizacji i jest przechowywany przez 13 miesięcy."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Jeśli zdecydujesz się zezwolić w aplikacji na statystyki użytkowania, nasz serwer prowadzi prosty zapis dni, w których Twój telefon korzysta z aplikacji, oraz kilku szczegółów aplikacji, abyśmy mogli policzyć, ilu kierowców używa PickupRadar i czy do niego wracają. Nie zawiera żadnej lokalizacji z Twojego telefonu i w każdej chwili możesz to wyłączyć w aplikacji."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

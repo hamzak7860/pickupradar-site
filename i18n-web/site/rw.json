@@ -563,8 +563,8 @@
       "text": "Ahantu ho gufatira wabitse hasigara kuri telefoni yawe."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Seriveri yacu ibika inyandiko yoroshye y’iminsi buri telefoni ikoresha porogaramu, kugira ngo tubashe kubara abashoferi bangahe bakoresha PickupRadar n’uko bagaruka. Nta hantu na hamwe harimo, kandi ibikwa amezi 13."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Niwemera kwemerera imibare y'imikoreshereze muri porogaramu, seriveri yacu ibika inyandiko yoroshye y'iminsi telefoni yawe ikoresha porogaramu n'amakuru make kuri porogaramu, kugira ngo tubashe kubara abashoferi bangahe bakoresha PickupRadar n'uko bagaruka. Nta hantu na hamwe hava kuri telefoni yawe harimo, kandi ushobora kubihagarika igihe icyo ari cyo cyose muri porogaramu."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

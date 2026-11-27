@@ -563,8 +563,8 @@
       "text": "Збережені точки видачі залишаються лише на вашому телефоні."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Наш сервер веде простий облік днів, коли кожен телефон користується застосунком, щоб ми могли порахувати, скільки водіїв користуються PickupRadar і чи повертаються вони. Він не містить жодного місцезнаходження й зберігається 13 місяців."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Якщо ви дозволите статистику використання в застосунку, наш сервер вестиме простий облік днів, коли ваш телефон користується застосунком, і кількох відомостей про застосунок, щоб ми могли порахувати, скільки водіїв користуються PickupRadar і чи повертаються вони. Він не містить місцезнаходження з вашого телефона, і ви можете будь-коли вимкнути це в застосунку."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "Dina sparade hämtställen finns kvar på din telefon."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Vår server för en enkel förteckning över de dagar då varje telefon använder appen, så att vi kan räkna hur många förare som använder PickupRadar och om de kommer tillbaka. Den innehåller ingen plats och sparas i 13 månader."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Om du väljer att tillåta användningsstatistik i appen för vår server en enkel förteckning över de dagar då din telefon använder appen och några få appuppgifter, så att vi kan räkna hur många förare som använder PickupRadar och om de kommer tillbaka. Den innehåller ingen plats från din telefon, och du kan stänga av det när som helst i appen."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

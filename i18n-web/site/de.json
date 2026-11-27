@@ -563,8 +563,8 @@
       "text": "Ihre gespeicherten Abholorte bleiben auf Ihrem Telefon."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Unser Server speichert eine einfache Aufzeichnung der Tage, an denen jedes Telefon die App nutzt, damit wir zählen können, wie viele Fahrer PickupRadar nutzen und ob sie wiederkommen. Sie enthält keinen Standort und wird 13 Monate lang aufbewahrt."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Wenn Sie in der App Nutzungsstatistiken erlauben, speichert unser Server eine einfache Aufzeichnung der Tage, an denen Ihr Telefon die App nutzt, und einige App-Angaben, damit wir zählen können, wie viele Fahrer PickupRadar nutzen und ob sie wiederkommen. Sie enthält keinen Standort von Ihrem Telefon, und Sie können sie jederzeit in der App ausschalten."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

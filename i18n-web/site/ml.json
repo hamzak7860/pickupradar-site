@@ -563,8 +563,8 @@
       "text": "നിങ്ങൾ സേവ് ചെയ്ത പിക്കപ്പ് സ്ഥലങ്ങൾ നിങ്ങളുടെ ഫോണിൽ തന്നെ നിലനിൽക്കും."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "ഓരോ ഫോണും ആപ്പ് ഉപയോഗിക്കുന്ന ദിവസങ്ങളുടെ ഒരു ലളിതമായ രേഖ ഞങ്ങളുടെ സെർവർ സൂക്ഷിക്കുന്നു, അതുവഴി എത്ര ഡ്രൈവർമാർ PickupRadar ഉപയോഗിക്കുന്നുവെന്നും അവർ വീണ്ടും വരുന്നുണ്ടോ എന്നും ഞങ്ങൾക്ക് എണ്ണാനാകും. ഇതിൽ ലൊക്കേഷൻ ഒന്നുമില്ല, 13 മാസം സൂക്ഷിക്കും."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "ആപ്പിൽ ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ അനുവദിക്കാൻ നിങ്ങൾ തിരഞ്ഞെടുത്താൽ, നിങ്ങളുടെ ഫോൺ ആപ്പ് ഉപയോഗിക്കുന്ന ദിവസങ്ങളുടെയും ചില ആപ്പ് വിവരങ്ങളുടെയും ലളിതമായ രേഖ ഞങ്ങളുടെ സെർവർ സൂക്ഷിക്കുന്നു, അതുവഴി എത്ര ഡ്രൈവർമാർ PickupRadar ഉപയോഗിക്കുന്നുവെന്നും അവർ വീണ്ടും വരുന്നുണ്ടോ എന്നും ഞങ്ങൾക്ക് എണ്ണാനാകും. ഇതിൽ നിങ്ങളുടെ ഫോണിന്റെ ലൊക്കേഷൻ ഇല്ല, ആപ്പിൽ എപ്പോൾ വേണമെങ്കിലും ഇത് ഓഫാക്കാം."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

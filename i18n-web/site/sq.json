@@ -563,8 +563,8 @@
       "text": "Pikat e marrjes që keni ruajtur mbeten në telefonin tuaj."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Serveri ynë mban një regjistër të thjeshtë të ditëve kur çdo telefon përdor aplikacionin, që të mund të numërojmë sa shoferë përdorin PickupRadar dhe nëse kthehen. Nuk përmban asnjë vendndodhje dhe ruhet për 13 muaj."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Nëse zgjidhni të lejoni statistikat e përdorimit në aplikacion, serveri ynë mban një regjistër të thjeshtë të ditëve kur telefoni juaj përdor aplikacionin dhe disa të dhëna të aplikacionit, që të mund të numërojmë sa shoferë përdorin PickupRadar dhe nëse kthehen. Nuk përmban asnjë vendndodhje nga telefoni juaj dhe mund ta çaktivizoni në çdo kohë në aplikacion."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

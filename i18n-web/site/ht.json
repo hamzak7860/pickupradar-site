@@ -563,8 +563,8 @@
       "text": "Pwen pou pran kòmand ou sove yo rete nan telefòn ou."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Sèvè nou an kenbe yon dosye senp sou jou chak telefòn sèvi ak aplikasyon an, pou nou ka konte konbyen chofè ki sèvi ak PickupRadar epi si yo tounen. Li pa gen okenn kote ladan l, epi nou kenbe l pandan 13 mwa."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Si ou chwazi pèmèt estatistik itilizasyon nan aplikasyon an, sèvè nou an kenbe yon dosye senp sou jou telefòn ou sèvi ak aplikasyon an ak kèk detay sou aplikasyon an, pou nou ka konte konbyen chofè ki sèvi ak PickupRadar epi si yo tounen. Li pa gen okenn kote ki soti nan telefòn ou, epi ou ka fèmen l nenpòt ki lè nan aplikasyon an."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

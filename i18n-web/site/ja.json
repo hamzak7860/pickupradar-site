@@ -563,8 +563,8 @@
       "text": "保存した受け取り場所はお使いのスマートフォンにのみ保存されます。"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "当社のサーバーは、各スマートフォンがアプリを使った日を簡単に記録しています。PickupRadar を使うドライバーの数と、再び使っているかどうかを数えるためです。位置情報は含まれず、13か月間保存されます。"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "アプリで利用統計を許可した場合に限り、当社のサーバーは、お使いのスマートフォンがアプリを使った日といくつかのアプリ情報を簡単に記録します。PickupRadar を使うドライバーの数と、再び使っているかどうかを数えるためです。スマートフォンの位置情報は含まれず、アプリでいつでもオフにできます。"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

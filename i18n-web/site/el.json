@@ -563,8 +563,8 @@
       "text": "Τα αποθηκευμένα σημεία παραλαβής σας παραμένουν στο τηλέφωνό σας."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Ο διακομιστής μας κρατά μια απλή καταγραφή των ημερών κατά τις οποίες κάθε τηλέφωνο χρησιμοποιεί την εφαρμογή, ώστε να μετράμε πόσοι οδηγοί χρησιμοποιούν το PickupRadar και αν επιστρέφουν. Δεν περιέχει τοποθεσία και διατηρείται για 13 μήνες."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Αν επιλέξετε να επιτρέψετε τα στατιστικά χρήσης στην εφαρμογή, ο διακομιστής μας κρατά μια απλή καταγραφή των ημερών κατά τις οποίες το τηλέφωνό σας χρησιμοποιεί την εφαρμογή και μερικά στοιχεία της εφαρμογής, ώστε να μετράμε πόσοι οδηγοί χρησιμοποιούν το PickupRadar και αν επιστρέφουν. Δεν περιέχει τοποθεσία από το τηλέφωνό σας και μπορείτε να την απενεργοποιήσετε οποιαδήποτε στιγμή στην εφαρμογή."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "Bisika ya kozwa oyo obombi etikalaka na telefone na yo."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Server na biso ebombaka kaye moko ya pete ya mikolo oyo telefone moko na moko esalelaka application, mpo tókoka kotánga bashoferi boni basalelaka PickupRadar mpe soki bazongaka. Ezali na esika ata moko te, mpe ebombamaka sanza 13."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Soki oponi kopesa nzela na mitángo ya bosaleli na kati ya application, server na biso ebombaka kaye moko ya pete ya mikolo oyo telefone na yo esalelaka application mpe mwa makambo ya application, mpo tókoka kotánga bashoferi boni basalelaka PickupRadar mpe soki bazongaka. Ezali na esika moko te oyo euti na telefone na yo, mpe okoki kokanga yango ntango nyonso na kati ya application."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

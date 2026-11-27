@@ -563,8 +563,8 @@
       "text": "Các điểm lấy hàng bạn đã lưu chỉ nằm trên điện thoại của bạn."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Máy chủ của chúng tôi lưu một bản ghi đơn giản về những ngày mỗi điện thoại sử dụng ứng dụng, để chúng tôi có thể đếm có bao nhiêu tài xế dùng PickupRadar và họ có quay lại không. Bản ghi này không chứa vị trí nào và được lưu trong 13 tháng."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Nếu bạn chọn cho phép thống kê sử dụng trong ứng dụng, máy chủ của chúng tôi lưu một bản ghi đơn giản về những ngày điện thoại của bạn sử dụng ứng dụng và một vài thông tin về ứng dụng, để chúng tôi có thể đếm có bao nhiêu tài xế dùng PickupRadar và họ có quay lại không. Bản ghi này không chứa vị trí nào từ điện thoại của bạn, và bạn có thể tắt nó bất cứ lúc nào trong ứng dụng."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "آپ کے محفوظ کردہ پک اپ پوائنٹس آپ کے فون پر ہی رہتے ہیں۔"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "ہمارا سرور اس بات کا ایک سادہ ریکارڈ رکھتا ہے کہ ہر فون کن دنوں میں ایپ استعمال کرتا ہے، تاکہ ہم گن سکیں کہ کتنے ڈرائیور PickupRadar استعمال کرتے ہیں اور کیا وہ دوبارہ آتے ہیں۔ اس میں کوئی مقام شامل نہیں ہوتا اور اسے 13 ماہ تک رکھا جاتا ہے۔"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "اگر آپ ایپ میں استعمال کے اعداد و شمار کی اجازت دینا منتخب کریں، تو ہمارا سرور اس بات کا ایک سادہ ریکارڈ اور ایپ کی چند تفصیلات رکھتا ہے کہ آپ کا فون کن دنوں میں ایپ استعمال کرتا ہے، تاکہ ہم گن سکیں کہ کتنے ڈرائیور PickupRadar استعمال کرتے ہیں اور کیا وہ دوبارہ آتے ہیں۔ اس میں آپ کے فون کا کوئی مقام شامل نہیں ہوتا، اور آپ اسے ایپ میں کسی بھی وقت بند کر سکتے ہیں۔"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

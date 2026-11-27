@@ -563,8 +563,8 @@
       "text": "Nzvimbo dzekutora dzawakachengeta dzinoramba dziri pafoni yako."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Server yedu inochengeta rekodhi iri nyore yemazuva anoshandiswa app nefoni imwe neimwe, kuitira kuti tikwanise kuverenga kuti vatyairi vangani vanoshandisa PickupRadar uye kana vachidzoka. Haina nzvimbo ipi neipi uye inochengetwa kwemwedzi 13."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Kana ukasarudza kubvumira nhamba dzekushandiswa mu app, server yedu inochengeta rekodhi iri nyore yemazuva anoshandiswa app nefoni yako uye mamwe mashoma ruzivo rwe app, kuitira kuti tikwanise kuverenga kuti vatyairi vangani vanoshandisa PickupRadar uye kana vachidzoka. Haina nzvimbo ipi neipi kubva pafoni yako, uye unogona kuidzima chero nguva mu app."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

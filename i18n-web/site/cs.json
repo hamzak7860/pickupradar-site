@@ -563,8 +563,8 @@
       "text": "Vaše uložená místa vyzvednutí zůstávají ve vašem telefonu."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Náš server uchovává jednoduchý záznam o dnech, kdy jednotlivé telefony aplikaci používají, abychom mohli spočítat, kolik řidičů PickupRadar používá a zda se vracejí. Neobsahuje žádnou polohu a uchovává se 13 měsíců."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Pokud se v aplikaci rozhodnete povolit statistiky používání, náš server uchovává jednoduchý záznam o dnech, kdy váš telefon aplikaci používá, a několik údajů o aplikaci, abychom mohli spočítat, kolik řidičů PickupRadar používá a zda se vracejí. Neobsahuje žádnou polohu z vašeho telefonu a v aplikaci to můžete kdykoli vypnout."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "আপনার সংরক্ষিত পিকআপ পয়েন্টগুলো আপনার ফোনেই থাকে।"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "প্রতিটি ফোন কোন কোন দিন অ্যাপটি ব্যবহার করে, আমাদের সার্ভার তার একটি সাধারণ রেকর্ড রাখে, যাতে আমরা গুনতে পারি কতজন ড্রাইভার PickupRadar ব্যবহার করেন এবং তাঁরা আবার ফিরে আসেন কি না। এতে কোনো অবস্থান থাকে না এবং এটি ১৩ মাস রাখা হয়।"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "আপনি যদি অ্যাপে ব্যবহারের পরিসংখ্যান চালু করার অনুমতি দেন, তাহলে আপনার ফোন কোন কোন দিন অ্যাপটি ব্যবহার করে তার একটি সাধারণ রেকর্ড এবং অ্যাপের কিছু তথ্য আমাদের সার্ভার রাখে, যাতে আমরা গুনতে পারি কতজন ড্রাইভার PickupRadar ব্যবহার করেন এবং তাঁরা আবার ফিরে আসেন কি না। এতে আপনার ফোনের কোনো অবস্থান থাকে না, এবং আপনি যেকোনো সময় অ্যাপে এটি বন্ধ করতে পারেন।"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

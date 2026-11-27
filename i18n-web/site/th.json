@@ -563,8 +563,8 @@
       "text": "จุดรับของที่คุณบันทึกไว้จะอยู่ในโทรศัพท์ของคุณเท่านั้น"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "เซิร์ฟเวอร์ของเราเก็บบันทึกอย่างง่ายว่าแต่ละโทรศัพท์ใช้แอปในวันใดบ้าง เพื่อให้เรานับได้ว่ามีคนขับกี่คนที่ใช้ PickupRadar และพวกเขากลับมาใช้อีกหรือไม่ บันทึกนี้ไม่มีตำแหน่งใด ๆ และเก็บไว้ 13 เดือน"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "หากคุณเลือกอนุญาตสถิติการใช้งานในแอป เซิร์ฟเวอร์ของเราจะเก็บบันทึกอย่างง่ายว่าโทรศัพท์ของคุณใช้แอปในวันใดบ้างและรายละเอียดแอปเล็กน้อย เพื่อให้เรานับได้ว่ามีคนขับกี่คนที่ใช้ PickupRadar และพวกเขากลับมาใช้อีกหรือไม่ บันทึกนี้ไม่มีตำแหน่งจากโทรศัพท์ของคุณ และคุณปิดได้ทุกเมื่อในแอป"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

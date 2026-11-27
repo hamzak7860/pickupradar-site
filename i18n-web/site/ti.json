@@ -563,8 +563,8 @@
       "text": "ዝዓቘብኩምዎም ቦታታት ምውሳድ ኣብ ተሌፎንኩም ይጸንሑ።"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "ሰርቨርና ነፍሲ ወከፍ ስልኪ ነቲ ኣፕ ዝጥቀመሉ መዓልታት ቀሊል መዝገብ ይሕዝ፣ ክንደይ ኣሽከርከርቲ PickupRadar ከም ዝጥቀሙን ተመሊሶም ከም ዝመጹን ክንቆጽር ምእንቲ። ዝኾነ ቦታ ኣይሓዘን፣ ን 13 ኣዋርሕ ድማ ይዕቀብ።"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "ኣብ ኣፕ ናይ ኣጠቓቕማ ስታቲስቲክስ ክትፈቅዱ እንተ መሪጽኩም፣ ሰርቨርና ስልክኹም ነቲ ኣፕ ዝጥቀመሉ መዓልታትን ቁሩብ ዝርዝራት ኣፕን ቀሊል መዝገብ ይሕዝ፣ ክንደይ ኣሽከርከርቲ PickupRadar ከም ዝጥቀሙን ተመሊሶም ከም ዝመጹን ክንቆጽር ምእንቲ። ካብ ስልክኹም ዝኾነ ቦታ ኣይሓዘን፣ ኣብ ኣፕ ድማ ኣብ ዝኾነ ግዜ ከተጥፍእዎ ትኽእሉ።"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

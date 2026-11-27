@@ -563,8 +563,8 @@
       "text": "Ebe nnara ị chekwara na-anọgide na ekwentị gị."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Sava anyị na-edebe ndekọ dị mfe nke ụbọchị ekwentị ọ bụla na-eji ngwa ahụ, ka anyị nwee ike ịgụ ole ndị ọkwọ ụgbọ na-eji PickupRadar na ma ha na-alọghachi. O nweghị ebe ọ bụla dị na ya, a na-edebekwa ya ruo ọnwa 13."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Ọ bụrụ na ị họrọ ikwe ka e debe ọnụ ọgụgụ ojiji n'ime ngwa ahụ, sava anyị na-edebe ndekọ dị mfe nke ụbọchị ekwentị gị na-eji ngwa ahụ na nkọwa ole na ole gbasara ngwa ahụ, ka anyị nwee ike ịgụ ole ndị ọkwọ ụgbọ na-eji PickupRadar na ma ha na-alọghachi. O nweghị ebe ọ bụla sitere na ekwentị gị, ị nwekwara ike gbanyụọ ya mgbe ọ bụla n'ime ngwa ahụ."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

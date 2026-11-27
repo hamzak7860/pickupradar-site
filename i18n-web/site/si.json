@@ -563,8 +563,8 @@
       "text": "ඔබ සුරැකි ලබා ගැනීමේ ස්ථාන ඔබේ දුරකථනයේම පවතී."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "එක් එක් දුරකථනය යෙදුම භාවිත කරන දින පිළිබඳ සරල වාර්තාවක් අපගේ සේවාදායකය තබා ගනී. PickupRadar භාවිත කරන රියදුරන් කී දෙනෙක්ද සහ ඔවුන් නැවත පැමිණෙනවාද යන්න ගණන් කිරීමට එය උපකාරී වේ. එහි කිසිදු ස්ථානයක් අඩංගු නොවන අතර එය මාස 13ක් තබා ගනී."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "යෙදුමේ භාවිත සංඛ්‍යාලේඛනවලට ඉඩ දීමට ඔබ තෝරා ගන්නේ නම්, ඔබගේ දුරකථනය යෙදුම භාවිත කරන දින සහ යෙදුම පිළිබඳ විස්තර කිහිපයක සරල වාර්තාවක් අපගේ සේවාදායකය තබා ගනී. PickupRadar භාවිත කරන රියදුරන් කී දෙනෙක්ද සහ ඔවුන් නැවත පැමිණෙනවාද යන්න ගණන් කිරීමට එය උපකාරී වේ. එහි ඔබගේ දුරකථනයේ කිසිදු ස්ථානයක් නොමැති අතර, ඔබට ඕනෑම වේලාවක යෙදුමේ එය අක්‍රිය කළ හැක."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

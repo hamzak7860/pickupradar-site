@@ -563,8 +563,8 @@
       "text": "Tallentamasi noutopaikat pysyvät puhelimessasi."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Palvelimemme pitää yksinkertaista kirjaa päivistä, joina kukin puhelin käyttää sovellusta, jotta voimme laskea, kuinka moni kuljettaja käyttää PickupRadaria ja palaavatko he. Se ei sisällä sijaintia, ja sitä säilytetään 13 kuukautta."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Jos sallit sovelluksessa käyttötilastot, palvelimemme pitää yksinkertaista kirjaa päivistä, joina puhelimesi käyttää sovellusta, sekä muutamista sovelluksen tiedoista, jotta voimme laskea, kuinka moni kuljettaja käyttää PickupRadaria ja palaavatko he. Se ei sisällä puhelimesi sijaintia, ja voit poistaa sen käytöstä milloin tahansa sovelluksessa."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

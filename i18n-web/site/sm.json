@@ -563,8 +563,8 @@
       "text": "O nofoaga piki na e teuina e tumau i lau telefoni."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "E teu e la matou server se faamaumauga faigofie o aso e faaaoga ai e telefoni taitasi le app, ina ia mafai ona matou faitau pe toafia avetaavale e faaaogaina PickupRadar ma pe latou te toe foi mai. E leai se nofoaga o i ai, ma e teuina mo le 13 masina."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Afai e te filifili e faataga fuainumera o le faaaogaina i le app, e teu e le matou server se faamaumauga faigofie o aso e faaaoga ai e lau telefoni le app ma ni nai faamatalaga o le app, ina ia mafai ona matou faitau pe toafia avetaavale e faaaogaina PickupRadar ma pe latou te toe foi mai. E leai se nofoaga mai lau telefoni o i ai, ma e mafai ona e tapeina i soo se taimi i le app."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

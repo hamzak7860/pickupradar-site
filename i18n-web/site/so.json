@@ -563,8 +563,8 @@
       "text": "Goobaha qaadashada ee aad kaydisay waxay ku jiraan taleefankaaga."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Server-kayagu wuxuu hayaa diiwaan fudud oo ah maalmaha taleefan kastaa isticmaalo app-ka, si aan u tirin karno inta darawal ee isticmaala PickupRadar iyo inay soo noqdaan iyo in kale. Kuma jiro wax goob ah, waxaana la hayaa 13 bilood."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Haddii aad doorato inaad oggolaato tirakoobka isticmaalka app-ka, server-kayagu wuxuu hayaa diiwaan fudud oo ah maalmaha taleefankaagu isticmaalo app-ka iyo faahfaahin yar oo app-ka ah, si aan u tirin karno inta darawal ee isticmaala PickupRadar iyo inay soo noqdaan iyo in kale. Kuma jiro wax goob ah oo ka yimid taleefankaaga, waxaadna damin kartaa wakhti kasta gudaha app-ka."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

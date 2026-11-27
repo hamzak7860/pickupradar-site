@@ -563,8 +563,8 @@
       "text": "Kaydettiğiniz teslim alma noktaları telefonunuzda kalır."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Sunucumuz, PickupRadar’ı kaç sürücünün kullandığını ve geri dönüp dönmediklerini sayabilmemiz için her telefonun uygulamayı kullandığı günlerin basit bir kaydını tutar. Bu kayıt hiçbir konum içermez ve 13 ay saklanır."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Uygulamada kullanım istatistiklerine izin vermeyi seçerseniz sunucumuz, PickupRadar’ı kaç sürücünün kullandığını ve geri dönüp dönmediklerini sayabilmemiz için telefonunuzun uygulamayı kullandığı günlerin ve birkaç uygulama bilgisinin basit bir kaydını tutar. Bu kayıt telefonunuzdan hiçbir konum içermez ve uygulamada istediğiniz zaman kapatabilirsiniz."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

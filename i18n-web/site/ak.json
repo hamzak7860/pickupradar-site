@@ -563,8 +563,8 @@
       "text": "Beaeɛ a wode asie a wɔfa nneɛma no tena wo fon so."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Yɛn server no kora nkrataa tiawa a ɛkyerɛ nna a fon biara de app no di dwuma, sɛnea ɛbɛyɛ a yebetumi akan drivers dodow a wɔde PickupRadar di dwuma ne sɛ wɔsan ba anaa. Ɛnni baabi a wowɔ ho nsɛm biara, na yɛkora no bosome 13."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Sɛ wopɛ sɛ woma kwan ma app no mu dwumadi ho akontaabu a, yɛn server no bɛkora nkrataa tiawa a ɛkyerɛ nna a wo fon de app no di dwuma ne app no ho nsɛm kakra, sɛnea ɛbɛyɛ a yebetumi akan drivers dodow a wɔde PickupRadar di dwuma ne sɛ wɔsan ba anaa. Ɛnni wo fon so baabi a wowɔ ho nsɛm biara, na wubetumi adum bere biara wɔ app no mu."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

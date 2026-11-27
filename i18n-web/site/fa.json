@@ -563,8 +563,8 @@
       "text": "نقاط تحویلی که ذخیره کرده‌اید روی تلفن شما می‌مانند."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "سرور ما سابقه‌ای ساده از روزهایی که هر گوشی از برنامه استفاده می‌کند نگه می‌دارد تا بتوانیم بشماریم چند راننده از PickupRadar استفاده می‌کنند و آیا دوباره برمی‌گردند. این سابقه هیچ موقعیت مکانی ندارد و ۱۳ ماه نگه داشته می‌شود."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "اگر در برنامه اجازهٔ آمار استفاده را بدهید، سرور ما سابقه‌ای ساده از روزهایی که گوشی شما از برنامه استفاده می‌کند و چند جزئیات برنامه نگه می‌دارد تا بتوانیم بشماریم چند راننده از PickupRadar استفاده می‌کنند و آیا دوباره برمی‌گردند. هیچ موقعیت مکانی از گوشی شما در آن نیست و می‌توانید هر زمان آن را در برنامه خاموش کنید."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

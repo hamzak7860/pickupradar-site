@@ -563,8 +563,8 @@
       "text": "Ang imong na-save nga mga pickup spot magpabilin sa imong phone."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Ang among server nagtipig og yano nga rekord sa mga adlaw nga gigamit sa matag telepono ang app, aron maihap namo kung pila ka drayber ang mogamit sa PickupRadar ug kung mobalik ba sila. Walay lokasyon niini ug tipigan kini sulod sa 13 ka bulan."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Kung pilion nimo nga tugotan ang estadistika sa paggamit sa app, ang among server magtipig og yano nga rekord sa mga adlaw nga gigamit sa imong telepono ang app ug pipila ka detalye sa app, aron maihap namo kung pila ka drayber ang mogamit sa PickupRadar ug kung mobalik ba sila. Walay lokasyon gikan sa imong telepono niini, ug mahimo nimo kining patyon bisan kanus-a sa app."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

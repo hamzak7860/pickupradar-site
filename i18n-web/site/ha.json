@@ -563,8 +563,8 @@
       "text": "Wuraren karɓa da ka ajiye suna zama a wayarka."
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "Sabar mu tana adana rikodi mai sauƙi na kwanakin da kowace waya ke amfani da manhajar, don mu iya ƙidaya direbobi nawa ne ke amfani da PickupRadar da kuma ko suna dawowa. Ba ya ƙunshe da wani wuri, kuma ana adana shi na tsawon watanni 13."
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "Idan ka zaɓi ka ba da izinin ƙididdigar amfani a cikin manhajar, sabar mu tana adana rikodi mai sauƙi na kwanakin da wayarka ke amfani da manhajar da wasu bayanan manhajar, don mu iya ƙidaya direbobi nawa ne ke amfani da PickupRadar da kuma ko suna dawowa. Ba ya ƙunshe da wani wuri daga wayarka, kuma kana iya kashe shi a kowane lokaci a cikin manhajar."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -563,8 +563,8 @@
       "text": "你儲存的取餐點只會保留在你的手機上。"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "我們的伺服器會簡單記錄每支手機使用 App 的日期，以便統計有多少司機使用 PickupRadar，以及他們是否再次使用。記錄中不包含任何位置資訊，保存 13 個月。"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "如果你選擇在 App 中允許使用統計，我們的伺服器會簡單記錄你的手機使用 App 的日期和少量 App 資訊，以便統計有多少司機使用 PickupRadar，以及他們是否再次使用。記錄中不包含來自你手機的任何位置資訊，你可以隨時在 App 中關閉。"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

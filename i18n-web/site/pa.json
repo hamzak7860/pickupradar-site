@@ -563,8 +563,8 @@
       "text": "ਤੁਹਾਡੇ ਸੇਵ ਕੀਤੇ ਪਿਕਅੱਪ ਪੁਆਇੰਟ ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ ਹੀ ਰਹਿੰਦੇ ਹਨ।"
     },
     "privacy.sum.activity": {
-      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
-      "text": "ਸਾਡਾ ਸਰਵਰ ਇਸ ਦਾ ਇੱਕ ਸਧਾਰਨ ਰਿਕਾਰਡ ਰੱਖਦਾ ਹੈ ਕਿ ਹਰ ਫ਼ੋਨ ਕਿਹੜੇ ਦਿਨਾਂ ਵਿੱਚ ਐਪ ਵਰਤਦਾ ਹੈ, ਤਾਂ ਜੋ ਅਸੀਂ ਗਿਣ ਸਕੀਏ ਕਿ ਕਿੰਨੇ ਡਰਾਈਵਰ PickupRadar ਵਰਤਦੇ ਹਨ ਅਤੇ ਕੀ ਉਹ ਵਾਪਸ ਆਉਂਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਕੋਈ ਟਿਕਾਣਾ ਨਹੀਂ ਹੁੰਦਾ ਅਤੇ ਇਸਨੂੰ 13 ਮਹੀਨੇ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. It contains no location from your phone, and you can switch it off at any time in the app.",
+      "text": "ਜੇ ਤੁਸੀਂ ਐਪ ਵਿੱਚ ਵਰਤੋਂ ਦੇ ਅੰਕੜਿਆਂ ਦੀ ਇਜਾਜ਼ਤ ਦੇਣਾ ਚੁਣਦੇ ਹੋ, ਤਾਂ ਸਾਡਾ ਸਰਵਰ ਇਸ ਦਾ ਇੱਕ ਸਧਾਰਨ ਰਿਕਾਰਡ ਅਤੇ ਐਪ ਦੇ ਕੁਝ ਵੇਰਵੇ ਰੱਖਦਾ ਹੈ ਕਿ ਤੁਹਾਡਾ ਫ਼ੋਨ ਕਿਹੜੇ ਦਿਨਾਂ ਵਿੱਚ ਐਪ ਵਰਤਦਾ ਹੈ, ਤਾਂ ਜੋ ਅਸੀਂ ਗਿਣ ਸਕੀਏ ਕਿ ਕਿੰਨੇ ਡਰਾਈਵਰ PickupRadar ਵਰਤਦੇ ਹਨ ਅਤੇ ਕੀ ਉਹ ਵਾਪਸ ਆਉਂਦੇ ਹਨ। ਇਸ ਵਿੱਚ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦਾ ਕੋਈ ਟਿਕਾਣਾ ਨਹੀਂ ਹੁੰਦਾ, ਅਤੇ ਤੁਸੀਂ ਇਸਨੂੰ ਐਪ ਵਿੱਚ ਕਦੇ ਵੀ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ।"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
