@@ -2,7 +2,7 @@
   "language": "wo",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Bérabi jël yi nga denc ñu ngi des ci sa telefon."
+    },
+    "privacy.sum.activity": {
+      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
+      "text": "Sunu server dafay denc ab téere bu yomb ci bés yi telefon bu nekk di jëfandikoo app bi, ngir nu man a waññ ñaata dawalkat ñoo jëfandikoo PickupRadar ak ndax dañuy dellu. Amul benn barab, te dañu koy denc 13 weer."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -919,6 +919,10 @@
       "en": "Your saved pickup points stay on your phone.",
       "note": "Privacy summary point."
     },
+    "privacy.sum.activity": {
+      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
+      "note": "Privacy summary point. Keep PickupRadar. Translate the meaning exactly: the server records only which days each phone uses the app, to count users and returning users; no location; kept 13 months."
+    },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
       "note": "Privacy summary point. Translate the meaning exactly."

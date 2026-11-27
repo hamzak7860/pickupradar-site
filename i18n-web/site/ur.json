@@ -2,7 +2,7 @@
   "language": "ur",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "آپ کے محفوظ کردہ پک اپ پوائنٹس آپ کے فون پر ہی رہتے ہیں۔"
+    },
+    "privacy.sum.activity": {
+      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
+      "text": "ہمارا سرور اس بات کا ایک سادہ ریکارڈ رکھتا ہے کہ ہر فون کن دنوں میں ایپ استعمال کرتا ہے، تاکہ ہم گن سکیں کہ کتنے ڈرائیور PickupRadar استعمال کرتے ہیں اور کیا وہ دوبارہ آتے ہیں۔ اس میں کوئی مقام شامل نہیں ہوتا اور اسے 13 ماہ تک رکھا جاتا ہے۔"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

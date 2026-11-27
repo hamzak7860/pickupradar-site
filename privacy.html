@@ -60,7 +60,7 @@
       </nav>
       <article class="w-doc">
         <h1 class="w-display w-display-page" data-site-i18n="legal.privacyPolicy">Privacy Policy</h1>
-        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-11-26">26 November 2026</time></div>
+        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-11-27">27 November 2026</time></div>
         <p class="w-legal-note" data-site-translated-only hidden data-site-i18n="privacy.notice">The summary and section headings are translated. The full privacy policy is in English, which is the official version.</p>
 
         <section>
@@ -70,6 +70,7 @@
         <li data-site-i18n="privacy.sum.account">You can browse without creating an account. The app creates an anonymous Radar profile for your phone, and an email account is optional.</li>
         <li data-site-i18n="privacy.sum.location">If you allow location, the app uses it while you are using it: to sort nearby pickup points, detect your city and check that you are at a venue when you submit a live report. We do not save your location with your reports. With live wait reports we also save how accurate your phone’s location was (as a range) and, on Android, whether your phone marked it as simulated. These do not show where you were.</li>
         <li data-site-i18n="privacy.sum.saved">Your saved pickup points stay on your phone.</li>
+        <li data-site-i18n="privacy.sum.activity">Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.</li>
         <li data-site-i18n="privacy.sum.noSale">We do not sell your personal information and the app contains no advertising or analytics trackers.</li>
         <li data-site-i18n="privacy.sum.delete">You can delete your Radar profile or account in the app, or ask us by email. See <a data-site-slot="link" href="delete-account.html" data-site-i18n="delete.h1">Delete your account or data</a>.</li>
         </ul>
@@ -94,6 +95,12 @@
         Our server links it to an anonymous Radar profile with an automatically generated Radar name, and gives your phone a random secret code
         so that requests can be matched to it. We use these to run RadarPoints and your contribution history, to apply reporting limits and to
         prevent duplicate or abusive reports. The device ID is not your phone&rsquo;s hardware ID or advertising ID.</p>
+        <p lang="en" dir="ltr"><strong>App activity days.</strong> Our server records each date (in UTC) on which your phone uses the app, linked to an
+        internal reference for your phone. The record is made from requests the app already sends when you open it, return to it or send a report:
+        the app does not send anything extra for it, and it contains no location. We use it only to count, in total, how many phones use
+        PickupRadar each day, week and month, how many are new or returning, and how many send reports. It is not shown to other drivers, not
+        shared, and not used for advertising or to make decisions about you. You can object at any time by emailing
+        <a href="mailto:support@pickupradar.co.uk">support@pickupradar.co.uk</a> with your Radar name: we will delete your phone&rsquo;s activity days and stop recording them.</p>
         <p lang="en" dir="ltr"><strong>Location (only if you allow it).</strong> The app uses your location only while you are using it, never in the background, to:</p>
         <ul lang="en" dir="ltr">
         <li>sort pickup points by distance and show how far away they are;</li>
@@ -177,7 +184,7 @@
         <li><strong>Legitimate interests</strong>: running a useful and reliable pickup-information service for drivers, keeping reports accurate
         (including using your location, if you have allowed the app to access it, to sort nearby pickup points, detect your city and check
         that live reports are made at the venue, and the location checks saved with wait reports), preventing abuse, running RadarPoints, the leaderboard, referrals and
-        in-app messages, and responding to support requests;</li>
+        in-app messages, understanding how many drivers use the app and whether they come back (app activity days), and responding to support requests;</li>
         <li><strong>Providing the service you asked for</strong>: your optional email account;</li>
         <li><strong>Consent</strong>: city launch alerts, early-access emails and the optional email updates you choose on the early-access form. You can
         withdraw it at any time: in the app for city launch alerts, with the unsubscribe link in our emails, or by emailing us;</li>
@@ -222,6 +229,8 @@
         <li><strong>Radar profile, Radar name, RadarPoints, contribution history, device links, referral records and message read status</strong>:
         until you delete your Radar profile or account.</li>
         <li><strong>Email account</strong>: until you delete your account.</li>
+        <li><strong>App activity days</strong>: deleted automatically after 13 months, and straight away when you delete your Radar profile or
+        account or object to them (see <a href="#information-we-collect-and-how-we-use-it">Information we collect</a>).</li>
         <li><strong>Reports (including the location checks saved with wait reports), tags, notes and venue suggestions</strong>: kept to provide venue history and statistics. We do not currently delete them
         after a fixed period. When you delete your profile or account, we replace the device ID on the records linked to your profile with a
         random value and erase the notes on your problem reports and suggestions. The remaining records are de-identified rather than fully
@@ -249,6 +258,7 @@
         <h2 id="your-choices-and-rights" data-site-i18n="privacy.h.rights">Your choices and rights</h2>
         <p lang="en" dir="ltr"><strong>In the app</strong> you can turn location off, keep the leaderboard off, change your Radar name, withdraw city launch alerts and
         delete your Radar profile or account.</p>
+        <p lang="en" dir="ltr"><strong>By email</strong> you can ask us to stop recording your phone&rsquo;s app activity days, and we will delete the ones we hold.</p>
         <p lang="en" dir="ltr">You have the right to ask for access to your personal data, and to ask us to correct it, delete it, restrict or object to
         how we use it, or provide it in a portable format, as well as to withdraw consent. You can also complain to the Information Commissioner&rsquo;s
         Office (ICO) at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk</a>, but we would appreciate the chance to help first.</p>

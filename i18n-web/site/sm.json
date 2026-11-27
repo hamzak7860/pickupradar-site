@@ -2,7 +2,7 @@
   "language": "sm",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "O nofoaga piki na e teuina e tumau i lau telefoni."
+    },
+    "privacy.sum.activity": {
+      "en": "Our server keeps a simple record of the days each phone uses the app, so we can count how many drivers use PickupRadar and whether they come back. It contains no location and is kept for 13 months.",
+      "text": "E teu e la matou server se faamaumauga faigofie o aso e faaaoga ai e telefoni taitasi le app, ina ia mafai ona matou faitau pe toafia avetaavale e faaaogaina PickupRadar ma pe latou te toe foi mai. E leai se nofoaga o i ai, ma e teuina mo le 13 masina."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
