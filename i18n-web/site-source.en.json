@@ -254,7 +254,7 @@
       "note": "Footer heading above privacy and delete account. Do not change the legal pages."
     },
     "shared.tagline": {
-      "en": "Know the wait before you walk in.",
+      "en": "Know the wait before you go.",
       "note": "Homepage heading and the short line under the footer logo."
     },
     "shared.footer.copyright": {
@@ -298,7 +298,7 @@
       "note": "Homepage description for search and social cards. Keep Uber Eats, Deliveroo and Just Eat."
     },
     "home.meta.imageAlt": {
-      "en": "PickupRadar. Know the wait before you walk in.",
+      "en": "PickupRadar. Know the wait before you go.",
       "note": "Description of the homepage share image. Keep PickupRadar."
     },
     "home.hero.lede": {

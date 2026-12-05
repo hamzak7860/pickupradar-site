@@ -39,8 +39,8 @@
       "text": "Legal"
     },
     "shared.tagline": {
-      "en": "Know the wait before you walk in.",
-      "text": "Conoce la espera antes de entrar."
+      "en": "Know the wait before you go.",
+      "text": "Conoce el tiempo de espera antes de ir."
     },
     "shared.footer.copyright": {
       "en": "© 2026 PickupRadar. Independent and not affiliated with Uber Eats, Deliveroo or Just Eat.",
@@ -79,8 +79,8 @@
       "text": "Consulta cuánto esperan los repartidores en restaurantes y tiendas antes de entrar. Para repartidores de Uber Eats, Deliveroo y Just Eat en el Reino Unido. Sin registro."
     },
     "home.meta.imageAlt": {
-      "en": "PickupRadar. Know the wait before you walk in.",
-      "text": "PickupRadar. Conoce la espera antes de entrar."
+      "en": "PickupRadar. Know the wait before you go.",
+      "text": "PickupRadar. Conoce el tiempo de espera antes de ir."
     },
     "home.hero.lede": {
       "en": "Do you deliver for Uber Eats, Deliveroo or Just Eat? See recent pickup waits at restaurants and shops. Avoid long waits. Tap {reportWait} and earn {radarPoints}. No sign-up needed.",
