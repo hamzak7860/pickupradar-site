@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "సమాచారాన్ని ఎంతకాలం ఉంచుతాము మరియు మీ ఇతర హక్కుల పూర్తి వివరాల కోసం మా {privacy} చూడండి."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "ప్రాంతం"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "యూకే"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "అంతర్జాతీయ"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "యూకేలో డెలివరీ చేస్తున్నారా?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "యూకే వెబ్‌సైట్‌కు వెళ్లండి"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "యూకే బయట డెలివరీ చేస్తున్నారా?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "అంతర్జాతీయ వెబ్‌సైట్‌కు వెళ్లండి"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "ఇక్కడే ఉండండి"
     }
   }
 }

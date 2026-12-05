@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Veja nossa {privacy} para todos os detalhes sobre por quanto tempo guardamos informações e seus outros direitos."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Região"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Reino Unido"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Internacional"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Faz entregas no Reino Unido?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Ir para o site do Reino Unido"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Faz entregas fora do Reino Unido?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Ir para o site internacional"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Ficar aqui"
     }
   }
 }

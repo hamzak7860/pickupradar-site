@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Okumanya ebisingawo ku bbanga lye tutereka ebikwata ku bantu n'eddembe lyo eddala, laba {privacy} yaffe."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Ekitundu"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Ensi yonna"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Otuusa ebintu mu UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Genda ku mukutu gwa UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Otuusa ebintu ebweru wa UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Genda ku mukutu gw'ensi yonna"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Sigala wano"
     }
   }
 }

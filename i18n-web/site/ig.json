@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Maka nkọwa zuru ezu gbasara ogologo oge anyị na-edebe ozi na ikike gị ndị ọzọ, lee {privacy} anyị."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Mpaghara"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Mba ụwa"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Ị na-ebuga ihe na UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Gaa na weebụsaịtị UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Ị na-ebuga ihe na mpụga UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Gaa na weebụsaịtị mba ụwa"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Nọrọ ebe a"
     }
   }
 }

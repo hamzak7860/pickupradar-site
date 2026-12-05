@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Gade {privacy} nou an pou tout detay sou konbyen tan nou kenbe enfòmasyon ak lòt dwa ou."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Rejyon"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Wayòm Ini"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Entènasyonal"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "W ap fè livrezon nan Wayòm Ini?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Ale sou sit Wayòm Ini a"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "W ap fè livrezon andeyò Wayòm Ini?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Ale sou sit entènasyonal la"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Rete la a"
     }
   }
 }

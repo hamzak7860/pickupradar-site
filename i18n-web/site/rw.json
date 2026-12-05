@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Ku bisobanuro byuzuye ku gihe tumara tubika amakuru n'ubundi burenganzira bwawe, reba {privacy} yacu."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Akarere"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Mpuzamahanga"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Utwara ibintu mu Bwongereza?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Jya ku rubuga rw'u Bwongereza"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Utwara ibintu hanze y'u Bwongereza?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Jya ku rubuga mpuzamahanga"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Guma hano"
     }
   }
 }

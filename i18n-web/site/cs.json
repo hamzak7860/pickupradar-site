@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Podrobnosti o tom, jak dlouho údaje uchováváme, a o vašich dalších právech najdete v našich {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Region"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Spojené království"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Mezinárodní"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Rozvážíš ve Spojeném království?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Přejít na britský web"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Rozvážíš mimo Spojené království?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Přejít na mezinárodní web"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Zůstat tady"
     }
   }
 }

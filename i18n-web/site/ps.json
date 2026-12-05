@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "د معلوماتو د ساتلو د مودې او ستاسو د نورو حقونو د بشپړو جزئیاتو لپاره زموږ {privacy} وګورئ."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "سیمه"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "بریتانیا"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "نړیوال"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "په بریتانیا کې سپارنه کوئ؟"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "د بریتانیا ویب پاڼې ته لاړ شئ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "له بریتانیا بهر سپارنه کوئ؟"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "نړیوالې ویب پاڼې ته لاړ شئ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "همدلته پاتې شئ"
     }
   }
 }

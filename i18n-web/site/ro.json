@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Pentru detalii complete despre cât timp păstrăm informațiile și despre celelalte drepturi ale dvs., consultați {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Regiune"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Regatul Unit"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Internațional"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Livrezi în Regatul Unit?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Mergi la site-ul pentru Regatul Unit"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Livrezi în afara Regatului Unit?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Mergi la site-ul internațional"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Rămâi aici"
     }
   }
 }

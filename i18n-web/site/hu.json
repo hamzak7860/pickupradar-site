@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Az adatok megőrzési idejéről és további jogaidról az {privacy} tartalmaz részletes tájékoztatást."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Régió"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Egyesült Királyság"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Nemzetközi"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Az Egyesült Királyságban szállítasz?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Váltás a brit webhelyre"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Az Egyesült Királyságon kívül szállítasz?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Váltás a nemzetközi webhelyre"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Maradok itt"
     }
   }
 }

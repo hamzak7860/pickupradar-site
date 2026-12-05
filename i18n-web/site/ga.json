@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Le haghaidh sonraí iomlána faoi cá fhad a choinnímid faisnéis agus faoi do chearta eile, féach ár {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Réigiún"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "RA"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Idirnáisiúnta"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Ag seachadadh sa RA?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Téigh go dtí suíomh an RA"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Ag seachadadh lasmuigh den RA?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Téigh go dtí an suíomh idirnáisiúnta"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Fan anseo"
     }
   }
 }

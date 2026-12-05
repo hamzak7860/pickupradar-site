@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "请参阅我们的{privacy}，了解我们保留信息的时间以及你的其他权利。"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "地区"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "英国"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "国际"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "在英国送餐吗？"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "切换到英国网站"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "在英国以外送餐吗？"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "切换到国际网站"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "留在此页"
     }
   }
 }

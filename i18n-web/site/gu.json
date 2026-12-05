@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "અમે માહિતી કેટલો સમય રાખીએ છીએ અને તમારા અન્ય અધિકારોની સંપૂર્ણ વિગતો માટે અમારી {privacy} જુઓ."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "પ્રદેશ"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "યુકે"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "આંતરરાષ્ટ્રીય"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "યુકેમાં ડિલિવરી કરો છો?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "યુકે વેબસાઇટ પર જાઓ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "યુકેની બહાર ડિલિવરી કરો છો?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "આંતરરાષ્ટ્રીય વેબસાઇટ પર જાઓ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "અહીં જ રહો"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "За пълни подробности колко дълго пазим информацията и за другите ви права вижте нашата {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Регион"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Великобритания"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Международен"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Доставяш във Великобритания?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Към сайта за Великобритания"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Доставяш извън Великобритания?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Към международния сайт"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Остани тук"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Докладніше про строки зберігання даних та інші ваші права — у нашій {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Регіон"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Велика Британія"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Міжнародний"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Доставляєте у Великій Британії?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Перейти на сайт для Великої Британії"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Доставляєте за межами Великої Британії?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Перейти на міжнародний сайт"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Залишитися тут"
     }
   }
 }

@@ -915,6 +915,65 @@ body.page-home #live-preview {
   line-height: 1.5;
 }
 
+/* ---------- Regional website suggestion and footer region links ---------- */
+
+.w-region {
+  background: var(--w-panel);
+  border-bottom: 1px solid var(--w-line);
+}
+
+.w-region-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.w-region-text {
+  margin: 0;
+  color: var(--w-paper);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.w-region-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.w-region-go,
+.w-region-stay {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.w-region-go { background: var(--w-radar); color: var(--w-go-ink); }
+
+.w-region-go:hover { text-decoration: none; filter: brightness(1.06); }
+
+.w-region-stay {
+  border: 1px solid var(--w-line-2);
+  background: transparent;
+  color: var(--w-mist);
+  cursor: pointer;
+}
+
+.w-region-stay:hover { background: var(--w-panel-2); color: var(--w-paper); }
+
+.w-footer-region {
+  margin: 28px 0 0;
+  font-size: 14px;
+}
+
+.w-footer-region strong { color: var(--w-paper); font-weight: 700; }
+
 /* ---------- Inner pages ---------- */
 
 .w-page-hero {

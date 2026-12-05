@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "ਅਸੀਂ ਜਾਣਕਾਰੀ ਕਿੰਨੀ ਦੇਰ ਰੱਖਦੇ ਹਾਂ ਅਤੇ ਤੁਹਾਡੇ ਹੋਰ ਅਧਿਕਾਰਾਂ ਬਾਰੇ ਪੂਰੀ ਜਾਣਕਾਰੀ ਲਈ ਸਾਡੀ {privacy} ਦੇਖੋ।"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "ਖੇਤਰ"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "ਯੂਕੇ"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "ਅੰਤਰਰਾਸ਼ਟਰੀ"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "ਕੀ ਤੁਸੀਂ ਯੂਕੇ ਵਿੱਚ ਡਿਲਿਵਰੀ ਕਰਦੇ ਹੋ?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "ਯੂਕੇ ਵੈੱਬਸਾਈਟ 'ਤੇ ਜਾਓ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "ਕੀ ਤੁਸੀਂ ਯੂਕੇ ਤੋਂ ਬਾਹਰ ਡਿਲਿਵਰੀ ਕਰਦੇ ਹੋ?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਵੈੱਬਸਾਈਟ 'ਤੇ ਜਾਓ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "ਇੱਥੇ ਹੀ ਰਹੋ"
     }
   }
 }

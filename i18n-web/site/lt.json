@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Išsamiau apie tai, kiek laiko saugome informaciją, ir apie kitas jūsų teises skaitykite mūsų {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Regionas"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "JK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Tarptautinė"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Pristatai Jungtinėje Karalystėje?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Pereiti į JK svetainę"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Pristatai už Jungtinės Karalystės ribų?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Pereiti į tarptautinę svetainę"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Likti čia"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Lisätietoja siitä, kuinka kauan säilytämme tietoja, ja muista oikeuksistasi löydät tästä: {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Alue"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Iso-Britannia"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Kansainvälinen"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Toimitatko Isossa-Britanniassa?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Siirry Ison-Britannian sivustolle"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Toimitatko Ison-Britannian ulkopuolella?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Siirry kansainväliselle sivustolle"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Pysy täällä"
     }
   }
 }

@@ -256,6 +256,14 @@
     line('delete.kept.support', '{lead} about your request, for as long as we need them to deal with it.', '{lead} is the bold start.', { domSlots: ['lead'] });
     line('delete.kept.supportLead', 'Support emails', 'Bold start of the list item.');
     line('delete.kept.more', 'See our {privacy} for full details of how long we keep information and your other rights.', '{privacy} is the link to the privacy policy.', { domSlots: ['privacy'] });
+    line('region.label', 'Region', 'Label before the UK and International website links in the footer. Also the accessible name of the region suggestion bar.');
+    line('region.uk', 'UK', 'Short name of the UK website (pickupradar.co.uk) in the footer region links. Means the United Kingdom.');
+    line('region.intl', 'International', 'Short name of the international website (pickupradar.com) in the footer region links.');
+    line('region.toUk.title', 'Delivering in the UK?', 'Suggestion bar on pickupradar.com shown to visitors whose device is on UK time.');
+    line('region.toUk.action', 'Switch to UK website', 'Button in the suggestion bar. Opens pickupradar.co.uk.');
+    line('region.toIntl.title', 'Delivering outside the UK?', 'Suggestion bar on pickupradar.co.uk shown to visitors whose device is not on UK time.');
+    line('region.toIntl.action', 'Switch to international website', 'Button in the suggestion bar. Opens pickupradar.com.');
+    line('region.stay', 'Stay here', 'Button in the suggestion bar. Closes it and keeps the visitor on this website.');
     return text;
   })()
   /* SITE_TEXT_END */
@@ -1025,6 +1033,161 @@
     if (event.key !== STORAGE_KEY || !event.newValue || event.newValue === languageCode || !known(event.newValue)) return;
     applyLanguage(event.newValue, { persist: false, notify: false });
   });
+
+  // Regional websites: pickupradar.co.uk is for UK drivers, pickupradar.com for everyone else.
+  // Only a dismissible suggestion, never a redirect. The device time zone decides whether to
+  // suggest the other website; an unknown time zone suggests nothing. Nothing about location is
+  // stored: only the visitor's own choice ("uk" or "intl"), per website (storage is per domain,
+  // so the switch link carries ?region= and the other website records the same choice).
+  var SITE_REGION = 'uk';
+  var REGION_KEY = 'pickupradar_region_choice_v1';
+  var REGION_HOSTS = { uk: 'https://pickupradar.co.uk', intl: 'https://pickupradar.com' };
+  // Pages that exist on both websites. Anything else (404) switches to the other homepage.
+  var REGION_PAGES = { '/': 1, '/index.html': 1, '/app.html': 1, '/early-access.html': 1, '/support.html': 1, '/privacy.html': 1, '/delete-account.html': 1 };
+  // The suggestion bar never interrupts support, privacy, account deletion or error pages.
+  var REGION_BANNER_PAGES = { '/': 1, '/index.html': 1, '/app.html': 1, '/early-access.html': 1 };
+  var UK_TIME_ZONES = { 'Europe/London': 1, 'Europe/Belfast': 1, 'Europe/Jersey': 1, 'Europe/Guernsey': 1, 'Europe/Isle_of_Man': 1, 'GB': 1, 'GB-Eire': 1 };
+  var TRACKING_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+
+  function readRegionChoice() {
+    try {
+      var value = localStorage.getItem(REGION_KEY);
+      return value === 'uk' || value === 'intl' ? value : null;
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function saveRegionChoice(value) {
+    try {
+      localStorage.setItem(REGION_KEY, value);
+    } catch (error) {
+      // Storage blocked: the bar may be offered again on the next page.
+    }
+  }
+
+  function deviceRegion() {
+    var zone = '';
+    try {
+      zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+    } catch (error) {
+      zone = '';
+    }
+    if (!zone || /^(UTC|UCT|GMT|Etc\/|Universal|Zulu)/i.test(zone)) return null;
+    return UK_TIME_ZONES[zone] ? 'uk' : 'intl';
+  }
+
+  function regionUrl(target) {
+    var path = REGION_PAGES[location.pathname] ? location.pathname : '/';
+    var out = ['region=' + target];
+    var chosenLanguage = readSaved();
+    if (chosenLanguage) out.push('lang=' + encodeURIComponent(chosenLanguage));
+    var current = null;
+    try { current = new URLSearchParams(location.search); } catch (error) { current = null; }
+    if (current) {
+      TRACKING_PARAMS.forEach(function (name) {
+        var value = current.get(name);
+        if (value) out.push(name + '=' + encodeURIComponent(value));
+      });
+    }
+    var hash = path === location.pathname ? location.hash : '';
+    return REGION_HOSTS[target] + path + '?' + out.join('&') + hash;
+  }
+
+  // Arriving from the other website: record the choice and language, then tidy the address bar
+  // (marketing parameters stay).
+  (function readIncomingRegion() {
+    var params = null;
+    try { params = new URLSearchParams(location.search); } catch (error) { return; }
+    var incoming = params.get('region');
+    var incomingLanguage = params.get('lang');
+    if (!incoming && !incomingLanguage) return;
+    if (incoming === SITE_REGION) saveRegionChoice(incoming);
+    if (incomingLanguage && known(incomingLanguage)) save(incomingLanguage);
+    params.delete('region');
+    params.delete('lang');
+    var rest = params.toString();
+    try {
+      history.replaceState(history.state, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+    } catch (error) {
+      // Older browsers keep the parameters in the address bar; nothing else changes.
+    }
+  })();
+
+  function regionLink(target, labelKey, english) {
+    var el;
+    if (target === SITE_REGION) {
+      el = document.createElement('strong');
+      el.setAttribute('aria-current', 'true');
+    } else {
+      el = document.createElement('a');
+      el.href = regionUrl(target);
+      el.addEventListener('click', function (event) {
+        saveRegionChoice(target);
+        event.currentTarget.href = regionUrl(target);
+      });
+    }
+    el.setAttribute('data-site-i18n', labelKey);
+    el.textContent = english;
+    return el;
+  }
+
+  (function addFooterRegion() {
+    var wrap = document.querySelector('.w-footer .w-wrap');
+    if (!wrap) return;
+    var row = document.createElement('p');
+    row.className = 'w-footer-region';
+    var label = document.createElement('span');
+    label.setAttribute('data-site-i18n', 'region.label');
+    label.textContent = 'Region';
+    row.appendChild(label);
+    row.appendChild(document.createTextNode(': '));
+    row.appendChild(regionLink('uk', 'region.uk', 'UK'));
+    row.appendChild(document.createTextNode(' · '));
+    row.appendChild(regionLink('intl', 'region.intl', 'International'));
+    var small = wrap.querySelector('.w-footer-small');
+    wrap.insertBefore(row, small || null);
+  })();
+
+  (function addRegionBanner() {
+    if (!REGION_BANNER_PAGES[location.pathname]) return;
+    if (readRegionChoice()) return;
+    var device = deviceRegion();
+    if (!device || device === SITE_REGION) return;
+    var toUk = device === 'uk';
+    var bar = document.createElement('div');
+    bar.className = 'w-region';
+    bar.setAttribute('role', 'region');
+    bar.setAttribute('data-site-i18n-aria', 'region.label');
+    bar.setAttribute('aria-label', 'Region');
+    var inner = document.createElement('div');
+    inner.className = 'w-wrap w-region-inner';
+    var title = document.createElement('p');
+    title.className = 'w-region-text';
+    title.setAttribute('data-site-i18n', toUk ? 'region.toUk.title' : 'region.toIntl.title');
+    title.textContent = toUk ? 'Delivering in the UK?' : 'Delivering outside the UK?';
+    var actions = document.createElement('div');
+    actions.className = 'w-region-actions';
+    var go = regionLink(device, toUk ? 'region.toUk.action' : 'region.toIntl.action', toUk ? 'Switch to UK website' : 'Switch to international website');
+    go.className = 'w-region-go';
+    var stay = document.createElement('button');
+    stay.type = 'button';
+    stay.className = 'w-region-stay';
+    stay.setAttribute('data-site-i18n', 'region.stay');
+    stay.textContent = 'Stay here';
+    stay.addEventListener('click', function () {
+      saveRegionChoice(SITE_REGION);
+      if (bar.parentNode) bar.parentNode.removeChild(bar);
+    });
+    actions.appendChild(go);
+    actions.appendChild(stay);
+    inner.appendChild(title);
+    inner.appendChild(actions);
+    bar.appendChild(inner);
+    var siteHeader = document.querySelector('[data-site-header]');
+    if (siteHeader && siteHeader.parentNode) siteHeader.parentNode.insertBefore(bar, siteHeader);
+    else document.body.insertBefore(bar, document.body.firstChild);
+  })();
 
   var savedLanguage = readSaved();
   var initialLanguage = savedLanguage || detectBrowser() || 'en';

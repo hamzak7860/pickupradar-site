@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Untuk butiran penuh tentang berapa lama kami menyimpan maklumat dan hak anda yang lain, lihat {privacy} kami."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Wilayah"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Antarabangsa"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Menghantar di UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Tukar ke laman web UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Menghantar di luar UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Tukar ke laman web antarabangsa"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Kekal di sini"
     }
   }
 }

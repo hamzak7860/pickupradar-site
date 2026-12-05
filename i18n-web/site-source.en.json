@@ -1143,6 +1143,38 @@
         "privacy"
       ],
       "note": "{privacy} is the link to the privacy policy."
+    },
+    "region.label": {
+      "en": "Region",
+      "note": "Label before the UK and International website links in the footer. Also the accessible name of the region suggestion bar."
+    },
+    "region.uk": {
+      "en": "UK",
+      "note": "Short name of the UK website (pickupradar.co.uk) in the footer region links. Means the United Kingdom."
+    },
+    "region.intl": {
+      "en": "International",
+      "note": "Short name of the international website (pickupradar.com) in the footer region links."
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "note": "Suggestion bar on pickupradar.com shown to visitors whose device is on UK time."
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "note": "Button in the suggestion bar. Opens pickupradar.co.uk."
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "note": "Suggestion bar on pickupradar.co.uk shown to visitors whose device is not on UK time."
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "note": "Button in the suggestion bar. Opens pickupradar.com."
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "note": "Button in the suggestion bar. Closes it and keeps the visitor on this website."
     }
   }
 }

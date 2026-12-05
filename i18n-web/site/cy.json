@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Am fanylion llawn am ba hyd rydym yn cadw gwybodaeth a'ch hawliau eraill, gweler ein {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Rhanbarth"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "DU"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Rhyngwladol"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Yn danfon yn y DU?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Newid i wefan y DU"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Yn danfon y tu allan i'r DU?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Newid i'r wefan ryngwladol"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Aros yma"
     }
   }
 }

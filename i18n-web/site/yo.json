@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Fún àlàyé kíkún nípa bí ó ti pẹ́ tó tí a ń tọ́jú ìwífún àti àwọn ẹ̀tọ́ rẹ mìíràn, wo {privacy} wa."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Agbègbè"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Àgbáyé"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Ṣé o ń kó ẹrù ní UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Lọ sí ojú-òpó UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Ṣé o ń kó ẹrù ní ìta UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Lọ sí ojú-òpó àgbáyé"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Dúró síbí"
     }
   }
 }

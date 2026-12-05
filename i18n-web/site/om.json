@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Odeeffannoo hammam akka turfannuu fi mirgoota kee biroo irratti bal'ina guutuu argachuuf, {privacy} keenya ilaali."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Naannoo"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Idil-addunyaa"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "UK keessatti geejjibsituu?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Gara marsariitii UK deemi"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "UK alatti geejjibsituu?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Gara marsariitii idil-addunyaa deemi"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Asuma turi"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Για πλήρεις λεπτομέρειες σχετικά με το πόσο καιρό διατηρούμε τα στοιχεία και τα άλλα δικαιώματά σας, δείτε την {privacy} μας."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Περιοχή"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Ηνωμένο Βασίλειο"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Διεθνής"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Κάνεις διανομές στο Ηνωμένο Βασίλειο;"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Μετάβαση στον ιστότοπο του ΗΒ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Κάνεις διανομές εκτός Ηνωμένου Βασιλείου;"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Μετάβαση στον διεθνή ιστότοπο"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Μείνε εδώ"
     }
   }
 }

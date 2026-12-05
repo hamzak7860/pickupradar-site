@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "ہم معلومات کتنی دیر رکھتے ہیں اور آپ کے دیگر حقوق کی مکمل تفصیل کے لیے ہماری {privacy} دیکھیں۔"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "علاقہ"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "برطانیہ"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "بین الاقوامی"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "کیا آپ برطانیہ میں ڈیلیوری کرتے ہیں؟"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "برطانیہ کی ویب سائٹ پر جائیں"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "کیا آپ برطانیہ سے باہر ڈیلیوری کرتے ہیں؟"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "بین الاقوامی ویب سائٹ پر جائیں"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "یہیں رہیں"
     }
   }
 }

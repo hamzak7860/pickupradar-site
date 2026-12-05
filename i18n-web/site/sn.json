@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Kuti uwane ruzivo rwakazara pamusoro pekuti tinochengeta ruzivo kwenguva yakareba sei nedzimwe kodzero dzako, ona {privacy} yedu."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Dunhu"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Pasi rose"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Unounza zvinhu muUK here?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Enda kuwebhusaiti yeUK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Unounza zvinhu kunze kweUK here?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Enda kuwebhusaiti yepasi rose"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Gara pano"
     }
   }
 }

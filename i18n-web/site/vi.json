@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Để biết đầy đủ chúng tôi lưu giữ thông tin bao lâu và các quyền khác của bạn, hãy xem {privacy} của chúng tôi."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Khu vực"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Vương quốc Anh"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Quốc tế"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Bạn giao hàng ở Vương quốc Anh?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Chuyển sang trang web Vương quốc Anh"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Bạn giao hàng ngoài Vương quốc Anh?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Chuyển sang trang web quốc tế"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Ở lại đây"
     }
   }
 }

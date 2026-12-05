@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "ሓበሬታ ንኽንደይ ግዜ ከም እንሕዝን ካልኦት መሰላትኩምን ምሉእ ዝርዝር ንምርካብ {privacy} ና ርኣዩ።"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "ዞባ"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "ዓባይ ብሪጣንያ"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "ዓለምለኻዊ"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "ኣብ ዓባይ ብሪጣንያ ተብጽሕ ዲኻ?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "ናብ መርበብ ሓበሬታ ዓባይ ብሪጣንያ ኪድ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "ካብ ዓባይ ብሪጣንያ ወጻኢ ተብጽሕ ዲኻ?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "ናብ ዓለምለኻዊ መርበብ ሓበሬታ ኪድ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "ኣብዚ ጽናሕ"
     }
   }
 }

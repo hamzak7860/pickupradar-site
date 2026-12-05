@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Don cikakken bayani kan tsawon lokacin da muke ajiye bayanai da sauran haƙƙoƙinka, duba {privacy} ɗinmu."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Yanki"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Birtaniya"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Na duniya"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Kana kai kaya a Birtaniya?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Je zuwa shafin Birtaniya"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Kana kai kaya a wajen Birtaniya?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Je zuwa shafin na duniya"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Zauna nan"
     }
   }
 }

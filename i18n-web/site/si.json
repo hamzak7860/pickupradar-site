@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "අප තොරතුරු කොපමණ කාලයක් තබා ගන්නේද සහ ඔබේ අනෙකුත් අයිතිවාසිකම් පිළිබඳ සම්පූර්ණ විස්තර සඳහා අපගේ {privacy} බලන්න."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "කලාපය"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "එක්සත් රාජධානිය"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "ජාත්‍යන්තර"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "එක්සත් රාජධානියේ බෙදාහරිනවාද?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "එක්සත් රාජධානියේ වෙබ් අඩවියට යන්න"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "එක්සත් රාජධානියෙන් පිටත බෙදාහරිනවාද?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "ජාත්‍යන්තර වෙබ් අඩවියට යන්න"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "මෙහිම සිටින්න"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "தகவலை எவ்வளவு காலம் வைத்திருக்கிறோம் மற்றும் உங்கள் பிற உரிமைகள் பற்றிய முழு விவரங்களுக்கு எங்கள் {privacy} பார்க்கவும்."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "பிராந்தியம்"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "யுகே"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "சர்வதேச"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "யுகேவில் டெலிவரி செய்கிறீர்களா?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "யுகே இணையதளத்திற்குச் செல்லவும்"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "யுகேவுக்கு வெளியே டெலிவரி செய்கிறீர்களா?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "சர்வதேச இணையதளத்திற்குச் செல்லவும்"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "இங்கேயே இருங்கள்"
     }
   }
 }

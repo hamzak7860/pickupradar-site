@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "정보 보관 기간과 기타 권리에 대한 자세한 내용은 {privacy}을(를) 참고하세요."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "지역"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "영국"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "국제"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "영국에서 배달하시나요?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "영국 웹사이트로 이동"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "영국 밖에서 배달하시나요?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "국제 웹사이트로 이동"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "여기 있기"
     }
   }
 }

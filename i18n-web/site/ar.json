@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "راجع {privacy} لمعرفة كل التفاصيل حول مدة احتفاظنا بالمعلومات وحقوقك الأخرى."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "المنطقة"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "المملكة المتحدة"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "دولي"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "هل توصّل الطلبات في المملكة المتحدة؟"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "الانتقال إلى موقع المملكة المتحدة"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "هل توصّل الطلبات خارج المملكة المتحدة؟"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "الانتقال إلى الموقع الدولي"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "البقاء هنا"
     }
   }
 }

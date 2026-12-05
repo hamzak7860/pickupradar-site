@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "情報の保存期間やその他の権利の詳細は、{privacy}をご覧ください。"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "地域"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "英国"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "国際"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "英国で配達していますか？"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "英国版サイトへ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "英国以外で配達していますか？"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "国際版サイトへ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "このまま見る"
     }
   }
 }

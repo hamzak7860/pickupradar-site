@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Bilgileri ne kadar süre sakladığımız ve diğer haklarınızla ilgili tüm ayrıntılar için {privacy} sayfamıza bakın."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Bölge"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Birleşik Krallık"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Uluslararası"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Birleşik Krallık'ta teslimat mı yapıyorsun?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Birleşik Krallık sitesine geç"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Birleşik Krallık dışında teslimat mı yapıyorsun?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Uluslararası siteye geç"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Burada kal"
     }
   }
 }

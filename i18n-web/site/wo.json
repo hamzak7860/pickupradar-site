@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Ngir xam lépp ci lu tollu ban diir lanuy denc xibaar ak say yeneen sañ-sañ, xoolal sunu {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Gox"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Àddina"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Danga yóbbu ay ndab ci UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Dem ci sit bu UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Danga yóbbu ay ndab ci biti UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Dem ci sit bu àddina"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Des fi"
     }
   }
 }

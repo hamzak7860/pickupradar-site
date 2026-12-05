@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "വിവരങ്ങൾ എത്രകാലം സൂക്ഷിക്കുന്നുവെന്നും നിങ്ങളുടെ മറ്റ് അവകാശങ്ങളെക്കുറിച്ചുമുള്ള പൂർണ്ണ വിവരങ്ങൾക്ക് ഞങ്ങളുടെ {privacy} കാണുക."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "പ്രദേശം"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "യുകെ"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "അന്താരാഷ്ട്ര"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "യുകെയിൽ ഡെലിവറി ചെയ്യുന്നുണ്ടോ?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "യുകെ വെബ്സൈറ്റിലേക്ക് മാറുക"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "യുകെയ്ക്ക് പുറത്ത് ഡെലിവറി ചെയ്യുന്നുണ്ടോ?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "അന്താരാഷ്ട്ര വെബ്സൈറ്റിലേക്ക് മാറുക"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "ഇവിടെ തുടരുക"
     }
   }
 }

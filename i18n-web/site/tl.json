@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Para sa buong detalye kung gaano katagal namin itinatago ang impormasyon at ang iba mo pang karapatan, tingnan ang aming {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Rehiyon"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Internasyonal"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Nagde-deliver ka sa UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Lumipat sa website ng UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Nagde-deliver ka sa labas ng UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Lumipat sa internasyonal na website"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Manatili rito"
     }
   }
 }

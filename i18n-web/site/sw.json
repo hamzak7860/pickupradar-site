@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Kwa maelezo kamili kuhusu muda tunaohifadhi taarifa na haki zako nyingine, tazama {privacy} yetu."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Eneo"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Uingereza"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Kimataifa"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Unasafirisha bidhaa Uingereza?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Nenda kwenye tovuti ya Uingereza"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Unasafirisha bidhaa nje ya Uingereza?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Nenda kwenye tovuti ya kimataifa"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Baki hapa"
     }
   }
 }

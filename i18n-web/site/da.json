@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Se vores {privacy} for alle detaljer om, hvor længe vi opbevarer oplysninger, og om dine øvrige rettigheder."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Region"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Storbritannien"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "International"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Leverer du i Storbritannien?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Skift til den britiske hjemmeside"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Leverer du uden for Storbritannien?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Skift til den internationale hjemmeside"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Bliv her"
     }
   }
 }

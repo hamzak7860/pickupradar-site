@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "ดูรายละเอียดทั้งหมดเกี่ยวกับระยะเวลาที่เราเก็บข้อมูลและสิทธิ์อื่น ๆ ของคุณได้ใน{privacy}ของเรา"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "ภูมิภาค"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "สหราชอาณาจักร"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "นานาชาติ"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "ส่งของในสหราชอาณาจักรใช่ไหม"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "ไปที่เว็บไซต์สหราชอาณาจักร"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "ส่งของนอกสหราชอาณาจักรใช่ไหม"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "ไปที่เว็บไซต์นานาชาติ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "อยู่ที่นี่ต่อ"
     }
   }
 }

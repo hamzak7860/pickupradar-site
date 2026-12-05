@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "መረጃን ለምን ያህል ጊዜ እንደምናቆይ እና ስለሌሎች መብቶችዎ ሙሉ ዝርዝር ለማግኘት የእኛን {privacy} ይመልከቱ።"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "ክልል"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "ዩኬ"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "ዓለም አቀፍ"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "በዩኬ ውስጥ ያደርሳሉ?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "ወደ ዩኬ ድር ጣቢያ ይቀይሩ"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "ከዩኬ ውጭ ያደርሳሉ?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "ወደ ዓለም አቀፍ ድር ጣቢያ ይቀይሩ"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "እዚህ ይቆዩ"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Sɛ wopɛ nsɛm nyinaa a ɛfa berɛ dodoɔ a yɛkora nsɛm ne wo hokwan afoforɔ ho a, hwɛ yɛn {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Mantam"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Amanaman ntam"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Wode nneɛma kɔma nnipa wɔ UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Kɔ UK wɛbsaet no so"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Wode nneɛma kɔma nnipa wɔ UK akyi?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Kɔ amanaman ntam wɛbsaet no so"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Tena ha"
     }
   }
 }

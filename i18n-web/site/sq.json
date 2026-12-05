@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Për hollësi të plota mbi sa kohë e ruajmë informacionin dhe të drejtat tuaja të tjera, shihni {privacy} tonë."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Rajoni"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "MB"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Ndërkombëtar"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Bën shpërndarje në MB?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Kalo te faqja e MB-së"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Bën shpërndarje jashtë MB-së?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Kalo te faqja ndërkombëtare"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Qëndro këtu"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "আমরা কতদিন তথ্য রাখি এবং আপনার অন্যান্য অধিকার সম্পর্কে সম্পূর্ণ বিবরণের জন্য আমাদের {privacy} দেখুন।"
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "অঞ্চল"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "যুক্তরাজ্য"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "আন্তর্জাতিক"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "যুক্তরাজ্যে ডেলিভারি করেন?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "যুক্তরাজ্যের ওয়েবসাইটে যান"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "যুক্তরাজ্যের বাইরে ডেলিভারি করেন?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "আন্তর্জাতিক ওয়েবসাইটে যান"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "এখানেই থাকুন"
     }
   }
 }

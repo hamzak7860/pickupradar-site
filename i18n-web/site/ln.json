@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Mpo na koyeba malamu ntango boni tobombaka bansango mpe makoki na yo mosusu, tala {privacy} na biso."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Etúká"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Mokili mobimba"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Ozali kokaba biloko na UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Kende na site ya UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Ozali kokaba biloko libándá ya UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Kende na site ya mokili mobimba"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Fánda awa"
     }
   }
 }

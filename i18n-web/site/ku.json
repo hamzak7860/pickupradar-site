@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Ji bo hûrguliyên tevahî li ser ka em agahiyan çiqas dem diparêzin û mafên te yên din, li {privacy} ya me binêre."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Herêm"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "Brîtanya"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Navneteweyî"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Tu li Brîtanyayê gihandinê dikî?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Here malpera Brîtanyayê"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Tu li derveyî Brîtanyayê gihandinê dikî?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Here malpera navneteweyî"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Li vir bimîne"
     }
   }
 }

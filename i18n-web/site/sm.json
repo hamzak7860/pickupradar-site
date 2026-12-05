@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Mo faamatalaga atoa e uiga i le umi matou te teuina ai faamatalaga ma au isi aia tatau, tagai i la matou {privacy}."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Itulagi"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Fa'avaomalo"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "O e momoli i le UK?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "Alu i le upega tafa'ilagi a le UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "O e momoli i fafo atu o le UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "Alu i le upega tafa'ilagi fa'avaomalo"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Nofo iinei"
     }
   }
 }

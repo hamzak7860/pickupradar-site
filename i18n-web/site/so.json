@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "Faahfaahin buuxda oo ku saabsan muddada aan haynno macluumaadka iyo xuquuqdaada kale, eeg {privacy} -ayada."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "Gobol"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "UK"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "Caalami"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "Ma ku keentaa Boqortooyada Midowday?"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "U gudub degelka UK"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "Ma ku keentaa meel ka baxsan UK?"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "U gudub degelka caalamiga ah"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "Halkan joog"
     }
   }
 }

@@ -741,6 +741,38 @@
     "delete.kept.more": {
       "en": "See our {privacy} for full details of how long we keep information and your other rights.",
       "text": "برای جزئیات کامل دربارهٔ مدت نگهداری معلومات و دیگر حقوق خود، {privacy} ما را ببینید."
+    },
+    "region.label": {
+      "en": "Region",
+      "text": "منطقه"
+    },
+    "region.uk": {
+      "en": "UK",
+      "text": "بریتانیا"
+    },
+    "region.intl": {
+      "en": "International",
+      "text": "بین‌المللی"
+    },
+    "region.toUk.title": {
+      "en": "Delivering in the UK?",
+      "text": "در بریتانیا انتقال می‌کنید؟"
+    },
+    "region.toUk.action": {
+      "en": "Switch to UK website",
+      "text": "رفتن به ویب‌سایت بریتانیا"
+    },
+    "region.toIntl.title": {
+      "en": "Delivering outside the UK?",
+      "text": "بیرون از بریتانیا انتقال می‌کنید؟"
+    },
+    "region.toIntl.action": {
+      "en": "Switch to international website",
+      "text": "رفتن به ویب‌سایت بین‌المللی"
+    },
+    "region.stay": {
+      "en": "Stay here",
+      "text": "همین‌جا بمانید"
     }
   }
 }
