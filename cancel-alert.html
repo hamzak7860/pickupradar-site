@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="referrer" content="no-referrer" />
+  <title>Cancel your city alert — PickupRadar</title>
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="icon" href="/assets/favicon-16.png" type="image/png" sizes="16x16" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
+  <meta name="theme-color" content="#071018" />
+  <link rel="preload" href="/assets/fonts/archivo-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/site.css?v=20261205r" />
+  <style>
+    .ca-card { max-width: 560px; margin: 0 auto 64px; }
+    .ca-card h1 { margin: 0 0 12px; }
+    .ca-card p { margin: 0 0 16px; }
+    .ca-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+    .ca-actions .w-btn { min-height: 48px; }
+    .ca-status { min-height: 24px; }
+    .ca-muted { color: var(--w-mist, #89A0B8); font-size: 15px; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="w-header">
+    <div class="w-wrap w-header-inner">
+      <a class="w-brand" href="/index.html" aria-label="PickupRadar home">
+        <img src="/assets/pickupradar-mark-96.png" alt="" width="40" height="40" />
+        <span>Pickup<span class="w-radar-word">Radar</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="w-page-hero">
+      <div class="w-wrap">
+        <div class="w-card ca-card">
+          <h1 class="w-h3" id="ca-title">Cancel your city alert</h1>
+          <p class="ca-status" id="ca-text" role="status" aria-live="polite">Checking your link…</p>
+          <div class="ca-actions" id="ca-actions" hidden>
+            <button type="button" class="w-btn w-btn-go" id="ca-cancel">Cancel this alert</button>
+            <a class="w-btn w-btn-quiet" href="/index.html" id="ca-keep">Keep my alert</a>
+          </div>
+          <p class="ca-muted" id="ca-help">Questions? Email <a href="mailto:support@pickupradar.co.uk">support@pickupradar.co.uk</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function () {
+    // Which PickupRadar project to call. Only these two are accepted; live is the default.
+    var PROJECTS = { jvsseskherxmtcuumldq: true, rfxnolewwvkdwhxwsivg: true };
+    var LIVE = "jvsseskherxmtcuumldq";
+    var q = new URLSearchParams(window.location.search);
+    var token = q.get("t") || "";
+    var project = PROJECTS[q.get("p")] ? q.get("p") : LIVE;
+    var es = (q.get("lang") || "").toLowerCase().indexOf("es") === 0;
+    // Keep the link out of the address bar and history once read.
+    try { history.replaceState(null, "", window.location.pathname); } catch (e) {}
+
+    var S = es ? {
+      title: "Cancelar tu aviso de ciudad",
+      checking: "Comprobando tu enlace…",
+      ask: "¿Quieres dejar de recibir el aviso de PickupRadar para {city}? No te enviaremos ningún correo sobre esta ciudad.",
+      cancel: "Cancelar este aviso",
+      keep: "Mantener mi aviso",
+      working: "Cancelando…",
+      done: "Listo. Tu aviso para {city} está cancelado y borramos tu correo de esta lista.",
+      already: "Este aviso ya está cancelado. No tienes que hacer nada más.",
+      invalid: "Este enlace no es válido o ha caducado. Si quieres cancelar un aviso, responde al correo que te enviamos.",
+      error: "No pudimos completar esto ahora. Inténtalo de nuevo en unos minutos.",
+      help: "¿Preguntas? Escribe a"
+    } : {
+      title: "Cancel your city alert",
+      checking: "Checking your link…",
+      ask: "Do you want to stop your PickupRadar alert for {city}? We won't email you about this city.",
+      cancel: "Cancel this alert",
+      keep: "Keep my alert",
+      working: "Cancelling…",
+      done: "Done. Your alert for {city} is cancelled and your email has been removed from this list.",
+      already: "This alert is already cancelled. There's nothing else you need to do.",
+      invalid: "This link isn't valid or has expired. To cancel an alert, reply to the email we sent you.",
+      error: "We couldn't do this right now. Please try again in a few minutes.",
+      help: "Questions? Email"
+    };
+
+    var title = document.getElementById("ca-title");
+    var text = document.getElementById("ca-text");
+    var actions = document.getElementById("ca-actions");
+    var btn = document.getElementById("ca-cancel");
+    var keep = document.getElementById("ca-keep");
+    var help = document.getElementById("ca-help");
+    document.documentElement.lang = es ? "es" : "en";
+    document.title = S.title + " — PickupRadar";
+    title.textContent = S.title;
+    btn.textContent = S.cancel;
+    keep.textContent = S.keep;
+    help.firstChild.textContent = S.help + " ";
+    var city = "";
+
+    function say(msg) { text.textContent = msg.replace("{city}", city || (es ? "esta ciudad" : "this city")); }
+
+    function call(action) {
+      return fetch("https://" + project + ".supabase.co/functions/v1/city-alert-cancel", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ token: token, action: action }),
+        credentials: "omit",
+        referrerPolicy: "no-referrer"
+      }).then(function (r) { return r.json().catch(function () { return { ok: false, code: "error" }; }); });
+    }
+
+    function show(res) {
+      actions.hidden = true;
+      if (res && res.city) city = String(res.city);
+      if (res && res.code === "active") { say(S.ask); actions.hidden = false; return; }
+      if (res && res.code === "cancelled") { say(S.done); return; }
+      if (res && res.code === "already_cancelled") { say(S.already); return; }
+      if (res && res.code === "invalid_link") { say(S.invalid); return; }
+      say(S.error);
+    }
+
+    if (!token) { say(S.invalid); return; }
+    say(S.checking);
+    // Reading the link only checks it. Nothing is cancelled until the button is pressed.
+    call("preview").then(show, function () { say(S.error); });
+
+    btn.addEventListener("click", function () {
+      btn.disabled = true;
+      say(S.working);
+      call("cancel").then(show, function () { btn.disabled = false; say(S.error); actions.hidden = false; });
+    });
+  })();
+  </script>
+</body>
+</html>
