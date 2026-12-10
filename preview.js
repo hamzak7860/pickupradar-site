@@ -1513,13 +1513,32 @@ function mountPickupRadarPreview(container, options) {
     );
   }
 
+  // Website city alerts (city-alert.js): the same Notify me / Request your city sheet as the app,
+  // in the visitor's language. Falls back to the old "get the app" message if it can't load.
+  function openCityAlert(trigger, mode, city) {
+    const CA = window.PRCityAlert;
+    if (CA && CA.available) {
+      CA.open({
+        mode: mode,
+        city: mode === 'notify' ? cityDisplayName(city) : '',
+        country: mode === 'notify' && CC && CC.getCountryCodeForCity ? CC.getCountryCodeForCity(city) : null,
+        region: null,
+        lang: languageCode,
+        trigger: trigger,
+      });
+      return;
+    }
+    if (mode === 'notify') openDownloadModal(trigger, 'getApp.cityAlert', { city: cityDisplayName(city) });
+    else openDownloadModal(trigger, 'getApp.cityRequest');
+  }
+
   function bindCityRows() {
     cityListBody.querySelectorAll('.city-row').forEach((row) => {
       row.addEventListener('click', () => {
         const city = row.getAttribute('data-city');
         if (row.getAttribute('data-city-status') !== 'live') {
           // App: "Notify me when live" opens the launch alert sheet. On the website it points to the app.
-          openDownloadModal(row, 'getApp.cityAlert', { city: cityDisplayName(city || '') });
+          openCityAlert(row, 'notify', city || '');
           return;
         }
         if (!city || city === activeCity) {
@@ -1542,7 +1561,7 @@ function mountPickupRadarPreview(container, options) {
     });
     const request = cityListBody.querySelector('[data-city-request]');
     if (request) {
-      request.addEventListener('click', () => openDownloadModal(request, 'getApp.cityRequest'));
+      request.addEventListener('click', () => openCityAlert(request, 'request', ''));
     }
   }
 

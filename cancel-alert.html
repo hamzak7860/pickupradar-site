@@ -1,138 +1,161 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="referrer" content="no-referrer" />
   <title>Cancel your city alert — PickupRadar</title>
-  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
-  <link rel="icon" href="/assets/favicon-16.png" type="image/png" sizes="16x16" />
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
   <meta name="theme-color" content="#071018" />
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
   <link rel="preload" href="/assets/fonts/archivo-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/site.css?v=20261205r" />
   <style>
-    .ca-card { max-width: 560px; margin: 0 auto 64px; }
-    .ca-card h1 { margin: 0 0 12px; }
-    .ca-card p { margin: 0 0 16px; }
+    body.ca-body { margin: 0; background: #071018; color: #F5F7FA; font-family: Archivo, Arial, Helvetica, sans-serif; }
+    .ca-wrap { max-width: 560px; margin: 0 auto; padding: 40px 20px 64px; }
+    .ca-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 22px; color: #F5F7FA; text-decoration: none; margin-bottom: 28px; }
+    .ca-brand img { width: 40px; height: 40px; border-radius: 10px; }
+    .ca-brand b { color: #13DB85; font-weight: 700; }
+    .ca-card { background: #0E1822; border: 1px solid #182837; border-radius: 16px; padding: 28px 24px; }
+    .ca-card h1 { margin: 0 0 12px; font-size: 24px; line-height: 30px; }
+    .ca-card p { margin: 0 0 16px; font-size: 16px; line-height: 24px; }
     .ca-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
-    .ca-actions .w-btn { min-height: 48px; }
-    .ca-status { min-height: 24px; }
-    .ca-muted { color: var(--w-mist, #89A0B8); font-size: 15px; }
+    .ca-btn { min-height: 48px; padding: 12px 20px; border-radius: 10px; font: inherit; font-weight: 700; font-size: 16px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+    .ca-go { background: #13DB85; color: #071018; border: 0; }
+    .ca-go[disabled] { opacity: 0.6; cursor: default; }
+    .ca-quiet { background: transparent; color: #F5F7FA; border: 1px solid #182837; }
+    .ca-muted { color: #89A0B8; font-size: 15px; margin-top: 8px; }
+    .ca-muted a { color: #13DB85; }
+    .ca-slogan { color: #89A0B8; font-size: 14px; margin-top: 24px; text-align: center; }
     [hidden] { display: none !important; }
   </style>
 </head>
-<body>
-  <header class="w-header">
-    <div class="w-wrap w-header-inner">
-      <a class="w-brand" href="/index.html" aria-label="PickupRadar home">
-        <img src="/assets/pickupradar-mark-96.png" alt="" width="40" height="40" />
-        <span>Pickup<span class="w-radar-word">Radar</span></span>
-      </a>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="w-page-hero">
-      <div class="w-wrap">
-        <div class="w-card ca-card">
-          <h1 class="w-h3" id="ca-title">Cancel your city alert</h1>
-          <p class="ca-status" id="ca-text" role="status" aria-live="polite">Checking your link…</p>
-          <div class="ca-actions" id="ca-actions" hidden>
-            <button type="button" class="w-btn w-btn-go" id="ca-cancel">Cancel this alert</button>
-            <a class="w-btn w-btn-quiet" href="/index.html" id="ca-keep">Keep my alert</a>
-          </div>
-          <p class="ca-muted" id="ca-help">Questions? Email <a href="mailto:support@pickupradar.co.uk">support@pickupradar.co.uk</a>.</p>
-        </div>
+<body class="ca-body">
+  <main class="ca-wrap" id="main">
+    <a class="ca-brand" href="/index.html" aria-label="PickupRadar">
+      <img src="/assets/pickupradar-mark-96.png" alt="" width="40" height="40" />
+      <span>Pickup<b>Radar</b></span>
+    </a>
+    <div class="ca-card">
+      <h1 id="ca-title">Cancel your city alert</h1>
+      <p id="ca-text" role="status" aria-live="polite">Checking your link…</p>
+      <div class="ca-actions" id="ca-actions" hidden>
+        <button type="button" class="ca-btn ca-go" id="ca-cancel">Cancel this alert</button>
+        <a class="ca-btn ca-quiet" id="ca-keep" href="/index.html">Keep my alert</a>
       </div>
-    </section>
+      <p class="ca-muted"><span id="ca-help">Questions? Email</span> <a href="mailto:support@pickupradar.co.uk">support@pickupradar.co.uk</a></p>
+    </div>
+    <p class="ca-slogan" id="ca-slogan">Know the wait before you go.</p>
   </main>
-
   <script>
   (function () {
-    // Which PickupRadar project to call. Only these two are accepted; live is the default.
-    var PROJECTS = { jvsseskherxmtcuumldq: true, rfxnolewwvkdwhxwsivg: true };
-    var LIVE = "jvsseskherxmtcuumldq";
-    var q = new URLSearchParams(window.location.search);
-    var token = q.get("t") || "";
-    var project = PROJECTS[q.get("p")] ? q.get("p") : LIVE;
-    var es = (q.get("lang") || "").toLowerCase().indexOf("es") === 0;
-    // Keep the link out of the address bar and history once read.
+    "use strict";
+    // Generated by make_cancel_pages.py. This page only ever talks to ONE project.
+    var PROJECT = "jvsseskherxmtcuumldq";
+    var ONLY_HOST = null;
+    var LANGS = ["ak", "am", "ar", "bg", "bn", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "fa", "fi", "fr", "ga", "gu", "ha", "hi", "ht", "hu", "id", "ig", "it", "ja", "ko", "ku", "lg", "ln", "lt", "ml", "ms", "nb", "ne", "nl", "om", "pa", "pl", "prs", "ps", "pt", "ro", "ru", "rw", "si", "sm", "sn", "so", "sq", "sv", "sw", "ta", "te", "th", "ti", "tl", "tr", "uk", "ur", "vi", "wo", "yo", "zh-Hans", "zh-Hant"];
+    var RTL = ["ar", "fa", "prs", "ps", "ur"];
+    var EN = {"title": "Cancel your city alert", "checking": "Checking your link…", "ask": "Do you want to stop your PickupRadar alert for {city}? We won't email you about this city.", "keep": "Keep my alert", "working": "Cancelling…", "done": "Done. Your alert for {city} is cancelled and your email has been removed from this list.", "already": "This alert is already cancelled. There's nothing else you need to do.", "invalid": "This link isn't valid or has expired. To cancel an alert, reply to the email we sent you.", "error": "We couldn't do this right now. Please try again in a few minutes.", "help": "Questions? Email", "thisCity": "this city", "web.privacy": "We'll only use your email for this city alert: a confirmation now, and one email when PickupRadar launches there. No account needed. Every email has a link to cancel.", "web.captcha": "Please complete the security check, then try again.", "form.notifyTitle": "Get notified when {city} goes live", "form.requestTitle": "Request your city", "form.cityLabel": "City", "form.cityPlaceholder": "Town or city", "form.countryLabel": "Country", "form.countryUk": "UK", "form.countryUs": "United States", "form.stateLabel": "State", "form.statePlaceholder": "Choose a state", "form.emailLabel": "Email", "form.emailPlaceholder": "Email address", "form.notifyMe": "Notify me", "form.done": "Done", "form.successTitle": "You're on the list", "form.successBody": "We'll email you when PickupRadar goes live in {city}.", "form.errInvalidEmail": "Enter a valid email address.", "form.errInvalidCity": "Enter a town or city name.", "form.errInvalidRegion": "Choose a state.", "form.errCountry": "Choose UK or the United States.", "form.errCityLive": "{city} is already live. Pick it from the city list.", "form.errRateLimited": "Too many requests. Please try again later.", "form.errGeneric": "Couldn't save right now. Please try again.", "form.close": "Close", "form.checkSpam": "Didn't receive the email? Check your spam or junk folder.", "cancel": "Cancel this alert", "slogan": "Know the wait before you go."};
+
+    var hash = new URLSearchParams(window.location.hash.replace(/^#/, ""));
+    var query = new URLSearchParams(window.location.search);
+    var token = hash.get("t") || query.get("t") || "";
+    var wanted = hash.get("lang") || query.get("lang") || (navigator.language || "en");
+    // Take the token out of the address bar and history straight away.
     try { history.replaceState(null, "", window.location.pathname); } catch (e) {}
 
-    var S = es ? {
-      title: "Cancelar tu aviso de ciudad",
-      checking: "Comprobando tu enlace…",
-      ask: "¿Quieres dejar de recibir el aviso de PickupRadar para {city}? No te enviaremos ningún correo sobre esta ciudad.",
-      cancel: "Cancelar este aviso",
-      keep: "Mantener mi aviso",
-      working: "Cancelando…",
-      done: "Listo. Tu aviso para {city} está cancelado y borramos tu correo de esta lista.",
-      already: "Este aviso ya está cancelado. No tienes que hacer nada más.",
-      invalid: "Este enlace no es válido o ha caducado. Si quieres cancelar un aviso, responde al correo que te enviamos.",
-      error: "No pudimos completar esto ahora. Inténtalo de nuevo en unos minutos.",
-      help: "¿Preguntas? Escribe a"
-    } : {
-      title: "Cancel your city alert",
-      checking: "Checking your link…",
-      ask: "Do you want to stop your PickupRadar alert for {city}? We won't email you about this city.",
-      cancel: "Cancel this alert",
-      keep: "Keep my alert",
-      working: "Cancelling…",
-      done: "Done. Your alert for {city} is cancelled and your email has been removed from this list.",
-      already: "This alert is already cancelled. There's nothing else you need to do.",
-      invalid: "This link isn't valid or has expired. To cancel an alert, reply to the email we sent you.",
-      error: "We couldn't do this right now. Please try again in a few minutes.",
-      help: "Questions? Email"
-    };
+    function resolveLang(raw) {
+      raw = String(raw || "").trim();
+      if (LANGS.indexOf(raw) >= 0) return raw;
+      var lower = raw.toLowerCase();
+      for (var i = 0; i < LANGS.length; i++) if (LANGS[i].toLowerCase() === lower) return LANGS[i];
+      var base = lower.split(/[-_]/)[0];
+      if (base === "zh") return (lower.indexOf("hant") >= 0 || /-(tw|hk|mo)$/.test(lower)) ? "zh-Hant" : "zh-Hans";
+      return LANGS.indexOf(base) >= 0 ? base : "en";
+    }
 
-    var title = document.getElementById("ca-title");
-    var text = document.getElementById("ca-text");
-    var actions = document.getElementById("ca-actions");
-    var btn = document.getElementById("ca-cancel");
-    var keep = document.getElementById("ca-keep");
-    var help = document.getElementById("ca-help");
-    document.documentElement.lang = es ? "es" : "en";
-    document.title = S.title + " — PickupRadar";
-    title.textContent = S.title;
-    btn.textContent = S.cancel;
-    keep.textContent = S.keep;
-    help.firstChild.textContent = S.help + " ";
+    var lang = resolveLang(wanted);
+    var S = EN;
     var city = "";
+    var el = function (id) { return document.getElementById(id); };
+    var text = el("ca-text"), actions = el("ca-actions"), btn = el("ca-cancel");
 
-    function say(msg) { text.textContent = msg.replace("{city}", city || (es ? "esta ciudad" : "this city")); }
+    function paint() {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = RTL.indexOf(lang) >= 0 ? "rtl" : "ltr";
+      document.title = S.title + " — PickupRadar";
+      el("ca-title").textContent = S.title;
+      btn.textContent = S.cancel;
+      el("ca-keep").textContent = S.keep;
+      el("ca-help").textContent = S.help;
+      el("ca-slogan").textContent = S.slogan;
+    }
+
+    function say(msg) {
+      // City names are shown as text only, isolated for right-to-left languages.
+      var parts = String(msg).split("{city}");
+      text.textContent = "";
+      for (var i = 0; i < parts.length; i++) {
+        if (i > 0) {
+          var b = document.createElement("bdi");
+          b.textContent = city || S.thisCity;
+          text.appendChild(b);
+        }
+        text.appendChild(document.createTextNode(parts[i]));
+      }
+    }
 
     function call(action) {
-      return fetch("https://" + project + ".supabase.co/functions/v1/city-alert-cancel", {
+      return fetch("https://" + PROJECT + ".supabase.co/functions/v1/city-alert-cancel", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ token: token, action: action }),
         credentials: "omit",
-        referrerPolicy: "no-referrer"
+        referrerPolicy: "no-referrer",
+        cache: "no-store"
       }).then(function (r) { return r.json().catch(function () { return { ok: false, code: "error" }; }); });
     }
 
     function show(res) {
       actions.hidden = true;
       if (res && res.city) city = String(res.city);
-      if (res && res.code === "active") { say(S.ask); actions.hidden = false; return; }
+      if (res && res.code === "active") { say(S.ask); actions.hidden = false; btn.disabled = false; return; }
       if (res && res.code === "cancelled") { say(S.done); return; }
       if (res && res.code === "already_cancelled") { say(S.already); return; }
       if (res && res.code === "invalid_link") { say(S.invalid); return; }
       say(S.error);
     }
 
-    if (!token) { say(S.invalid); return; }
-    say(S.checking);
-    // Reading the link only checks it. Nothing is cancelled until the button is pressed.
-    call("preview").then(show, function () { say(S.error); });
+    function start() {
+      paint();
+      if (ONLY_HOST && window.location.hostname !== ONLY_HOST) { say(S.invalid); return; }
+      if (!token) { say(S.invalid); return; }
+      say(S.checking);
+      // Opening the page only checks the link. Nothing is cancelled until the button is pressed.
+      call("preview").then(show, function () { say(S.error); });
+    }
 
     btn.addEventListener("click", function () {
       btn.disabled = true;
       say(S.working);
       call("cancel").then(show, function () { btn.disabled = false; say(S.error); actions.hidden = false; });
     });
+
+    if (lang === "en") { start(); return; }
+    fetch("/alert-i18n/" + encodeURIComponent(lang) + ".json?v=d621edff02", { credentials: "same-origin" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .catch(function () { return null; })
+      .then(function (dict) {
+        if (dict && typeof dict === "object") {
+          var merged = {};
+          for (var k in EN) merged[k] = typeof dict[k] === "string" && dict[k] ? dict[k] : EN[k];
+          S = merged;
+        } else {
+          lang = "en";
+        }
+        start();
+      });
   })();
   </script>
 </body>

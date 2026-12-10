@@ -60,7 +60,7 @@
       </nav>
       <article class="w-doc">
         <h1 class="w-display w-display-page" data-site-i18n="legal.privacyPolicy">Privacy Policy</h1>
-        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-11-26">26 November 2026</time></div>
+        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-12-07">7 December 2026</time></div>
         <p class="w-legal-note" data-site-translated-only hidden data-site-i18n="privacy.notice">The summary and section headings are translated. The full privacy policy is in English, which is the official version.</p>
 
         <section>
@@ -127,9 +127,11 @@
         protected (email) accounts.</p>
         <p lang="en" dir="ltr"><strong>Messages from PickupRadar.</strong> We may show announcements and alerts in the app, and occasionally a message to an individual
         Radar profile. We record when a message is read or dismissed so that it is not shown again.</p>
-        <p lang="en" dir="ltr"><strong>City launch alerts.</strong> If you ask to be told when PickupRadar launches in a city, we store the email address you enter
-        (it is not verified), the city, country or region, your app language, the date of your request and the wording you agreed to. We use it only
-        to email you about that launch. This is separate from email accounts.</p>
+        <p lang="en" dir="ltr"><strong>City launch alerts.</strong> If you ask to be told when PickupRadar launches in a city, in the app or on our website, we store
+        the email address you enter (it is not verified), the city, country or region, your language, the date of your request and the wording you agreed to.
+        We use it only to send you a confirmation when you sign up and one email when PickupRadar launches in that city. Every email has a link to cancel.
+        This is separate from email accounts. On our website, a Cloudflare Turnstile security check helps stop automated sign-ups, and to limit repeated
+        sign-ups we keep a one-way scrambled copy of your internet address and email address for 48 hours.</p>
         <p lang="en" dir="ltr"><strong>Saved pickup points.</strong> Your list of saved pickup points is stored only on your phone. To show their current details, the app
         may request those venues from our servers, but we do not keep a copy of your saved list.</p>
         <p lang="en" dir="ltr"><strong>Sharing.</strong> Share cards are created on your phone and sent through your phone&rsquo;s sharing options to the app you choose.
@@ -180,7 +182,7 @@
         in-app messages, and responding to support requests;</li>
         <li><strong>Providing the service you asked for</strong>: your optional email account;</li>
         <li><strong>Consent</strong>: city launch alerts, early-access emails and the optional email updates you choose on the early-access form. You can
-        withdraw it at any time: in the app for city launch alerts, with the unsubscribe link in our emails, or by emailing us;</li>
+        withdraw it at any time: in the app or with the cancel link in our emails for city launch alerts, with the unsubscribe link in our emails, or by emailing us;</li>
         <li><strong>Legal obligations</strong>, where the law requires us to keep or disclose information.</li>
         </ul>
         <p lang="en" dir="ltr">Your phone&rsquo;s location permission controls whether the app can access your location at all. It is a setting you control on your
@@ -192,7 +194,9 @@
         <ul lang="en" dir="ltr">
         <li><strong>Other drivers</strong>: combined venue information from reports, and your Radar name and points if you turn on the leaderboard.</li>
         <li><strong>Supabase</strong>: our database, sign-in and server functions. Our database is hosted in London, UK.</li>
-        <li><strong>Resend</strong>: sends sign-in code emails.</li>
+        <li><strong>Resend</strong>: sends sign-in code emails and city launch alert emails.</li>
+        <li><strong>Cloudflare</strong>: runs the Turnstile security check on our website&rsquo;s city alert form. It receives technical information
+        from your browser to tell people from automated programs, and handles it under its own privacy terms.</li>
         <li><strong>Google</strong>: when you search for a venue to suggest, the text you type and, if available, your location (to show nearby
         results first) are sent through our server to Google Places. We don&rsquo;t store them in our database; Google handles them under its
         own privacy terms.</li>
@@ -210,7 +214,7 @@
         <h2 id="international-transfers" data-site-i18n="privacy.h.transfers">International transfers</h2>
         <p lang="en" dir="ltr">Some of our service providers are based in the United States or may process data outside the UK. Supabase and Resend process personal data for us under
         data processing terms that include the European Commission&rsquo;s Standard Contractual Clauses together with the UK Addendum issued by the
-        Information Commissioner. Google (for venue searches) and GitHub (for website hosting) handle data under their own privacy terms. Contact us
+        Information Commissioner. Google (for venue searches), Cloudflare (for the website security check) and GitHub (for website hosting) handle data under their own privacy terms. Contact us
         if you would like more information.</p>
         <p lang="en" dir="ltr">EmailOctopus stores early-access sign-ups in the European Union, which UK law treats as providing adequate protection for personal
         data. Google may process reCAPTCHA information in the United States and other countries.</p>
@@ -227,7 +231,8 @@
         random value and erase the notes on your problem reports and suggestions. The remaining records are de-identified rather than fully
         anonymous (they still show the venue and time, for example), and we may keep them for venue history.</li>
         <li><strong>City launch alerts</strong>: deleted 30 days after we send the launch email for that city, or 12 months after you signed up if we
-        have not sent it. You can withdraw sooner in the app or by emailing us. Records used to limit repeated sign-ups are deleted after 48 hours.</li>
+        have not sent it. You can withdraw sooner in the app, with the cancel link in our emails, or by emailing us. Records of the alert emails we sent
+        are deleted within 30 days, and records used to limit repeated sign-ups are deleted after 48 hours.</li>
         <li><strong>Account deletion records</strong>: when an email account is deleted, we keep a minimal record (an internal account reference, the
         device ID, a one-way scrambled copy of the phone&rsquo;s secret code and dates) so the deletion can be completed safely and shown to have
         happened. These records do not currently expire automatically.</li>
