@@ -115,7 +115,7 @@ const PREVIEW_MARKUP = `
               </div>
               <div class="title-row">
                 <button type="button" class="title-brand" data-home-brand aria-label="PickupRadar">
-                  <img class="title-brand-icon" src="assets/pickupradar-app-icon.png" alt="" width="36" height="36" />
+                  <img class="title-brand-icon" src="assets/pickupradar-mark-160.png" alt="" width="36" height="36" />
                   <span class="app-title">Pickup<span class="title-accent">Radar</span></span>
                 </button>
                 <button type="button" class="rp-pill" data-open-app>RP</button>

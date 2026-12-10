@@ -7,6 +7,7 @@
   <meta name="referrer" content="no-referrer" />
   <title>Cancel your city alert — PickupRadar</title>
   <meta name="theme-color" content="#071018" />
+  <link rel="icon" href="/assets/favicon-192.png" type="image/png" sizes="192x192" />
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" sizes="180x180" />
   <link rel="preload" href="/assets/fonts/archivo-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
@@ -34,7 +35,7 @@
 <body class="ca-body">
   <main class="ca-wrap" id="main">
     <a class="ca-brand" href="/index.html" aria-label="PickupRadar">
-      <img src="/assets/pickupradar-mark-96.png" alt="" width="40" height="40" />
+      <img src="/assets/pickupradar-mark-160.png" alt="" width="40" height="40" />
       <span>Pickup<b>Radar</b></span>
     </a>
     <div class="ca-card">
@@ -56,7 +57,7 @@
     var ONLY_HOST = null;
     var LANGS = ["ak", "am", "ar", "bg", "bn", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "fa", "fi", "fr", "ga", "gu", "ha", "hi", "ht", "hu", "id", "ig", "it", "ja", "ko", "ku", "lg", "ln", "lt", "ml", "ms", "nb", "ne", "nl", "om", "pa", "pl", "prs", "ps", "pt", "ro", "ru", "rw", "si", "sm", "sn", "so", "sq", "sv", "sw", "ta", "te", "th", "ti", "tl", "tr", "uk", "ur", "vi", "wo", "yo", "zh-Hans", "zh-Hant"];
     var RTL = ["ar", "fa", "prs", "ps", "ur"];
-    var EN = {"title": "Cancel your city alert", "checking": "Checking your link…", "ask": "Do you want to stop your PickupRadar alert for {city}? We won't email you about this city.", "keep": "Keep my alert", "working": "Cancelling…", "done": "Done. Your alert for {city} is cancelled and your email has been removed from this list.", "already": "This alert is already cancelled. There's nothing else you need to do.", "invalid": "This link isn't valid or has expired. To cancel an alert, reply to the email we sent you.", "error": "We couldn't do this right now. Please try again in a few minutes.", "help": "Questions? Email", "thisCity": "this city", "web.privacy": "We'll only use your email for this city alert: a confirmation now, and one email when PickupRadar launches there. No account needed. Every email has a link to cancel.", "web.captcha": "Please complete the security check, then try again.", "form.notifyTitle": "Get notified when {city} goes live", "form.requestTitle": "Request your city", "form.cityLabel": "City", "form.cityPlaceholder": "Town or city", "form.countryLabel": "Country", "form.countryUk": "UK", "form.countryUs": "United States", "form.stateLabel": "State", "form.statePlaceholder": "Choose a state", "form.emailLabel": "Email", "form.emailPlaceholder": "Email address", "form.notifyMe": "Notify me", "form.done": "Done", "form.successTitle": "You're on the list", "form.successBody": "We'll email you when PickupRadar goes live in {city}.", "form.errInvalidEmail": "Enter a valid email address.", "form.errInvalidCity": "Enter a town or city name.", "form.errInvalidRegion": "Choose a state.", "form.errCountry": "Choose UK or the United States.", "form.errCityLive": "{city} is already live. Pick it from the city list.", "form.errRateLimited": "Too many requests. Please try again later.", "form.errGeneric": "Couldn't save right now. Please try again.", "form.close": "Close", "form.checkSpam": "Didn't receive the email? Check your spam or junk folder.", "cancel": "Cancel this alert", "slogan": "Know the wait before you go."};
+    var EN = {"title": "Cancel your city alert", "checking": "Checking your link…", "ask": "Do you want to stop your PickupRadar alert for {city}? We won't email you about this city.", "keep": "Keep my alert", "working": "Cancelling…", "done": "Done. Your alert for {city} is cancelled and your email has been removed from this list.", "already": "This alert is already cancelled. There's nothing else you need to do.", "invalid": "This link isn't valid or has expired. To cancel an alert, reply to the email we sent you.", "error": "We couldn't do this right now. Please try again in a few minutes.", "help": "Questions? Email", "thisCity": "this city", "web.privacy": "We'll only use your email for this city alert: a confirmation now, and one email when PickupRadar launches there. No account needed. Every email has a link to cancel.", "web.captcha": "Please complete the security check, then try again.", "form.notifyTitle": "Get notified when {city} goes live", "form.requestTitle": "Request your city", "form.cityLabel": "City", "form.cityPlaceholder": "Town or city", "form.countryLabel": "Country", "form.countryUk": "UK", "form.countryUs": "United States", "form.stateLabel": "State", "form.statePlaceholder": "Choose a state", "form.emailLabel": "Email", "form.emailPlaceholder": "Email address", "form.notifyMe": "Notify me", "form.done": "Done", "form.successTitle": "You're on the list", "form.successBody": "We'll email you when PickupRadar goes live in {city}.", "form.errInvalidEmail": "Enter a valid email address.", "form.errInvalidCity": "Enter a town or city name.", "form.errInvalidRegion": "Choose a state.", "form.errCountry": "Choose UK or the United States.", "form.errCityLive": "{city} is already live. Pick it from the city list.", "form.errRateLimited": "Too many requests. Please try again later.", "form.errGeneric": "Couldn't save right now. Please try again.", "form.close": "Close", "form.checkSpam": "Didn't receive the email? Check your spam or junk folder.", "form.verifying": "Verifying…", "cancel": "Cancel this alert", "slogan": "Know the wait before you go."};
 
     var hash = new URLSearchParams(window.location.hash.replace(/^#/, ""));
     var query = new URLSearchParams(window.location.search);
@@ -143,7 +144,7 @@
     });
 
     if (lang === "en") { start(); return; }
-    fetch("/alert-i18n/" + encodeURIComponent(lang) + ".json?v=d621edff02", { credentials: "same-origin" })
+    fetch("/alert-i18n/" + encodeURIComponent(lang) + ".json?v=cb5b4bb71a", { credentials: "same-origin" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .catch(function () { return null; })
       .then(function (dict) {

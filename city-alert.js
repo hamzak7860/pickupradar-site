@@ -33,7 +33,7 @@
   var MIN_MS = 2600;
   // Fingerprint of the translation files, filled in by make_cancel_pages.py, so a browser never
   // keeps using an old copy after the text changes.
-  var I18N_V = "d621edff02";
+  var I18N_V = "cb5b4bb71a";
   var dictCache = {};
 
   function resolveLang(raw) {
@@ -155,6 +155,24 @@
     var region = opts.region || "";
     var started = Date.now();
     var token = "";
+    // Pressing before the invisible security check has finished waits for it (up to 10 s)
+    // instead of showing an error straight away. The server checks are unchanged.
+    var TOKEN_WAIT_MS = 10000;
+    var tokenFailed = false;
+    var tokenWaiters = [];
+    function tokenSettled(ready) {
+      var w = tokenWaiters;
+      tokenWaiters = [];
+      for (var k = 0; k < w.length; k++) w[k](ready);
+    }
+    function waitForToken(cb) {
+      if (token) { cb(true); return; }
+      if (tokenFailed) { cb(false); return; }
+      var done = false;
+      var timer = setTimeout(function () { finish(false); }, TOKEN_WAIT_MS);
+      function finish(ready) { if (done) return; done = true; clearTimeout(timer); cb(ready); }
+      tokenWaiters.push(finish);
+    }
 
     var overlay = el("div", { "class": "prca-ov", role: "dialog", "aria-modal": "true", lang: lang, dir: rtl ? "rtl" : "ltr" });
     var box = el("div", { "class": "prca-box" });
@@ -240,11 +258,11 @@
           sitekey: SITE.siteKey,
           appearance: "interaction-only",
           language: lang === "zh-Hans" ? "zh-cn" : lang === "zh-Hant" ? "zh-tw" : "auto",
-          callback: function (v) { token = v; },
+          callback: function (v) { token = v; tokenSettled(true); },
           "expired-callback": function () { token = ""; },
           "error-callback": function () { token = ""; }
         });
-      }, function () { /* shown as a security-check message on submit */ });
+      }, function () { tokenFailed = true; tokenSettled(false); /* shown as a security-check message on submit */ });
     }
 
     function success(placeName) {
@@ -263,8 +281,10 @@
       done.focus();
     }
 
+    var busy = false;
     form.addEventListener("submit", function (e) {
       e.preventDefault();
+      if (busy) return; // one submission at a time
       show(errForm, null);
       var email = emailInput.value.trim();
       var placeName = mode === "notify" ? city : (cityInput.value || "").replace(/\s+/g, " ").trim();
@@ -277,44 +297,65 @@
       }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { show(errEmail, S["form.errInvalidEmail"]); ok = false; } else show(errEmail, null);
       if (!ok) return;
-      if (SITE.siteKey && !token) { show(errForm, S["web.captcha"]); return; }
-
-      // A person needs a moment to fill the form; wait out the rest instead of failing them.
-      var wait = Math.max(0, MIN_MS - (Date.now() - started));
+      busy = true;
       go.disabled = true;
-      setTimeout(function () {
-        fetch("https://" + SITE.project + ".supabase.co/functions/v1/city-alert-signup", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          credentials: "omit",
-          referrerPolicy: "no-referrer",
-          body: JSON.stringify({
-            email: email, country: country, region: regionValue || null, city: placeName,
-            source: mode === "request" ? "request_city" : "coming_soon", language: lang,
-            consent: true, website: hp.value, elapsedMs: Date.now() - started, turnstile: token
-          })
-        }).then(function (r) { return r.json().catch(function () { return { code: "error" }; }); })
-          .then(function (res) {
-            if (open !== state) return;
-            if (res && res.ok && res.code === "saved") { success(placeName); return; }
-            var code = res && res.code;
-            if (code === "invalid_email") show(errEmail, S["form.errInvalidEmail"]);
-            else if (code === "invalid_city") show(mode === "request" ? errCity : errForm, S["form.errInvalidCity"]);
-            else if (code === "invalid_region") show(mode === "request" ? errRegion : errForm, S["form.errInvalidRegion"]);
-            else if (code === "invalid_country") show(mode === "request" ? errCountry : errForm, S["form.errCountry"]);
-            else if (code === "city_live") fillCity(errForm, S["form.errCityLive"], placeName).hidden = false;
-            else if (code === "rate_limited") show(errForm, S["form.errRateLimited"]);
-            else if (code === "captcha_failed") show(errForm, S["web.captcha"]);
-            else show(errForm, S["form.errGeneric"]);
-            token = "";
-            try { if (state.widget != null && window.turnstile) window.turnstile.reset(state.widget); } catch (err) {}
-            go.disabled = false;
-          }, function () {
-            if (open !== state) return;
-            show(errForm, S["form.errGeneric"]);
-            go.disabled = false;
-          });
-      }, wait);
+      if (SITE.siteKey && !token) {
+        // Pressed before the security check finished: show "Verifying…", then send once it's done,
+        // or show the usual security-check message if it hasn't finished after about 10 seconds.
+        go.textContent = S["form.verifying"];
+        go.setAttribute("aria-busy", "true");
+        waitForToken(function (ready) {
+          if (open !== state) return;
+          go.textContent = S["form.notifyMe"];
+          go.removeAttribute("aria-busy");
+          if (ready) { send(); return; }
+          show(errForm, S["web.captcha"]);
+          busy = false;
+          go.disabled = false;
+        });
+        return;
+      }
+      send();
+
+      function send() {
+        // A person needs a moment to fill the form; wait out the rest instead of failing them.
+        var wait = Math.max(0, MIN_MS - (Date.now() - started));
+        setTimeout(function () {
+          fetch("https://" + SITE.project + ".supabase.co/functions/v1/city-alert-signup", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            credentials: "omit",
+            referrerPolicy: "no-referrer",
+            body: JSON.stringify({
+              email: email, country: country, region: regionValue || null, city: placeName,
+              source: mode === "request" ? "request_city" : "coming_soon", language: lang,
+              consent: true, website: hp.value, elapsedMs: Date.now() - started, turnstile: token
+            })
+          }).then(function (r) { return r.json().catch(function () { return { code: "error" }; }); })
+            .then(function (res) {
+              if (open !== state) return;
+              if (res && res.ok && res.code === "saved") { success(placeName); return; }
+              var code = res && res.code;
+              if (code === "invalid_email") show(errEmail, S["form.errInvalidEmail"]);
+              else if (code === "invalid_city") show(mode === "request" ? errCity : errForm, S["form.errInvalidCity"]);
+              else if (code === "invalid_region") show(mode === "request" ? errRegion : errForm, S["form.errInvalidRegion"]);
+              else if (code === "invalid_country") show(mode === "request" ? errCountry : errForm, S["form.errCountry"]);
+              else if (code === "city_live") fillCity(errForm, S["form.errCityLive"], placeName).hidden = false;
+              else if (code === "rate_limited") show(errForm, S["form.errRateLimited"]);
+              else if (code === "captcha_failed") show(errForm, S["web.captcha"]);
+              else show(errForm, S["form.errGeneric"]);
+              token = "";
+              try { if (state.widget != null && window.turnstile) window.turnstile.reset(state.widget); } catch (err) {}
+              busy = false;
+              go.disabled = false;
+            }, function () {
+              if (open !== state) return;
+              show(errForm, S["form.errGeneric"]);
+              busy = false;
+              go.disabled = false;
+            });
+        }, wait);
+      }
     });
   }
 
