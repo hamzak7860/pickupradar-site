@@ -168,6 +168,8 @@ summary:focus-visible {
   display: block;
 }
 
+.w-header .w-brand img { width: 44px; height: 44px; }
+
 .w-brand .w-radar-word { color: var(--w-radar); }
 
 .w-header nav { margin-inline-start: auto; }
@@ -256,11 +258,12 @@ summary:focus-visible {
   .w-nav a { font-size: 14px; padding: 6px 10px; }
   .w-brand { font-size: 22px; }
   .w-brand img { width: 36px; height: 36px; }
+  .w-header .w-brand img { width: 40px; height: 40px; }
 }
 
 @media (max-width: 480px) {
   .w-header:has(.w-lang) .w-brand { font-size: 18.5px; gap: 7px; }
-  .w-header:has(.w-lang) .w-brand img { width: 30px; height: 30px; }
+  .w-header:has(.w-lang) .w-brand img { width: 32px; height: 32px; }
   .w-header:has(.w-lang) .w-header-cta.w-btn { min-height: 40px; padding: 0 12px; font-size: 13.5px; border-radius: 12px; }
 }
 
@@ -283,7 +286,7 @@ summary:focus-visible {
   .w-header-inner { column-gap: 8px; }
   .w-header-cta.w-btn { min-height: 40px; padding: 0 12px; font-size: 13.5px; border-radius: 12px; }
   .w-header .w-brand { font-size: 18.5px; gap: 7px; }
-  .w-header .w-brand img { width: 30px; height: 30px; }
+  .w-header .w-brand img { width: 32px; height: 32px; }
 }
 
 @media (max-width: 360px) {
