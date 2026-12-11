@@ -66,9 +66,9 @@ const PREVIEW_MARKUP = `
           </div>
           <div class="onb-body" data-onb-body>
             <div class="onb-frame" aria-hidden="true">
-              <img data-onb-img="0" data-src="assets/onboarding-slide1.jpg" alt="" width="720" height="540" decoding="async" />
-              <img data-onb-img="1" data-src="assets/onboarding-slide2.jpg" alt="" width="720" height="540" decoding="async" />
-              <img data-onb-img="2" data-src="assets/onboarding-slide3.jpg" alt="" width="720" height="540" decoding="async" />
+              <img data-onb-img="0" data-src="assets/onboarding-slide1.webp" alt="" width="960" height="720" decoding="async" />
+              <img data-onb-img="1" data-src="assets/onboarding-slide2.webp" alt="" width="960" height="720" decoding="async" />
+              <img data-onb-img="2" data-src="assets/onboarding-slide3.webp" alt="" width="960" height="720" decoding="async" />
             </div>
             <h2 class="onb-title" data-onb-title></h2>
             <p class="onb-text" data-onb-text></p>
@@ -88,7 +88,7 @@ const PREVIEW_MARKUP = `
           </div>
           <div class="onb-body onb-body-center">
             <div class="onb-frame" aria-hidden="true">
-              <img class="active" data-src="assets/onboarding-location.jpg" alt="" width="720" height="540" decoding="async" />
+              <img class="active" data-src="assets/onboarding-location.webp" alt="" width="960" height="720" decoding="async" />
             </div>
             <h2 class="onb-title" data-i18n="onboarding.location.title">See pickups near you</h2>
             <p class="onb-text" data-i18n="onboarding.location.body">Allow location to show nearby pickup points and distances. PickupRadar only uses your location while you use the app — no background tracking.</p>
@@ -115,7 +115,7 @@ const PREVIEW_MARKUP = `
               </div>
               <div class="title-row">
                 <button type="button" class="title-brand" data-home-brand aria-label="PickupRadar">
-                  <img class="title-brand-icon" src="assets/pickupradar-mark-160.png" alt="" width="36" height="36" />
+                  <img class="title-brand-icon" src="assets/pickupradar-mark.svg" alt="" width="36" height="36" />
                   <span class="app-title">Pickup<span class="title-accent">Radar</span></span>
                 </button>
                 <button type="button" class="rp-pill" data-open-app>RP</button>
