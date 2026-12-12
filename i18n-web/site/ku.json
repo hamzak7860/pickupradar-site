@@ -567,8 +567,8 @@
       "text": "Heke tu di sepanê de destûrê bidî statîstîkên bikaranînê, servera me tomarek hêsan a rojên ku têlefona te sepanê bi kar tîne û çend hûrguliyên sepanê diparêze, da ku em bijmêrin çend ajokar PickupRadar bi kar tînin û gelo ew vedigerin. Hûrgulî bajarê ku di sepanê de hatiye hilbijartin dihewînin, ku dibe ku bajarê herî nêzîk be ku PickupRadar lê çalak e, bi karanîna cihê te hatiye dîtin, ji ber vê yekê ew bi qasî nîşan didin ku tu sepanê li ku bi kar tînî, lê qet cihê te yê rast an koordînatên GPS nîşan nadin. Tu dikarî her dem di sepanê de statîstîkên bikaranînê vemirînî."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Em agahiyên te yên kesane nafiroşin, û di sepanê de şopînerên reklamê an analîtîkê tune ne."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Em agahiyên te yên kesane nafiroşin, û di PickupRadar de ti reklam an şopînerên analîzê yên aliyên sêyem tune ne."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

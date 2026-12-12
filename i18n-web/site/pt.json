@@ -567,8 +567,8 @@
       "text": "Se você escolher permitir estatísticas de uso no app, nosso servidor mantém um registro simples dos dias em que seu telefone usa o app e de alguns detalhes do app, para que possamos contar quantos motoristas usam o PickupRadar e se eles voltam. Os detalhes incluem a cidade selecionada no app, que pode ser a cidade mais próxima onde o PickupRadar está ativo, encontrada usando sua localização, então eles mostram aproximadamente onde você usa o app, mas nunca sua localização exata nem coordenadas de GPS. Você pode desativar as estatísticas de uso a qualquer momento no app."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Não vendemos suas informações pessoais, e o app não contém rastreadores de publicidade nem de análise."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Não vendemos suas informações pessoais, e o PickupRadar não contém publicidade nem rastreadores de análise de terceiros."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

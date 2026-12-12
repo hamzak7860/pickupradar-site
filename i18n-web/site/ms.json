@@ -567,8 +567,8 @@
       "text": "Jika anda memilih untuk membenarkan statistik penggunaan dalam aplikasi, pelayan kami menyimpan rekod ringkas tentang hari-hari telefon anda menggunakan aplikasi dan beberapa butiran aplikasi, supaya kami dapat mengira berapa ramai pemandu yang menggunakan PickupRadar dan sama ada mereka kembali. Butiran ini termasuk bandar yang dipilih dalam aplikasi, yang mungkin bandar terdekat tempat PickupRadar beroperasi, yang ditemui menggunakan lokasi anda, jadi ia menunjukkan secara kasar di mana anda menggunakan aplikasi, tetapi tidak sekali-kali lokasi tepat anda atau koordinat GPS. Anda boleh mematikan statistik penggunaan pada bila-bila masa dalam aplikasi."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Kami tidak menjual maklumat peribadi anda, dan aplikasi tidak mempunyai penjejak iklan atau analitik."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Kami tidak menjual maklumat peribadi anda, dan PickupRadar tidak mengandungi iklan atau penjejak analitik pihak ketiga."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

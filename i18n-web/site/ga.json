@@ -567,8 +567,8 @@
       "text": "Má roghnaíonn tú staitisticí úsáide a cheadú san aip, coinníonn ár bhfreastalaí taifead simplí ar na laethanta a úsáideann do ghuthán an aip agus roinnt sonraí faoin aip, ionas gur féidir linn a chomhaireamh cé mhéad tiománaí a úsáideann PickupRadar agus an bhfilleann siad. Áirítear sna sonraí an chathair a roghnaíodh san aip, a d’fhéadfadh a bheith ar an gcathair is gaire ina bhfuil PickupRadar beo, a aimsíodh ag úsáid do shuímh, mar sin taispeánann siad go garbh cá n-úsáideann tú an aip, ach ní thaispeánann siad do shuíomh beacht ná comhordanáidí GPS riamh. Is féidir leat staitisticí úsáide a mhúchadh am ar bith san aip."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Ní dhíolaimid d'fhaisnéis phearsanta, agus níl aon rianaire fógraíochta ná anailísíochta san aip."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Ní dhíolaimid d’fhaisnéis phearsanta, agus níl aon fhógraíocht ná rianaithe anailíse tríú páirtí in PickupRadar."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

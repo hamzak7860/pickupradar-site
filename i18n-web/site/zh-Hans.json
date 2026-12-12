@@ -567,8 +567,8 @@
       "text": "如果你选择在应用中允许使用统计，我们的服务器会简单记录你的手机使用应用的日期和少量应用信息，以便统计有多少司机使用 PickupRadar 以及他们是否再次使用。这些信息包括应用中选择的城市，它可能是根据你的位置找到的、离你最近的已开通 PickupRadar 的城市，因此能大致显示你在哪里使用应用，但绝不会包含你的精确位置或 GPS 坐标。你可以随时在应用中关闭使用统计。"
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "我们不出售你的个人信息，应用中没有任何广告或分析跟踪器。"
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "我们不会出售你的个人信息，PickupRadar 也不包含任何广告或第三方分析追踪工具。"
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

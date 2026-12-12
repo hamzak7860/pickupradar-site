@@ -567,8 +567,8 @@
       "text": "ኣብ ኣፕ ናይ ኣጠቓቕማ ስታቲስቲክስ ክትፈቅዱ እንተ መሪጽኩም፣ ክንደይ መራሕቲ PickupRadar ከም ዝጥቀሙን ተመሊሶም ከም ዝመጽኡን ምእንቲ ክንቆጽር፣ ሰርቨርና ስልክኹም ነቲ ኣፕ ዝጥቀመሉ መዓልታትን ቁሩብ ዝርዝራት ኣፕን ቀሊል መዝገብ ይሕዝ። እቲ ዝርዝራት ኣብ ኣፕ ዝተመርጸ ከተማ የጠቓልል፤ እዚ ድማ ብኣጠቓቕማ ቦታኹም ዝተረኽበ PickupRadar ዝሰርሓሉ ዝቐረበ ከተማ ክኸውን ይኽእል፣ ስለዚ ነቲ ኣፕ ኣስታት ኣበይ ከም እትጥቀሙሉ የርኢ፣ ግን ልክዕ ቦታኹም ወይ ናይ GPS መወሃሃዲታት ፈጺሙ ኣየርእን። ኣብ ዝኾነ እዋን ኣብ ኣፕ ናይ ኣጠቓቕማ ስታቲስቲክስ ከተጥፍእዎ ትኽእሉ ኢኹም።"
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "ውልቃዊ ሓበሬታኹም ኣይንሸጥን፣ እቲ ኣፕ ድማ ናይ ረክላም ወይ ትንተና መከታተሊ የብሉን።"
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "ውልቃዊ ሓበሬታኹም ኣይንሸጥን፣ PickupRadar ድማ ዝኾነ ምልክታ ወይ ናይ ሳልሳይ ወገን ናይ ትንተና መከታተሊታት የብሉን።"
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

@@ -567,8 +567,8 @@
       "text": "Yoo app keessatti istaatistiksii itti fayyadamaa hayyamuu filatte, saarvarri keenya guyyoota bilbilli kee app itti fayyadamu galmee salphaa fi odeeffannoo app muraasa ni qabata, akka nuti konkolaachiftoota meeqatu PickupRadar fayyadamuu fi deebi'anii dhufuu isaanii lakkaa'uu dandeenyuuf. Odeeffannoon kun magaalaa app keessatti filatame ni dabalata; kunis magaalaa PickupRadar itti hojjetu kan siif dhihoo ta'e, kan bakka jirtu fayyadamuun argame ta'uu danda'a, kanaaf bakka app itti fayyadamtu tilmaamaan ni agarsiisa, garuu gonkumaa bakka sirrii ati jirtu ykn qindaa'ina GPS hin agarsiisu. Yeroo kamiyyuu app keessatti istaatistiksii itti fayyadamaa dhaamsuu dandeessa."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Odeeffannoo dhuunfaa kee hin gurgurru, appiin hordoftoota beeksisaa ykn xiinxalaa hin qabu."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Odeeffannoo dhuunfaa kee hin gurgurru, akkasumas PickupRadar beeksisa ykn meeshaalee hordoffii xiinxalaa qaama sadaffaa hin qabu."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

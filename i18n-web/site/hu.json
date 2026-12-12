@@ -567,8 +567,8 @@
       "text": "Ha az alkalmazásban engedélyezi a használati statisztikákat, szerverünk egyszerű nyilvántartást vezet azokról a napokról, amikor a telefonja használja az alkalmazást, és néhány alkalmazásadatról, hogy megszámolhassuk, hány sofőr használja a PickupRadart, és visszatérnek-e. Az adatok között szerepel az alkalmazásban kiválasztott város, amely lehet a legközelebbi város, ahol a PickupRadar elérhető, és amelyet a helyadatai alapján találtunk meg, így az adatok nagyjából megmutatják, hol használja az alkalmazást, de soha nem a pontos helyét vagy GPS-koordinátáit. A használati statisztikákat bármikor kikapcsolhatja az alkalmazásban."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Nem adjuk el a személyes adataidat, és az alkalmazásban nincs reklám- vagy elemzőkövető."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Nem adjuk el a személyes adatait, és a PickupRadar nem tartalmaz hirdetéseket vagy harmadik féltől származó elemző nyomkövetőket."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

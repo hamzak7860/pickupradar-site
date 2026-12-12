@@ -567,8 +567,8 @@
       "text": "යෙදුමේ භාවිත සංඛ්‍යාලේඛනවලට ඉඩ දීමට ඔබ තෝරා ගන්නේ නම්, ඔබගේ දුරකථනය යෙදුම භාවිත කරන දින සහ යෙදුම පිළිබඳ විස්තර කිහිපයක් පිළිබඳ සරල වාර්තාවක් අපගේ සේවාදායකය තබා ගනී, එවිට PickupRadar භාවිත කරන රියදුරන් කී දෙනෙක් සිටිනවාද සහ ඔවුන් නැවත පැමිණෙනවාද යන්න අපට ගණන් කළ හැක. මෙම විස්තරවලට යෙදුමේ තෝරාගත් නගරය ඇතුළත් වේ; එය ඔබගේ ස්ථානය භාවිතයෙන් සොයාගත් PickupRadar ක්‍රියාත්මක වන ළඟම නගරය විය හැකි බැවින්, ඔබ යෙදුම භාවිත කරන්නේ දළ වශයෙන් කොහේදැයි එයින් පෙන්වයි, නමුත් කිසිවිටෙක ඔබගේ නිවැරදි ස්ථානය හෝ GPS ඛණ්ඩාංක ඇතුළත් නොවේ. ඔබට ඕනෑම වේලාවක යෙදුමේ භාවිත සංඛ්‍යාලේඛන අක්‍රිය කළ හැක."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "අප ඔබේ පුද්ගලික තොරතුරු විකුණන්නේ නැති අතර, යෙදුමේ දැන්වීම් හෝ විශ්ලේෂණ ලුහුබඳින්නන් නැත."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "අපි ඔබගේ පුද්ගලික තොරතුරු විකුණන්නේ නැත, සහ PickupRadar හි කිසිදු දැන්වීමක් හෝ තෙවන පාර්ශවීය විශ්ලේෂණ ලුහුබඳින්නන් නොමැත."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

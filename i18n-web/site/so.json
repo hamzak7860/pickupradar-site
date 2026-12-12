@@ -567,8 +567,8 @@
       "text": "Haddii aad doorato inaad oggolaato tirakoobka isticmaalka app-ka, server-kayagu wuxuu hayaa diiwaan fudud oo ah maalmaha uu taleefankaagu isticmaalo app-ka iyo faahfaahin yar oo ku saabsan app-ka, si aan u tirin karno inta darawal ee isticmaala PickupRadar iyo haddii ay soo noqdaan. Faahfaahintu waxay ka mid tahay magaalada lagu doortay app-ka, taas oo noqon karta magaalada kuugu dhow ee PickupRadar ka shaqeeyo, oo laga helay iyadoo la adeegsanayo goobtaada, sidaas darteed waxay muujisaa qiyaas ahaan meesha aad app-ka ka isticmaasho, laakiin weligeed ma muujiso goobtaada saxda ah ama isku-duwayaasha GPS. Waxaad joojin kartaa tirakoobka isticmaalka wakhti kasta app-ka dhexdiisa."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Ma iibinno macluumaadkaaga gaarka ah, abkuna ma laha raadiyeyaal xayeysiis ama falanqeyn."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Ma iibinno macluumaadkaaga gaarka ah, PickupRadar-na kuma jiraan xayeysiis ama raadraacayaal falanqeyn oo ka yimid dhinac saddexaad."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

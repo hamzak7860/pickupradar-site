@@ -567,8 +567,8 @@
       "text": "Soki oponi kopesa nzela na mitángo ya bosaleli na kati ya application, server na biso ebombaka ndenge ya pete mikolo oyo telefone na yo esalelaka application mpe mwa makambo moke ya application, mpo tóyeba motángo ya bashofele oyo basalelaka PickupRadar mpe soki bazongaka. Makambo yango ezali na engumba oyo eponami na kati ya application, oyo ekoki kozala engumba ya pene koleka epai PickupRadar esalaka, oyo emonani na lisalisi ya esika ozali, yango wana emonisaka pene na esika osalelaka application, kasi emonisaka ata moke te esika ya solo ozali to ba coordonnées GPS. Okoki kokanga mitángo ya bosaleli ntango nyonso na kati ya application."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Totɛkaka bansango na yo ya moto ye moko te, mpe aplikasyo ezali na bilandeli ya piblisite to ya botali te."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Totekaka te makambo na yo ya moto ye moko, mpe PickupRadar ezali na ba piblisite te to bisaleli ya kolanda ya analyse ya bakompani mosusu te."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

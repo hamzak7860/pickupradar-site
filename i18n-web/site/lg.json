@@ -567,8 +567,8 @@
       "text": "Bw'osalawo okukkiriza ebibalo by'enkozesa mu app, server yaffe ekuuma ebiwandiiko ebyangu eby'ennaku essimu yo z'ekozesaamu app n'ebintu bitono ebikwata ku app, tusobole okubala abavuzi bameka abakozesa PickupRadar n'oba bakomawo. Ebintu bino mulimu ekibuga ekyalondebwa mu app, ekiyinza okuba ekibuga ekisinga okukuli okumpi PickupRadar w'ekola, ekyazuulibwa nga tukozesa w'oli, kale biraga awo w'okozesa app mu bufunze, naye tebiraga w'oli ddala oba GPS coordinates zo. Osobola okuggyako ebibalo by'enkozesa essaawa yonna mu app."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Tetutunda bikukwatako, era app terina bikulondoola bya kulanga oba okwekenneenya."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Tetutunda bikukwatako ebyekyama, era PickupRadar terimu kulanga oba ebikozesebwa okulondoola eby'okwekenneenya okuva mu kampuni endala."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

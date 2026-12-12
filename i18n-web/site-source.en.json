@@ -924,8 +924,8 @@
       "note": "Privacy summary point. Keep PickupRadar and GPS. Translate the meaning exactly: only if the driver allows usage statistics in the app, the server records which days the phone uses the app and a few app details, to count users and returning users; the details include the city selected in the app, which may be the nearest live city found from the phone's location, so they show roughly where the app is used; never the exact location or GPS coordinates; usage statistics can be switched off at any time in the app."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "note": "Privacy summary point. Translate the meaning exactly."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "note": "Privacy summary point. Keep PickupRadar. Translate the meaning exactly: we do not sell personal information; the app has no advertising and no analytics trackers from other companies (third parties)."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

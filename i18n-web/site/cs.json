@@ -567,8 +567,8 @@
       "text": "Pokud se v aplikaci rozhodnete povolit statistiky používání, náš server uchovává jednoduchý záznam o dnech, kdy váš telefon aplikaci používá, a několik údajů o aplikaci, abychom mohli spočítat, kolik řidičů PickupRadar používá a zda se vracejí. Údaje zahrnují město vybrané v aplikaci, což může být nejbližší město, kde PickupRadar funguje, zjištěné podle vaší polohy, takže ukazují přibližně, kde aplikaci používáte, ale nikdy vaši přesnou polohu ani souřadnice GPS. Statistiky používání můžete v aplikaci kdykoli vypnout."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Vaše osobní údaje neprodáváme a aplikace neobsahuje žádné reklamní ani analytické sledovače."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Vaše osobní údaje neprodáváme a PickupRadar neobsahuje žádné reklamy ani analytické sledovací nástroje třetích stran."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

@@ -567,8 +567,8 @@
       "text": "که تاسو په اپلیکیشن کې د کارونې احصایې ته اجازه ورکړئ، زموږ سرور د هغو ورځو یو ساده ریکارډ او د اپلیکیشن یو څو جزئیات ساتي چې ستاسو تلیفون پکې اپلیکیشن کاروي، څو موږ وشمېرو چې څومره چلوونکي PickupRadar کاروي او ایا بېرته راځي. پدې جزئیاتو کې هغه ښار شامل دی چې په اپلیکیشن کې غوره شوی، کېدای شي هغه نږدې ښار وي چې PickupRadar پکې فعال دی او ستاسو د موقعیت په کارولو موندل شوی، نو دا په نږدې ډول ښيي چې تاسو اپلیکیشن چېرته کاروئ، خو هېڅکله ستاسو دقیق موقعیت یا د GPS همغږي نه ښيي. تاسو هر وخت کولای شئ په اپلیکیشن کې د کارونې احصایې بندې کړئ."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "موږ ستاسو شخصي معلومات نه پلورو، او په اپلیکیشن کې د اعلاناتو یا تحلیل هېڅ تعقیبوونکی نشته."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "موږ ستاسو شخصي معلومات نه پلورو، او PickupRadar هېڅ اعلانونه یا د دریمې ډلې د تحلیل تعقیبوونکي نه لري."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

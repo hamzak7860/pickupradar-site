@@ -567,8 +567,8 @@
       "text": "Jos sallit sovelluksessa käyttötilastot, palvelimemme pitää yksinkertaista kirjaa päivistä, joina puhelimesi käyttää sovellusta, ja muutamista sovelluksen tiedoista, jotta voimme laskea, kuinka moni kuljettaja käyttää PickupRadaria ja palaavatko he. Tietoihin kuuluu sovelluksessa valittu kaupunki, joka voi olla lähin kaupunki, jossa PickupRadar on käytössä, sijaintisi perusteella haettuna. Siksi tiedot kertovat suunnilleen, missä käytät sovellusta, mutta eivät koskaan tarkkaa sijaintiasi tai GPS-koordinaatteja. Voit poistaa käyttötilastot käytöstä sovelluksessa milloin tahansa."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Emme myy henkilötietojasi, eikä sovelluksessa ole mainos- tai analytiikkaseurantaa."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Emme myy henkilötietojasi, eikä PickupRadar sisällä mainoksia tai kolmansien osapuolten analytiikkaseurantaa."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

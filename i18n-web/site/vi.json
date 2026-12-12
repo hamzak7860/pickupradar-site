@@ -567,8 +567,8 @@
       "text": "Nếu bạn chọn cho phép thống kê sử dụng trong ứng dụng, máy chủ của chúng tôi lưu một bản ghi đơn giản về những ngày điện thoại của bạn dùng ứng dụng và một vài thông tin về ứng dụng, để chúng tôi có thể đếm có bao nhiêu tài xế dùng PickupRadar và họ có quay lại hay không. Các thông tin này bao gồm thành phố được chọn trong ứng dụng, có thể là thành phố gần nhất nơi PickupRadar đang hoạt động, được tìm bằng vị trí của bạn, nên chúng cho thấy đại khái nơi bạn dùng ứng dụng, nhưng không bao giờ có vị trí chính xác của bạn hay tọa độ GPS. Bạn có thể tắt thống kê sử dụng bất cứ lúc nào trong ứng dụng."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Chúng tôi không bán thông tin cá nhân của bạn và ứng dụng không có trình theo dõi quảng cáo hay phân tích."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Chúng tôi không bán thông tin cá nhân của bạn, và PickupRadar không có quảng cáo hay trình theo dõi phân tích của bên thứ ba."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

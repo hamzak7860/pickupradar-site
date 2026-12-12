@@ -567,8 +567,8 @@
       "text": "Os byddwch yn dewis caniatáu ystadegau defnydd yn yr ap, mae ein gweinydd yn cadw cofnod syml o'r dyddiau y mae eich ffôn yn defnyddio'r ap ac ychydig o fanylion am yr ap, er mwyn i ni allu cyfrif faint o yrwyr sy'n defnyddio PickupRadar ac a ydyn nhw'n dod yn ôl. Mae'r manylion yn cynnwys y ddinas a ddewiswyd yn yr ap, a allai fod y ddinas agosaf lle mae PickupRadar yn fyw, a ganfuwyd drwy ddefnyddio eich lleoliad, felly maen nhw'n dangos yn fras ble rydych chi'n defnyddio'r ap, ond byth eich union leoliad na chyfesurynnau GPS. Gallwch ddiffodd ystadegau defnydd unrhyw bryd yn yr ap."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Nid ydym yn gwerthu eich gwybodaeth bersonol, ac nid oes gan yr ap dracwyr hysbysebu na dadansoddeg."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Nid ydym yn gwerthu eich gwybodaeth bersonol, ac nid yw PickupRadar yn cynnwys unrhyw hysbysebion na thracwyr dadansoddeg trydydd parti."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

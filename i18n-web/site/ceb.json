@@ -567,8 +567,8 @@
       "text": "Kung pilion nimo nga tugotan ang estadistika sa paggamit sa app, ang among server magtipig og yano nga rekord sa mga adlaw nga gigamit sa imong telepono ang app ug pipila ka detalye sa app, aron maihap namo kung pila ka drayber ang mogamit sa PickupRadar ug kung mobalik ba sila. Ang mga detalye naglakip sa siyudad nga gipili sa app, nga mahimong ang pinakaduol nga siyudad diin aktibo ang PickupRadar, nga nakit-an gamit ang imong lokasyon, busa gipakita niini ang gibanabana nga dapit diin nimo gigamit ang app, apan dili gyud ang imong eksaktong lokasyon o mga GPS coordinate. Mahimo nimong i-off ang estadistika sa paggamit bisan kanus-a sa app."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Dili namo ibaligya ang imong personal nga impormasyon, ug walay advertising o analytics tracker ang app."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Dili namo ibaligya ang imong personal nga impormasyon, ug ang PickupRadar walay mga anunsiyo o third-party nga analytics tracker."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

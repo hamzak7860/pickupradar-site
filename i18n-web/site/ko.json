@@ -567,8 +567,8 @@
       "text": "앱에서 사용 통계를 허용하기로 선택한 경우에만, 서버는 휴대폰이 앱을 사용한 날짜와 몇 가지 앱 정보를 간단히 기록합니다. PickupRadar를 사용하는 운전자 수와 다시 돌아오는지를 세기 위해서입니다. 이 정보에는 앱에서 선택된 도시가 포함되며, 이는 위치를 이용해 찾은 PickupRadar 운영 도시 중 가장 가까운 도시일 수 있으므로 앱을 사용하는 대략적인 지역을 보여 줍니다. 하지만 정확한 위치나 GPS 좌표는 절대 포함되지 않습니다. 사용 통계는 앱에서 언제든지 끌 수 있습니다."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "개인정보를 판매하지 않으며, 앱에는 광고나 분석 추적기가 없습니다."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "당사는 개인정보를 판매하지 않으며, PickupRadar에는 광고나 타사 분석 추적 도구가 없습니다."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

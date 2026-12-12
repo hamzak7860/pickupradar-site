@@ -567,8 +567,8 @@
       "text": "Kana ukasarudza kubvumira nhamba dzekushandiswa mu app, server yedu inochengeta rekodhi iri nyore yemazuva anoshandisa runhare rwako app uye ruzivo rushoma nezve app, kuti tikwanise kuverenga kuti vatyairi vangani vanoshandisa PickupRadar uye kana vachidzoka. Ruzivo urwu runosanganisira guta rakasarudzwa mu app, iro ringave guta riri pedyo newe rine PickupRadar, rakawanikwa uchishandisa nzvimbo yauri, saka rinoratidza zvinenge kuti unoshandisa app kupi, asi harimbofi rakaratidza nzvimbo chaiyo yauri kana GPS coordinates. Unogona kudzima nhamba dzekushandiswa chero nguva mu app."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Hatitengese ruzivo rwako rwega, uye app haina zvinoteedzera zvekushambadza kana zvekuongorora."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Hatitengesi ruzivo rwako rwega, uye PickupRadar haina kushambadza kana zvishandiso zvekutevera ongororo zvemamwe makambani."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

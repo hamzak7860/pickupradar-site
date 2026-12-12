@@ -567,8 +567,8 @@
       "text": "Als je ervoor kiest gebruiksstatistieken toe te staan in de app, houdt onze server een eenvoudig overzicht bij van de dagen waarop je telefoon de app gebruikt en een paar app-gegevens, zodat we kunnen tellen hoeveel chauffeurs PickupRadar gebruiken en of ze terugkomen. De gegevens bevatten de stad die in de app is gekozen. Dat kan de dichtstbijzijnde stad zijn waar PickupRadar actief is, gevonden met behulp van je locatie, dus ze laten ongeveer zien waar je de app gebruikt, maar nooit je exacte locatie of GPS-coördinaten. Je kunt gebruiksstatistieken op elk moment uitzetten in de app."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "We verkopen je persoonsgegevens niet en de app bevat geen advertentie- of analysetrackers."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "We verkopen je persoonlijke gegevens niet, en PickupRadar bevat geen advertenties of analysetrackers van derden."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

@@ -567,8 +567,8 @@
       "text": "Uygulamada kullanım istatistiklerine izin vermeyi seçerseniz sunucumuz, PickupRadar’ı kaç sürücünün kullandığını ve geri dönüp dönmediklerini sayabilmemiz için telefonunuzun uygulamayı kullandığı günlerin ve birkaç uygulama bilgisinin basit bir kaydını tutar. Bu bilgiler uygulamada seçilen şehri içerir; bu, konumunuz kullanılarak bulunan ve PickupRadar’ın etkin olduğu en yakın şehir olabilir. Bu nedenle bilgiler uygulamayı yaklaşık olarak nerede kullandığınızı gösterir, ancak asla tam konumunuzu veya GPS koordinatlarınızı içermez. Kullanım istatistiklerini uygulamada istediğiniz zaman kapatabilirsiniz."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Kişisel bilgilerinizi satmayız ve uygulamada reklam veya analiz izleyicisi yoktur."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Kişisel bilgilerinizi satmıyoruz ve PickupRadar reklam ya da üçüncü taraf analiz izleyicileri içermez."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

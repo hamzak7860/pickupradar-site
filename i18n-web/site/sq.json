@@ -567,8 +567,8 @@
       "text": "Nëse zgjidhni të lejoni statistikat e përdorimit në aplikacion, serveri ynë mban një regjistër të thjeshtë të ditëve kur telefoni juaj përdor aplikacionin dhe disa të dhëna të aplikacionit, që të mund të numërojmë sa shoferë përdorin PickupRadar dhe nëse kthehen. Të dhënat përfshijnë qytetin e zgjedhur në aplikacion, i cili mund të jetë qyteti më i afërt ku PickupRadar është aktiv, i gjetur duke përdorur vendndodhjen tuaj, prandaj ato tregojnë përafërsisht ku e përdorni aplikacionin, por kurrë vendndodhjen tuaj të saktë ose koordinatat GPS. Mund t’i çaktivizoni statistikat e përdorimit në çdo kohë në aplikacion."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Nuk e shesim informacionin tuaj personal dhe aplikacioni nuk ka gjurmues reklamash ose analitike."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Ne nuk i shesim informacionet tuaja personale, dhe PickupRadar nuk përmban reklama ose gjurmues analitikë të palëve të treta."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

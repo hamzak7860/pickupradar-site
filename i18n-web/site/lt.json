@@ -567,8 +567,8 @@
       "text": "Jei programėlėje leisite naudojimo statistiką, mūsų serveris saugo paprastą įrašą apie dienas, kuriomis jūsų telefonas naudoja programėlę, ir kelias programėlės detales, kad galėtume suskaičiuoti, kiek vairuotojų naudoja PickupRadar ir ar jie sugrįžta. Detalės apima programėlėje pasirinktą miestą, kuris gali būti artimiausias miestas, kuriame veikia PickupRadar, rastas pagal jūsų buvimo vietą, todėl jos apytiksliai rodo, kur naudojate programėlę, bet niekada – tikslios jūsų buvimo vietos ar GPS koordinačių. Naudojimo statistiką programėlėje galite išjungti bet kada."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Neparduodame jūsų asmeninės informacijos, o programėlėje nėra reklamos ar analitikos sekiklių."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Mes neparduodame jūsų asmeninės informacijos, o PickupRadar neturi reklamų ar trečiųjų šalių analitikos sekiklių."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

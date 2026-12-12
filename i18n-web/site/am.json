@@ -567,8 +567,8 @@
       "text": "በመተግበሪያው ውስጥ የአጠቃቀም ስታቲስቲክስን ለመፍቀድ ከመረጡ፣ ምን ያህል አሽከርካሪዎች PickupRadarን እንደሚጠቀሙ እና ተመልሰው እንደሚመጡ ለመቁጠር እንድንችል አገልጋያችን ስልክዎ መተግበሪያውን የሚጠቀምባቸውን ቀናት እና ጥቂት የመተግበሪያ ዝርዝሮችን በቀላል መዝገብ ይይዛል። ዝርዝሮቹ በመተግበሪያው ውስጥ የተመረጠውን ከተማ ያካትታሉ፤ ይህም አካባቢዎን በመጠቀም የተገኘ PickupRadar የሚሰራበት በአቅራቢያዎ ያለ ከተማ ሊሆን ይችላል፤ ስለዚህ መተግበሪያውን በግምት የት እንደሚጠቀሙ ያሳያሉ፤ ነገር ግን ትክክለኛ አካባቢዎን ወይም የGPS መጋጠሚያዎችን በፍጹም አያካትቱም። የአጠቃቀም ስታቲስቲክስን በማንኛውም ጊዜ በመተግበሪያው ውስጥ ማጥፋት ይችላሉ።"
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "የግል መረጃዎን አንሸጥም፤ መተግበሪያውም የማስታወቂያ ወይም የትንታኔ መከታተያ የለውም።"
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "የግል መረጃዎን አንሸጥም፤ PickupRadar ምንም ማስታወቂያ ወይም የሶስተኛ ወገን የትንታኔ መከታተያዎች የሉትም።"
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

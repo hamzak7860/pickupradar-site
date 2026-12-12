@@ -567,8 +567,8 @@
       "text": "જો તમે એપમાં ઉપયોગના આંકડાની મંજૂરી આપવાનું પસંદ કરો, તો તમારો ફોન કયા દિવસોમાં એપ વાપરે છે તેનો સાદો રેકોર્ડ અને એપની થોડી વિગતો અમારું સર્વર રાખે છે, જેથી અમે ગણી શકીએ કે કેટલા ડ્રાઇવરો PickupRadar વાપરે છે અને તેઓ પાછા આવે છે કે નહીં. આ વિગતોમાં એપમાં પસંદ કરેલું શહેર શામેલ છે, જે તમારા સ્થાનનો ઉપયોગ કરીને શોધાયેલું PickupRadar ચાલુ હોય તેવું તમારું સૌથી નજીકનું શહેર હોઈ શકે છે, તેથી તે આશરે બતાવે છે કે તમે એપ ક્યાં વાપરો છો, પરંતુ ક્યારેય તમારું ચોક્કસ સ્થાન કે GPS કોઓર્ડિનેટ્સ નહીં. તમે એપમાં ગમે ત્યારે ઉપયોગના આંકડા બંધ કરી શકો છો."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "અમે તમારી વ્યક્તિગત માહિતી વેચતા નથી, અને ઍપમાં કોઈ જાહેરાત કે એનાલિટિક્સ ટ્રેકર નથી."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "અમે તમારી વ્યક્તિગત માહિતી વેચતા નથી, અને PickupRadar માં કોઈ જાહેરાતો કે તૃતીય-પક્ષ એનાલિટિક્સ ટ્રેકર્સ નથી."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

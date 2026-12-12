@@ -567,8 +567,8 @@
       "text": "Dacă alegi să permiți statisticile de utilizare în aplicație, serverul nostru păstrează o evidență simplă a zilelor în care telefonul tău folosește aplicația și câteva detalii despre aplicație, ca să putem număra câți șoferi folosesc PickupRadar și dacă revin. Detaliile includ orașul selectat în aplicație, care poate fi cel mai apropiat oraș în care funcționează PickupRadar, găsit folosind locația ta, așa că arată aproximativ unde folosești aplicația, dar niciodată locația ta exactă sau coordonatele GPS. Poți dezactiva oricând statisticile de utilizare din aplicație."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Nu vindem informațiile dvs. personale, iar aplicația nu are trackere de publicitate sau analiză."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Nu îți vindem informațiile personale, iar PickupRadar nu conține reclame sau instrumente de urmărire analitică ale terților."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

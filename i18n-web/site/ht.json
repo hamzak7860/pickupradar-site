@@ -567,8 +567,8 @@
       "text": "Si ou chwazi pèmèt estatistik itilizasyon nan aplikasyon an, sèvè nou an kenbe yon dosye senp sou jou telefòn ou itilize aplikasyon an ak kèk detay sou aplikasyon an, pou nou ka konte konbyen chofè ki itilize PickupRadar epi si yo tounen. Detay yo gen ladan vil ki chwazi nan aplikasyon an, ki ka vil ki pi pre kote PickupRadar disponib, yo jwenn ak kote ou ye a, kidonk yo montre apeprè ki kote ou itilize aplikasyon an, men yo pa janm montre kote egzak ou ye a oswa kowòdone GPS ou. Ou ka fèmen estatistik itilizasyon yo nenpòt ki lè nan aplikasyon an."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Nou pa vann enfòmasyon pèsonèl ou, e aplikasyon an pa gen okenn tracker piblisite oswa analiz."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Nou pa vann enfòmasyon pèsonèl ou, epi PickupRadar pa gen piblisite ni tracker analiz ki soti nan lòt konpayi."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

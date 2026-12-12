@@ -567,8 +567,8 @@
       "text": "หากคุณเลือกอนุญาตสถิติการใช้งานในแอป เซิร์ฟเวอร์ของเราจะเก็บบันทึกอย่างง่ายว่าโทรศัพท์ของคุณใช้แอปในวันใดบ้าง และข้อมูลแอปบางส่วน เพื่อให้เรานับได้ว่ามีคนขับกี่คนที่ใช้ PickupRadar และพวกเขากลับมาใช้อีกหรือไม่ ข้อมูลเหล่านี้รวมถึงเมืองที่เลือกในแอป ซึ่งอาจเป็นเมืองที่ใกล้ที่สุดที่มี PickupRadar ให้บริการ โดยค้นหาจากตำแหน่งของคุณ จึงแสดงคร่าว ๆ ว่าคุณใช้แอปที่ไหน แต่จะไม่มีตำแหน่งที่แน่นอนของคุณหรือพิกัด GPS เลย คุณปิดสถิติการใช้งานในแอปได้ทุกเมื่อ"
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "เราไม่ขายข้อมูลส่วนบุคคลของคุณ และแอปไม่มีตัวติดตามเพื่อโฆษณาหรือการวิเคราะห์"
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "เราไม่ขายข้อมูลส่วนบุคคลของคุณ และ PickupRadar ไม่มีโฆษณาหรือตัวติดตามเพื่อการวิเคราะห์จากบุคคลที่สาม"
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

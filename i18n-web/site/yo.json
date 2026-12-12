@@ -567,8 +567,8 @@
       "text": "Tí o bá yàn láti gba àkójọ ìṣirò ìlò láàyè nínú ìṣàfilọ́lẹ̀ náà, olupin wa ń tọ́jú àkọsílẹ̀ tó rọrùn ti àwọn ọjọ́ tí fóònù rẹ ń lo ìṣàfilọ́lẹ̀ náà àti àwọn àlàyé díẹ̀ nípa ìṣàfilọ́lẹ̀ náà, kí a lè ka iye àwọn awakọ̀ tí ń lo PickupRadar àti bóyá wọ́n ń padà wá. Àwọn àlàyé náà ní ìlú tí a yàn nínú ìṣàfilọ́lẹ̀ náà, èyí tí ó lè jẹ́ ìlú tó sún mọ́ ọ jù níbi tí PickupRadar ti ń ṣiṣẹ́, tí a rí nípa lílo ibi tí o wà, nítorí náà wọ́n ń fi hàn ní àròpọ̀ ibi tí o ti ń lo ìṣàfilọ́lẹ̀ náà, ṣùgbọ́n wọn kò ní fi ibi gangan tí o wà tàbí àwọn ìpoidojuko GPS hàn láéláé. O lè pa àkójọ ìṣirò ìlò nígbàkigbà nínú ìṣàfilọ́lẹ̀ náà."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "A kì í ta ìwífún ara ẹni rẹ, kò sì sí olùtọpa ìpolówó tàbí ìtúpalẹ̀ nínú àpù náà."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "A kò ta àwọn ìwífún àdáni rẹ, àti pé PickupRadar kò ní ìpolówó tàbí àwọn ohun ìtọpinpin ìtúpalẹ̀ láti ọ̀dọ̀ ẹgbẹ́ kẹta."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

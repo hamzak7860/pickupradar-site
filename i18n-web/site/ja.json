@@ -567,8 +567,8 @@
       "text": "アプリで利用統計を許可した場合に限り、当社のサーバーは、お使いのスマートフォンがアプリを使った日といくつかのアプリ情報を簡単に記録します。PickupRadar を使うドライバーの数と、再び使う人がいるかを数えるためです。この情報には、アプリで選択された都市が含まれます。これは位置情報をもとに見つけた、PickupRadar が利用できる最寄りの都市である場合があるため、アプリを使うおおよその場所がわかりますが、正確な位置や GPS 座標が含まれることはありません。利用統計はアプリでいつでもオフにできます。"
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "個人情報を販売することはなく、アプリには広告や分析用のトラッカーはありません。"
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "当社はお客様の個人情報を販売しません。また、PickupRadar には広告やサードパーティの分析トラッカーは含まれていません。"
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

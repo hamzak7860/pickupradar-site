@@ -567,8 +567,8 @@
       "text": "Ukichagua kuruhusu takwimu za matumizi ndani ya programu, seva yetu huhifadhi rekodi rahisi ya siku ambazo simu yako hutumia programu na maelezo machache kuhusu programu, ili tuweze kuhesabu ni madereva wangapi wanaotumia PickupRadar na kama wanarudi. Maelezo hayo yanajumuisha jiji lililochaguliwa ndani ya programu, ambalo linaweza kuwa jiji lililo karibu zaidi ambapo PickupRadar inafanya kazi, lililopatikana kwa kutumia mahali ulipo, kwa hiyo yanaonyesha takriban mahali unapotumia programu, lakini kamwe si mahali ulipo hasa wala viwianishi vya GPS. Unaweza kuzima takwimu za matumizi wakati wowote ndani ya programu."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "Hatuuzi taarifa zako binafsi, na programu haina vifuatiliaji vya matangazo wala uchanganuzi."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "Hatuuzi taarifa zako binafsi, na PickupRadar haina matangazo wala vifuatiliaji vya uchanganuzi vya watu wengine."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",

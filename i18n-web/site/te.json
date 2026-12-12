@@ -567,8 +567,8 @@
       "text": "మీరు యాప్‌లో వినియోగ గణాంకాలను అనుమతించాలని ఎంచుకుంటే, మీ ఫోన్ యాప్‌ను ఉపయోగించే రోజుల సాధారణ రికార్డును మరియు కొన్ని యాప్ వివరాలను మా సర్వర్ ఉంచుతుంది, తద్వారా ఎంతమంది డ్రైవర్లు PickupRadar ఉపయోగిస్తున్నారో మరియు వారు తిరిగి వస్తున్నారో లేదో మేము లెక్కించగలం. ఈ వివరాల్లో యాప్‌లో ఎంచుకున్న నగరం ఉంటుంది, ఇది మీ స్థానాన్ని ఉపయోగించి కనుగొన్న, PickupRadar అందుబాటులో ఉన్న అత్యంత సమీప నగరం కావచ్చు, కాబట్టి మీరు యాప్‌ను సుమారుగా ఎక్కడ ఉపయోగిస్తున్నారో అవి చూపిస్తాయి, కానీ మీ ఖచ్చితమైన స్థానం లేదా GPS కోఆర్డినేట్లను ఎప్పుడూ చూపించవు. మీరు ఎప్పుడైనా యాప్‌లో వినియోగ గణాంకాలను ఆఫ్ చేయవచ్చు."
     },
     "privacy.sum.noSale": {
-      "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
-      "text": "మీ వ్యక్తిగత సమాచారాన్ని మేము అమ్మము, యాప్‌లో ప్రకటనల లేదా విశ్లేషణ ట్రాకర్‌లు లేవు."
+      "en": "We do not sell your personal information, and PickupRadar contains no advertising or third-party analytics trackers.",
+      "text": "మేము మీ వ్యక్తిగత సమాచారాన్ని అమ్మము, మరియు PickupRadar లో ఎటువంటి ప్రకటనలు లేదా మూడవ పక్ష విశ్లేషణ ట్రాకర్లు లేవు."
     },
     "privacy.sum.delete": {
       "en": "You can delete your Radar profile or account in the app, or ask us by email. See {link}.",
