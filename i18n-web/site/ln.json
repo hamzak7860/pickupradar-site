@@ -2,7 +2,7 @@
   "language": "ln",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Bisika ya kozwa oyo obombi etikalaka na telefone na yo."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Soki oponi kopesa nzela na mitángo ya bosaleli na kati ya application, server na biso ebombaka ndenge ya pete mikolo oyo telefone na yo esalelaka application mpe mwa makambo moke ya application, mpo tóyeba motángo ya bashofele oyo basalelaka PickupRadar mpe soki bazongaka. Makambo yango ezali na engumba oyo eponami na kati ya application, oyo ekoki kozala engumba ya pene koleka epai PickupRadar esalaka, oyo emonani na lisalisi ya esika ozali, yango wana emonisaka pene na esika osalelaka application, kasi emonisaka ata moke te esika ya solo ozali to ba coordonnées GPS. Okoki kokanga mitángo ya bosaleli ntango nyonso na kati ya application."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -2,7 +2,7 @@
   "language": "om",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Bakkeewwan fudhannaa ati olkaa'atte bilbila kee irratti hafu."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Yoo app keessatti istaatistiksii itti fayyadamaa hayyamuu filatte, saarvarri keenya guyyoota bilbilli kee app itti fayyadamu galmee salphaa fi odeeffannoo app muraasa ni qabata, akka nuti konkolaachiftoota meeqatu PickupRadar fayyadamuu fi deebi'anii dhufuu isaanii lakkaa'uu dandeenyuuf. Odeeffannoon kun magaalaa app keessatti filatame ni dabalata; kunis magaalaa PickupRadar itti hojjetu kan siif dhihoo ta'e, kan bakka jirtu fayyadamuun argame ta'uu danda'a, kanaaf bakka app itti fayyadamtu tilmaamaan ni agarsiisa, garuu gonkumaa bakka sirrii ati jirtu ykn qindaa'ina GPS hin agarsiisu. Yeroo kamiyyuu app keessatti istaatistiksii itti fayyadamaa dhaamsuu dandeessa."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

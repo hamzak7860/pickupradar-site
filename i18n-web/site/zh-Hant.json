@@ -2,7 +2,7 @@
   "language": "zh-Hant",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "你儲存的取餐點只會保留在你的手機上。"
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "如果你選擇在 App 中允許使用統計，我們的伺服器會簡單記錄你的手機使用 App 的日期和少量 App 資訊，以便統計有多少司機使用 PickupRadar，以及他們是否再次使用。這些資訊包括 App 中選擇的城市，它可能是根據你的位置找到的、離你最近且已開通 PickupRadar 的城市，因此能大致顯示你在哪裡使用 App，但絕不會包含你的精確位置或 GPS 座標。你可以隨時在 App 中關閉使用統計。"
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

@@ -2,7 +2,7 @@
   "language": "ha",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Wuraren karɓa da ka ajiye suna zama a wayarka."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Idan ka zaɓi ka ba da izinin ƙididdigar amfani a cikin manhajar, sabar mu tana adana rikodi mai sauƙi na kwanakin da wayarka ke amfani da manhajar da wasu ƴan bayanai game da manhajar, domin mu iya ƙirga direbobi nawa ne ke amfani da PickupRadar da kuma ko suna dawowa. Bayanan sun haɗa da birnin da aka zaɓa a cikin manhajar, wanda zai iya zama birni mafi kusa inda PickupRadar ke aiki, wanda aka gano ta amfani da wurinka, don haka suna nuna kusan inda kake amfani da manhajar, amma ba za su taɓa nuna ainihin wurinka ko daidaitawar GPS ba. Kana iya kashe ƙididdigar amfani a kowane lokaci a cikin manhajar."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

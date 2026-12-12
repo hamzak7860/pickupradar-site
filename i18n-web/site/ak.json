@@ -2,7 +2,7 @@
   "language": "ak",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Beaeɛ a wode asie a wɔfa nneɛma no tena wo fon so."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Sɛ wopɛ sɛ woma kwan ma app no mu dwumadi ho akontaabu a, yɛn server no bɛkora nkrataa tiawa a ɛkyerɛ nna a wo fon de app no di dwuma ne app no ho nsɛm kakraa bi, sɛnea yebetumi akan drivers dodow a wɔde PickupRadar di dwuma ne sɛ wɔsan ba anaa. Nsɛm no bi ne kurow a wɔapaw wɔ app no mu, a ebetumi ayɛ kurow a ɛbɛn wo a PickupRadar wɔ hɔ a wɔnam wo beae so ahu, enti ɛkyerɛ baabi a wode app no di dwuma bɛyɛ saa, nanso ɛnkyerɛ wo beae pɔtee anaa wo GPS nsɛnkyerɛnne da. Wubetumi adum dwumadi ho akontaabu no bere biara wɔ app no mu."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

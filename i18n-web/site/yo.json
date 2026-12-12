@@ -2,7 +2,7 @@
   "language": "yo",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Àwọn ibi gbígbé tí o ti fipamọ́ wà lórí fóònù rẹ."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Tí o bá yàn láti gba àkójọ ìṣirò ìlò láàyè nínú ìṣàfilọ́lẹ̀ náà, olupin wa ń tọ́jú àkọsílẹ̀ tó rọrùn ti àwọn ọjọ́ tí fóònù rẹ ń lo ìṣàfilọ́lẹ̀ náà àti àwọn àlàyé díẹ̀ nípa ìṣàfilọ́lẹ̀ náà, kí a lè ka iye àwọn awakọ̀ tí ń lo PickupRadar àti bóyá wọ́n ń padà wá. Àwọn àlàyé náà ní ìlú tí a yàn nínú ìṣàfilọ́lẹ̀ náà, èyí tí ó lè jẹ́ ìlú tó sún mọ́ ọ jù níbi tí PickupRadar ti ń ṣiṣẹ́, tí a rí nípa lílo ibi tí o wà, nítorí náà wọ́n ń fi hàn ní àròpọ̀ ibi tí o ti ń lo ìṣàfilọ́lẹ̀ náà, ṣùgbọ́n wọn kò ní fi ibi gangan tí o wà tàbí àwọn ìpoidojuko GPS hàn láéláé. O lè pa àkójọ ìṣirò ìlò nígbàkigbà nínú ìṣàfilọ́lẹ̀ náà."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

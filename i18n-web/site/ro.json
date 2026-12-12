@@ -2,7 +2,7 @@
   "language": "ro",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Punctele de ridicare salvate rămân pe telefonul dvs."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Dacă alegi să permiți statisticile de utilizare în aplicație, serverul nostru păstrează o evidență simplă a zilelor în care telefonul tău folosește aplicația și câteva detalii despre aplicație, ca să putem număra câți șoferi folosesc PickupRadar și dacă revin. Detaliile includ orașul selectat în aplicație, care poate fi cel mai apropiat oraș în care funcționează PickupRadar, găsit folosind locația ta, așa că arată aproximativ unde folosești aplicația, dar niciodată locația ta exactă sau coordonatele GPS. Poți dezactiva oricând statisticile de utilizare din aplicație."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",

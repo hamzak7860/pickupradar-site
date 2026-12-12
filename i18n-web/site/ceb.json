@@ -2,7 +2,7 @@
   "language": "ceb",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-03",
+  "machineTranslatedOn": "2026-11-27",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -561,6 +561,10 @@
     "privacy.sum.saved": {
       "en": "Your saved pickup points stay on your phone.",
       "text": "Ang imong na-save nga mga pickup spot magpabilin sa imong phone."
+    },
+    "privacy.sum.activity": {
+      "en": "If you choose to allow usage statistics in the app, our server keeps a simple record of the days your phone uses the app and a few app details, so we can count how many drivers use PickupRadar and whether they come back. The details include the city selected in the app, which may be the nearest city where PickupRadar is live, found using your location, so they show roughly where you use the app, but never your exact location or GPS coordinates. You can switch usage statistics off at any time in the app.",
+      "text": "Kung pilion nimo nga tugotan ang estadistika sa paggamit sa app, ang among server magtipig og yano nga rekord sa mga adlaw nga gigamit sa imong telepono ang app ug pipila ka detalye sa app, aron maihap namo kung pila ka drayber ang mogamit sa PickupRadar ug kung mobalik ba sila. Ang mga detalye naglakip sa siyudad nga gipili sa app, nga mahimong ang pinakaduol nga siyudad diin aktibo ang PickupRadar, nga nakit-an gamit ang imong lokasyon, busa gipakita niini ang gibanabana nga dapit diin nimo gigamit ang app, apan dili gyud ang imong eksaktong lokasyon o mga GPS coordinate. Mahimo nimong i-off ang estadistika sa paggamit bisan kanus-a sa app."
     },
     "privacy.sum.noSale": {
       "en": "We do not sell your personal information and the app contains no advertising or analytics trackers.",
