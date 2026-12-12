@@ -248,6 +248,20 @@
         after a fixed period. When you delete your profile or account, we replace the device ID on the records linked to your profile with a
         random value and erase the notes on your problem reports and suggestions. The remaining records are de-identified rather than fully
         anonymous (they still show the venue and time, for example), and we may keep them for venue history.</li>
+        <li><strong>Reporting limits</strong>: to apply reporting limits, our server keeps a short record of when your phone sent each
+        report or venue suggestion, which report it was and for which pickup point. It uses a one-way scrambled copy of your device ID,
+        not the device ID itself, and it is deleted automatically within 48 hours. Deleting your profile or account does not remove it
+        sooner, and your phone keeps the same device ID, so deleting a profile cannot be used to reset the limits. Until it is deleted,
+        your recent reports can still be connected to that scrambled copy of your device ID.</li>
+        <li><strong>Reporting pauses</strong>: if reports from a phone appear inaccurate or abusive, we may remove them and pause reporting
+        from that phone. We keep a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason) while the pause
+        is active and for 12 months after it ends, and then delete it automatically. It is not removed when you delete your profile or account.</li>
+        <li><strong>Referral protection</strong>: when a Radar profile or account is deleted, and its phone had joined through a referral
+        or had sent a wait report, we keep a one-way scrambled copy of that phone&rsquo;s device ID, with no profile or other details, for
+        12 months, so the same phone cannot be used to earn referral rewards again. It is then deleted automatically.</li>
+        <li><strong>Abuse-prevention records are separate from usage statistics</strong>: the three records above are needed to keep reports
+        reliable and prevent abuse, so they are kept whether or not you allow usage statistics, and switching usage statistics off does not
+        affect them. Usage statistics are optional and are described separately above.</li>
         <li><strong>City launch alerts</strong>: deleted 30 days after we send the launch email for that city, or 12 months after you signed up if we
         have not sent it. You can withdraw sooner in the app, with the cancel link in our emails, or by emailing us. Records of the alert emails we sent
         are deleted within 30 days, and records used to limit repeated sign-ups are deleted after 48 hours.</li>
