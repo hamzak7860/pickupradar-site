@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "الملاحظات المكتوبة في بلاغات المشكلات وبلاغات الحالة واقتراحات المحلات المرتبطة بملفك"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "إحصاءات الاستخدام الخاصة بك، إذا سمحت بها"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "ما قد يتم الاحتفاظ به"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "سجل حذف بالحد الأدنى"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: سجل قصير لأوقات إرسال هاتفك لكل بلاغ، باستخدام نسخة مشفّرة باتجاه واحد من معرّف جهازه. يُحذف تلقائيًا خلال 48 ساعة."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "حدود البلاغات"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: إذا أُوقف الإبلاغ من هاتفك مؤقتًا، يُحتفظ بسجل الإيقاف (نسخة مشفّرة باتجاه واحد من معرّف الجهاز والتواريخ والسبب) ما دام الإيقاف ساريًا ولمدة 12 شهرًا بعد انتهائه."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "إيقاف الإبلاغ"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: إذا انضم هاتفك عبر إحالة أو أرسل بلاغ انتظار، يُحتفظ بنسخة مشفّرة باتجاه واحد من معرّف جهازه، دون أي تفاصيل أخرى، لمدة 12 شهرًا حتى لا يتمكن الهاتف نفسه من كسب مكافآت الإحالة مرة أخرى."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "حماية الإحالات"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

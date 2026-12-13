@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Бележки в докладите за проблеми, докладите за състояние и предложенията за обекти, свързани с профила ви"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Статистиката ви за използване, ако сте я разрешили"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Какво може да бъде запазено"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Минимален запис за изтриването"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: кратък запис кога телефонът ви е изпратил всеки доклад, като се използва еднопосочно кодирано копие на идентификатора на устройството. Изтрива се автоматично до 48 часа."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Ограничения за доклади"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: ако докладването от телефона ви е било спряно, запис за спирането (еднопосочно кодирано копие на идентификатора на устройството, датите и причината), пазен, докато спирането е активно, и 12 месеца след края му."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Спиране на докладването"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: ако телефонът ви се е присъединил чрез препоръка или е изпратил доклад за чакане, еднопосочно кодирано копие на идентификатора на устройството, без други данни, пазено 12 месеца, за да не може същият телефон отново да печели награди за препоръки."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Защита на препоръките"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

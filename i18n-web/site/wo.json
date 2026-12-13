@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Bind yi ci yégle jafe-jafe yi, yégle ci anam yi ak xelal bérab yi yu lëkkaloo ak sa porofil"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Sa limu jëfandikoo yi, su nga ko maye"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Li ñu mën a denc"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Ab dencu fare bu gën a tuuti"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: ab dencu bu gàtt bu wone kañ la sa telefon yónne bépp rapor, ci jëfandikoo ab kopi bu ñu soppi ci benn yoon ci ID bu jumtukaay bi. Dañu koy far ci boppam ci biir 48 waxtu."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Yamu rapor yi"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: su ñu taxawalee yónnee rapor ci sa telefon, dencu taxawal gi (ab kopi bu ñu soppi ci benn yoon ci ID bu jumtukaay bi, bés yi ak lu ko waral), ñu koy denc li taxawal gi di dox ak 12 weer ginnaaw bi mu jeexee."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Taxawali rapor"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: su sa telefon duggee ci ab ndimbal-woo walla mu yónnee ab rapor bu xaar, ab kopi bu ñu soppi ci benn yoon ci ID bu jumtukaayam, te amul beneen xibaar, ñu koy denc 12 weer ngir telefon boobu baña jot ay neexal yu ndimbal-woo ñeneen yoon."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Aar ndimbal-woo yi"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

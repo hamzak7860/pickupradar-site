@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "프로필에 연결된 문제 신고, 상태 신고, 매장 제안의 메모"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "사용 통계(허용한 경우)"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "보관될 수 있는 항목"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "최소한의 삭제 기록"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: 휴대폰이 각 신고를 보낸 시각에 대한 짧은 기록으로, 기기 ID를 단방향으로 변환한 사본을 사용합니다. 48시간 이내에 자동으로 삭제됩니다."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "신고 한도"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: 휴대폰의 신고가 일시 중지된 경우, 중지 기록(기기 ID를 단방향으로 변환한 사본, 날짜, 사유)을 중지 기간 동안과 중지가 끝난 후 12개월간 보관합니다."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "신고 일시 중지"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: 휴대폰이 추천을 통해 가입했거나 대기 신고를 보낸 경우, 같은 휴대폰이 다시 추천 보상을 받지 못하도록 기기 ID를 단방향으로 변환한 사본을 다른 정보 없이 12개월간 보관합니다."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "추천 보호"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

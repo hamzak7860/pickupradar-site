@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Ghi chú trong báo cáo sự cố, báo cáo trạng thái và đề xuất địa điểm gắn với hồ sơ của bạn"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Số liệu thống kê sử dụng của bạn, nếu bạn đã cho phép"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Những gì có thể được giữ lại"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Một bản ghi xóa tối thiểu"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: một bản ghi ngắn về thời điểm điện thoại của bạn gửi từng báo cáo, dùng bản sao mã hóa một chiều của ID thiết bị. Bản ghi tự động bị xóa trong vòng 48 giờ."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Giới hạn báo cáo"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: nếu việc báo cáo từ điện thoại của bạn bị tạm dừng, bản ghi về việc tạm dừng (bản sao mã hóa một chiều của ID thiết bị, các ngày và lý do), được lưu trong thời gian tạm dừng còn hiệu lực và 12 tháng sau khi kết thúc."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Tạm dừng báo cáo"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: nếu điện thoại của bạn tham gia qua giới thiệu hoặc đã gửi báo cáo thời gian chờ, một bản sao mã hóa một chiều của ID thiết bị, không kèm chi tiết nào khác, được lưu trong 12 tháng để cùng một điện thoại không thể nhận lại phần thưởng giới thiệu."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Bảo vệ giới thiệu"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

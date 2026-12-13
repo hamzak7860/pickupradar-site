@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "तपाईंको प्रोफाइलसँग जोडिएका समस्या रिपोर्ट, स्थिति रिपोर्ट र ठाउँ सुझावहरूमा भएका टिप्पणीहरू"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "तपाईंको प्रयोग तथ्याङ्क, यदि तपाईंले अनुमति दिनुभएको थियो भने"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "के राखिन सक्छ"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "मेटाइएको न्यूनतम रेकर्ड"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: तपाईंको फोनले प्रत्येक रिपोर्ट कहिले पठायो भन्ने छोटो रेकर्ड, उपकरण IDको एकतर्फी स्क्र्याम्बल गरिएको प्रतिलिपि प्रयोग गरेर। यो 48 घण्टाभित्र स्वतः मेटिन्छ।"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "रिपोर्ट सीमाहरू"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: तपाईंको फोनबाट रिपोर्ट गर्न रोकिएको थियो भने, रोकको रेकर्ड (उपकरण IDको एकतर्फी स्क्र्याम्बल गरिएको प्रतिलिपि, मितिहरू र कारण), रोक सक्रिय रहुन्जेल र सकिएपछि 12 महिनासम्म राखिन्छ।"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "रिपोर्टिङ रोकहरू"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: तपाईंको फोन रेफरलमार्फत जोडिएको वा प्रतीक्षा रिपोर्ट पठाएको भए, सोही फोनले फेरि रेफरल पुरस्कार कमाउन नसकोस् भनेर यसको उपकरण IDको एकतर्फी स्क्र्याम्बल गरिएको प्रतिलिपि, अरू कुनै विवरण बिना, 12 महिनासम्म राखिन्छ।"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "रेफरल सुरक्षा"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

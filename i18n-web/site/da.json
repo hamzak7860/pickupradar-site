@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Noter i problemrapporter, statusrapporter og forslag til steder, der er knyttet til din profil"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Dine brugsstatistikker, hvis du har tilladt dem"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Hvad der kan blive gemt"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "En minimal sletningspost"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: en kort registrering af, hvornår din telefon sendte hver rapport, med en envejs-krypteret kopi af enhedens ID. Den slettes automatisk inden for 48 timer."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Rapporteringsgrænser"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: hvis rapportering fra din telefon er sat på pause, en registrering af pausen (en envejs-krypteret kopi af enhedens ID, datoerne og årsagen), som gemmes, mens pausen er aktiv, og i 12 måneder efter den slutter."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Rapporteringspauser"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: hvis din telefon kom med via en henvisning eller sendte en ventetidsrapport, en envejs-krypteret kopi af dens enheds-ID uden andre oplysninger, som gemmes i 12 måneder, så den samme telefon ikke kan optjene henvisningsbelønninger igen."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Beskyttelse af henvisninger"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

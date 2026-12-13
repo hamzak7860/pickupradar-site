@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Ndetu dị na akụkọ nsogbu, akụkọ ọnọdụ na atụmatụ ebe jikọtara na profaịlụ gị"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Ọnụ ọgụgụ ojiji gị, ọ bụrụ na i kwere ya"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Ihe enwere ike idebe"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Ndekọ nhichapụ kacha nta"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: obere ndekọ mgbe ekwentị gị zipụrụ akụkọ ọ bụla, na-eji mbipụta ID ngwaọrụ ya a gbanwere n'otu ụzọ. A na-ehichapụ ya na-akpaghị aka n'ime awa 48."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Oke akụkọ"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: ọ bụrụ na akwụsịrị nzipu akụkọ site na ekwentị gị, ndekọ nkwụsị ahụ (mbipụta ID ngwaọrụ a gbanwere n'otu ụzọ, ụbọchị na ihe kpatara ya), a na-edebe ya mgbe nkwụsị ahụ ka na-arụ ọrụ na ruo ọnwa 12 mgbe ọ gwụsịrị."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Nkwụsị akụkọ"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: ọ bụrụ na ekwentị gị sonyere site na ntụnye aka ma ọ bụ zipụ akụkọ nchere, mbipụta ID ngwaọrụ ya a gbanwere n'otu ụzọ, na-enweghị nkọwa ọzọ, a na-edebe ya ruo ọnwa 12 ka otu ekwentị ahụ ghara inweta ụgwọ ọrụ ntụnye aka ọzọ."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Nchekwa ntụnye aka"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "ምስ መገለጺኹም ዝተኣሳሰሩ ኣብ ጸብጻባት ጸገም፣ ጸብጻባት ኩነታትን ለበዋታት ቦታን ዘለዉ መዘኻኸሪታት"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "ፍቓድ እንተሂብኩም፡ ናይ ኣጠቓቕማ ስታቲስቲክስኩም"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "እንታይ ክዕቀብ ይኽእል"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "ዝተሓተ መዝገብ ምድምሳስ"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: ተሌፎንኩም ነፍሲ ወከፍ ጸብጻብ መዓስ ከም ዝለኣኸ ዘርኢ ሓጺር መዝገብ፡ ናይ መለለዪ መሳርሒ ናብ ሓደ ኣንፈት ዝተቐየረ ቅዳሕ ብምጥቃም። ኣብ ውሽጢ 48 ሰዓታት ብኣውቶማቲክ ይድምሰስ።"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "ደረታት ጸብጻብ"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: ካብ ተሌፎንኩም ጸብጻብ ምልኣኽ እንተተቋሪጹ፡ መዝገብ ምቁራጽ (ናብ ሓደ ኣንፈት ዝተቐየረ ቅዳሕ መለለዪ መሳርሒ፡ ዕለታትን ምኽንያትን)፡ ምቁራጽ ኣብ ስራሕ ክሳብ ዘሎን ድሕሪ ምውዳኡ ንኣዋርሕ 12ን ይዕቀብ።"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "ምቁራጽ ጸብጻብ"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: ተሌፎንኩም ብመወከሲ እንተተጸንቢሩ ወይ ጸብጻብ ምጽባይ እንተለኣኸ፡ እቲ ሓደ ተሌፎን ደጊሙ ሽልማት መወከሲ ከይረክብ፡ ናብ ሓደ ኣንፈት ዝተቐየረ ቅዳሕ መለለዪ መሳርሒኡ ብዘይ ካልእ ዝርዝር ንኣዋርሕ 12 ይዕቀብ።"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "ሓለዋ መወከሲ"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

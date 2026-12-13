@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "آپ کے پروفائل سے جڑی مسئلے کی رپورٹس، اسٹیٹس رپورٹس اور جگہ کی تجاویز پر نوٹس"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "آپ کے استعمال کے اعداد و شمار، اگر آپ نے اجازت دی تھی"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "کیا رکھا جا سکتا ہے"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "حذف کرنے کا ایک کم سے کم ریکارڈ"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: اس بات کا مختصر ریکارڈ کہ آپ کے فون نے ہر رپورٹ کب بھیجی، ڈیوائس ID کی یک طرفہ بدلی ہوئی کاپی استعمال کرتے ہوئے۔ یہ 48 گھنٹوں کے اندر خودکار طور پر حذف ہو جاتا ہے۔"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "رپورٹ کی حدیں"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: اگر آپ کے فون سے رپورٹ کرنا روکا گیا تھا، تو روک کا ریکارڈ (ڈیوائس ID کی یک طرفہ بدلی ہوئی کاپی، تاریخیں اور وجہ)، جو روک فعال رہنے تک اور ختم ہونے کے بعد 12 مہینے تک رکھا جاتا ہے۔"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "رپورٹنگ پر روک"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: اگر آپ کا فون ریفرل کے ذریعے شامل ہوا تھا یا اس نے انتظار کی رپورٹ بھیجی تھی، تو اس کی ڈیوائس ID کی یک طرفہ بدلی ہوئی کاپی، بغیر کسی اور تفصیل کے، 12 مہینے تک رکھی جاتی ہے تاکہ وہی فون دوبارہ ریفرل انعامات نہ کما سکے۔"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "ریفرل کا تحفظ"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Makomi na barapɔ́ ya mikakatano, barapɔ́ ya ezalela mpe makanisi ya bisika oyo ekangami na profil na yo"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Bitángá na yo ya bosaleli, soki opesaki ndingisa"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Oyo ekoki kobombama"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Makomi moke ya kolongola"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: makomi mokuse ya ntango telefone na yo etindaki rapɔrɔ moko na moko, na kosalela kopi ya ID ya esaleli oyo ebongolami na nzela moko. Elongolamaka yango moko na kati ya ngonga 48."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Ndelo ya barapɔrɔ"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: soki botindi barapɔrɔ uta na telefone na yo etelemisamaki, makomi ya botelemisi (kopi ya ID ya esaleli oyo ebongolami na nzela moko, mikolo mpe ntina), ebombamaka tango botelemisi ezali kosala mpe sanza 12 nsima ya kosila na yango."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Botelemisi ya barapɔrɔ"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: soki telefone na yo ekɔtaki na nzela ya libyangi to etindaki rapɔrɔ ya kozela, kopi ya ID ya esaleli na yango oyo ebongolami na nzela moko, kozanga makambo mosusu, ebombamaka sanza 12 mpo ete telefone yango moko ezwa lisusu te mbano ya libyangi."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Bobateli ya mabyangi"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

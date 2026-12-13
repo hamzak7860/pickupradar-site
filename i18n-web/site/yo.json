@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Àwọn àkọsílẹ̀ lórí ìjábọ̀ ìṣòro, ìjábọ̀ ipò àti àbá ibi tó so mọ́ profaili rẹ"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Àwọn ìṣirò lílò rẹ, tí o bá gbà á láàyè"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Ohun tí a lè tọ́jú"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Àkọsílẹ̀ píparẹ́ tó kéré jù"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: àkọsílẹ̀ kúkúrú ti ìgbà tí fóònù rẹ fi ìròyìn kọ̀ọ̀kan ránṣẹ́, ní lílo ẹ̀dà ID ẹ̀rọ tí a yí padà ní ọ̀nà kan ṣoṣo. A máa ń pa á rẹ́ fúnra rẹ̀ láàrin wákàtí 48."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Àwọn ààlà ìròyìn"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: tí a bá dá fífi ìròyìn ránṣẹ́ láti fóònù rẹ dúró, àkọsílẹ̀ ìdádúró náà (ẹ̀dà ID ẹ̀rọ tí a yí padà ní ọ̀nà kan ṣoṣo, àwọn ọjọ́ àti ìdí), tí a ń tọ́jú nígbà tí ìdádúró náà ṣì ń ṣiṣẹ́ àti fún oṣù 12 lẹ́yìn tí ó bá parí."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Ìdádúró ìròyìn"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: tí fóònù rẹ bá darapọ̀ nípasẹ̀ ìtọ́kasí tàbí tí ó fi ìròyìn ìdúró ránṣẹ́, ẹ̀dà ID ẹ̀rọ rẹ̀ tí a yí padà ní ọ̀nà kan ṣoṣo, láìsí àlàyé mìíràn, tí a ń tọ́jú fún oṣù 12 kí fóònù kan náà má baà tún gba èrè ìtọ́kasí mọ́."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Ààbò ìtọ́kasí"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

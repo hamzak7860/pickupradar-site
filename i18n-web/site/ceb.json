@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Mga nota sa mga report sa problema, status report ug sugyot nga venue nga konektado sa imong profile"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Ang imong usage statistics, kon gitugotan nimo"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Unsa ang mahimong tipigan"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Usa ka minimal nga rekord sa pag-delete"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: usa ka mubo nga rekord kon kanus-a nagpadala ang imong phone sa matag report, gamit ang one-way nga gi-scramble nga kopya sa device ID niini. Awtomatiko kining mapapas sulod sa 48 ka oras."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Mga limit sa pag-report"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: kon gi-pause ang pag-report gikan sa imong phone, usa ka rekord sa pause (one-way nga gi-scramble nga kopya sa device ID, ang mga petsa ug ang rason), gitipigan samtang aktibo ang pause ug sulod sa 12 ka bulan human kini matapos."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Mga pause sa pag-report"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: kon ang imong phone miapil pinaagi sa referral o nagpadala og wait report, usa ka one-way nga gi-scramble nga kopya sa device ID niini, nga walay laing detalye, gitipigan sulod sa 12 ka bulan aron ang samang phone dili na makakuha og referral rewards pag-usab."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Proteksyon sa referral"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

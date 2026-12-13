@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "ከመገለጫዎ ጋር በተገናኙ የችግር ሪፖርቶች፣ የሁኔታ ሪፖርቶች እና የቦታ ጥቆማዎች ላይ ያሉ ማስታወሻዎች"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "ከፈቀዱ የአጠቃቀም ስታቲስቲክስዎ"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "ሊቆይ የሚችለው"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "አነስተኛ የስረዛ መዝገብ"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: ስልክዎ እያንዳንዱን ሪፖርት መቼ እንደላከ የሚያሳይ አጭር መዝገብ፣ የመሣሪያ መለያውን ወደ ኋላ የማይመለስ የተቀየረ ቅጂ በመጠቀም። በ48 ሰዓታት ውስጥ በራስ-ሰር ይሰረዛል።"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "የሪፖርት ገደቦች"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: ከስልክዎ ሪፖርት ማድረግ ከታገደ፣ የእገዳው መዝገብ (የመሣሪያ መለያው ወደ ኋላ የማይመለስ የተቀየረ ቅጂ፣ ቀኖቹ እና ምክንያቱ)፣ እገዳው ንቁ እስከሆነ ድረስ እና ካበቃ በኋላ ለ12 ወራት ይቀመጣል።"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "የሪፖርት እገዳዎች"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: ስልክዎ በሪፈራል ከተቀላቀለ ወይም የመጠበቂያ ሪፖርት ከላከ፣ ያው ስልክ ዳግም የሪፈራል ሽልማቶችን እንዳያገኝ የመሣሪያ መለያው ወደ ኋላ የማይመለስ የተቀየረ ቅጂ፣ ያለ ሌላ ዝርዝር፣ ለ12 ወራት ይቀመጣል።"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "የሪፈራል ጥበቃ"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "与你的档案关联的问题报告、状态报告和商家建议中的备注"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "你的使用统计（如果你允许）"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "可能保留的内容"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "一份最少的删除记录"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}：记录你的手机每次发送报告时间的简短记录，使用设备 ID 经单向转换后的副本。该记录会在 48 小时内自动删除。"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "报告限制"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}：如果你的手机被暂停报告，暂停记录（设备 ID 经单向转换后的副本、日期和原因）会在暂停期间以及暂停结束后的 12 个月内保留。"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "报告暂停"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}：如果你的手机通过推荐加入或发送过等待报告，其设备 ID 经单向转换后的副本（不含其他信息）会保留 12 个月，以免同一部手机再次获得推荐奖励。"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "推荐保护"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

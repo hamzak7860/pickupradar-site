@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Notițele din rapoartele de probleme, rapoartele de stare și sugestiile de locații legate de profilul dvs."
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Statisticile tale de utilizare, dacă le-ai permis"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Ce poate fi păstrat"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "O înregistrare minimă a ștergerii"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: o scurtă evidență a momentului în care telefonul tău a trimis fiecare raport, folosind o copie criptată unidirecțional a ID-ului dispozitivului. Este ștearsă automat în cel mult 48 de ore."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Limite de raportare"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: dacă raportarea de pe telefonul tău a fost suspendată, o evidență a suspendării (o copie criptată unidirecțional a ID-ului dispozitivului, datele și motivul), păstrată cât timp suspendarea este activă și 12 luni după ce se încheie."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Suspendări ale raportării"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: dacă telefonul tău s-a alăturat printr-o recomandare sau a trimis un raport de așteptare, o copie criptată unidirecțional a ID-ului dispozitivului, fără alte detalii, păstrată 12 luni, astfel încât același telefon să nu poată câștiga din nou recompense pentru recomandări."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Protecția recomandărilor"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "നിങ്ങളുടെ പ്രൊഫൈലുമായി ബന്ധിപ്പിച്ച പ്രശ്ന റിപ്പോർട്ടുകൾ, സ്റ്റാറ്റസ് റിപ്പോർട്ടുകൾ, സ്ഥല നിർദ്ദേശങ്ങൾ എന്നിവയിലെ കുറിപ്പുകൾ"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "നിങ്ങളുടെ ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ, നിങ്ങൾ അനുവദിച്ചിരുന്നെങ്കിൽ"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "സൂക്ഷിക്കപ്പെടാവുന്നവ"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "ഏറ്റവും കുറഞ്ഞ ഇല്ലാതാക്കൽ രേഖ"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: നിങ്ങളുടെ ഫോൺ ഓരോ റിപ്പോർട്ടും എപ്പോൾ അയച്ചു എന്നതിന്റെ ചെറിയ രേഖ, ഉപകരണ IDയുടെ ഒരുവശ സ്ക്രാംബിൾ ചെയ്ത പകർപ്പ് ഉപയോഗിച്ച്. ഇത് 48 മണിക്കൂറിനുള്ളിൽ സ്വയം ഇല്ലാതാക്കും."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "റിപ്പോർട്ട് പരിധികൾ"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: നിങ്ങളുടെ ഫോണിൽ നിന്നുള്ള റിപ്പോർട്ടിംഗ് താൽക്കാലികമായി നിർത്തിയിരുന്നെങ്കിൽ, നിർത്തലിന്റെ രേഖ (ഉപകരണ IDയുടെ ഒരുവശ സ്ക്രാംബിൾ ചെയ്ത പകർപ്പ്, തീയതികൾ, കാരണം), നിർത്തൽ സജീവമായിരിക്കുന്നിടത്തോളവും അവസാനിച്ചശേഷം 12 മാസവും സൂക്ഷിക്കും."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "റിപ്പോർട്ടിംഗ് നിർത്തലുകൾ"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: നിങ്ങളുടെ ഫോൺ റഫറൽ വഴി ചേർന്നതോ കാത്തിരിപ്പ് റിപ്പോർട്ട് അയച്ചതോ ആണെങ്കിൽ, അതേ ഫോൺ വീണ്ടും റഫറൽ റിവാർഡുകൾ നേടാതിരിക്കാൻ, അതിന്റെ ഉപകരണ IDയുടെ ഒരുവശ സ്ക്രാംബിൾ ചെയ്ത പകർപ്പ് മറ്റ് വിവരങ്ങളില്ലാതെ 12 മാസം സൂക്ഷിക്കും."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "റഫറൽ സംരക്ഷണം"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

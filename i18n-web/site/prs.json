@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "یادداشت‌های گزارش‌های مشکل، گزارش‌های وضعیت و پیشنهادهای محل که با پروفایل شما وصل است"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "آمار استفادهٔ شما، اگر اجازه داده باشید"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "چه چیزی ممکن نگه داشته شود"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "حداقل سابقهٔ حذف"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: سابقهٔ کوتاه از زمان فرستادن هر گزارش توسط تیلفون شما، با استفاده از نسخهٔ رمزگذاری‌شدهٔ یک‌طرفهٔ شناسهٔ دستگاه. این سابقه در جریان 48 ساعت به‌طور خودکار حذف می‌شود."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "محدودیت‌های گزارش"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: اگر گزارش‌دهی از تیلفون شما متوقف شده باشد، سابقهٔ توقف (نسخهٔ رمزگذاری‌شدهٔ یک‌طرفهٔ شناسهٔ دستگاه، تاریخ‌ها و دلیل) تا زمانی که توقف فعال است و تا 12 ماه پس از پایان آن نگهداری می‌شود."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "توقف گزارش‌دهی"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: اگر تیلفون شما از طریق معرفی پیوسته یا گزارش انتظار فرستاده باشد، نسخهٔ رمزگذاری‌شدهٔ یک‌طرفهٔ شناسهٔ دستگاه آن، بدون جزئیات دیگر، برای 12 ماه نگهداری می‌شود تا همان تیلفون دوباره پاداش معرفی به دست نیاورد."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "محافظت از معرفی‌ها"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

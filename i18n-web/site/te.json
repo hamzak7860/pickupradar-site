@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "మీ ప్రొఫైల్‌కు అనుసంధానమైన సమస్య నివేదికలు, స్థితి నివేదికలు మరియు వేదిక సూచనలలోని గమనికలు"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "మీరు అనుమతించి ఉంటే, మీ వినియోగ గణాంకాలు"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "ఉంచబడే అవకాశం ఉన్నవి"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "కనీస తొలగింపు రికార్డు"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: మీ ఫోన్ ప్రతి నివేదికను ఎప్పుడు పంపిందో తెలిపే చిన్న రికార్డు, పరికర ID యొక్క ఒకవైపు మార్చిన కాపీని ఉపయోగించి. ఇది 48 గంటల్లో స్వయంచాలకంగా తొలగించబడుతుంది."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "నివేదిక పరిమితులు"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: మీ ఫోన్ నుండి నివేదించడం నిలిపివేయబడి ఉంటే, నిలిపివేత రికార్డు (పరికర ID యొక్క ఒకవైపు మార్చిన కాపీ, తేదీలు మరియు కారణం), నిలిపివేత అమలులో ఉన్నంత వరకు మరియు అది ముగిసిన తర్వాత 12 నెలల పాటు ఉంచబడుతుంది."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "నివేదికల నిలిపివేతలు"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: మీ ఫోన్ రిఫరల్ ద్వారా చేరి ఉంటే లేదా వేచి ఉండే నివేదికను పంపి ఉంటే, అదే ఫోన్ మళ్లీ రిఫరల్ బహుమతులు పొందకుండా ఉండేందుకు, దాని పరికర ID యొక్క ఒకవైపు మార్చిన కాపీ ఇతర వివరాలు లేకుండా 12 నెలల పాటు ఉంచబడుతుంది."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "రిఫరల్ రక్షణ"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

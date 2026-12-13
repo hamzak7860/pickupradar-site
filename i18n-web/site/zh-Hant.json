@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "與你的個人檔案相關的問題回報、狀態回報和店家建議中的備註"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "你的使用統計（如果你允許）"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "可能保留的內容"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "最少量的刪除紀錄"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}：記錄你的手機每次傳送回報時間的簡短紀錄，使用裝置 ID 經單向轉換後的副本。該紀錄會在 48 小時內自動刪除。"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "回報限制"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}：如果你的手機被暫停回報，暫停紀錄（裝置 ID 經單向轉換後的副本、日期和原因）會在暫停期間以及暫停結束後的 12 個月內保留。"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "回報暫停"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}：如果你的手機透過推薦加入或傳送過等待回報，其裝置 ID 經單向轉換後的副本（不含其他資訊）會保留 12 個月，以免同一支手機再次獲得推薦獎勵。"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "推薦保護"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

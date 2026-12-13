@@ -245,6 +245,7 @@
     line('delete.deleted.referrals', 'Your referral codes, and your read or dismissed status for in-app messages', 'List item.');
     line('delete.deleted.alerts', 'City launch alert sign-ups linked to your profile or phone', 'List item.');
     line('delete.deleted.notes', 'Notes on the problem reports, status reports and venue suggestions linked to your profile', 'List item.');
+    line('delete.deleted.usageStats', 'Your usage statistics, if you allowed them', 'List item: the optional usage statistics from the app.');
     line('delete.kept.title', 'What may be kept', 'Section heading.');
     line('delete.kept.reports', '{lead}, such as wait times, venue status reports and tags, and venue suggestions: the device ID on the records linked to your profile is replaced with a random value, so they are no longer connected to your profile in our database. They still contain details such as the venue and time, so they are de-identified rather than fully anonymous. They may be kept so they can still help other drivers.', '{lead} is the bold start. Translate the meaning exactly: de-identified, not fully anonymous.', { domSlots: ['lead'] });
     line('delete.kept.reportsLead', 'Past reports', 'Bold start of the list item.');
@@ -252,6 +253,12 @@
     line('delete.kept.referralsLead', 'Referral records', 'Bold start of the list item.');
     line('delete.kept.receipt', '{lead} for email accounts (an internal account reference, the device ID, a one-way scrambled copy of the phone’s secret code and dates), so the deletion can be completed safely and shown to have happened.', '{lead} is the bold start. Translate the meaning exactly.', { domSlots: ['lead'] });
     line('delete.kept.receiptLead', 'A minimal deletion record', 'Bold start of the list item.');
+    line('delete.kept.limits', '{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.', '{lead} is the bold start. Keep the number 48. Translate the meaning exactly.', { domSlots: ['lead'] });
+    line('delete.kept.limitsLead', 'Reporting limits', 'Bold start of the list item.');
+    line('delete.kept.pauses', '{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.', '{lead} is the bold start. Keep the number 12. Translate the meaning exactly.', { domSlots: ['lead'] });
+    line('delete.kept.pausesLead', 'Reporting pauses', 'Bold start of the list item.');
+    line('delete.kept.referralKey', '{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.', '{lead} is the bold start. Keep the number 12. Translate the meaning exactly.', { domSlots: ['lead'] });
+    line('delete.kept.referralKeyLead', 'Referral protection', 'Bold start of the list item.');
     line('delete.kept.backups', '{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.', '{lead} is the bold start. Keep the number 7.', { domSlots: ['lead'] });
     line('delete.kept.backupsLead', 'Backups', 'Bold start of the list item.');
     line('delete.kept.support', '{lead} about your request, for as long as we need them to deal with it.', '{lead} is the bold start.', { domSlots: ['lead'] });

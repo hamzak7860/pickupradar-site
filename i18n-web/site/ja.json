@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "プロフィールに結び付いた問題報告、状況報告、店舗の提案に含まれるメモ"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "利用統計（許可した場合）"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "保持される可能性があるもの"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "最小限の削除記録"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}：お使いの電話が各報告を送信した日時の短い記録で、デバイスIDを一方向に変換したコピーを使います。48時間以内に自動的に削除されます。"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "報告の制限"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}：お使いの電話からの報告が一時停止された場合、その停止の記録（デバイスIDを一方向に変換したコピー、日付、理由）を、停止中およびその終了後12か月間保管します。"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "報告の一時停止"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}：お使いの電話が紹介経由で参加した場合や待ち時間の報告を送信した場合、同じ電話が再び紹介特典を得られないよう、そのデバイスIDを一方向に変換したコピーを他の情報なしで12か月間保管します。"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "紹介の保護"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

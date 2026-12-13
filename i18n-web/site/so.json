@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Qoraallada ku jira warbixinnada dhibaatada, warbixinnada xaaladda iyo soo jeedinta goobaha ee ku xiran astaantaada"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Tirakoobka isticmaalkaaga, haddii aad oggolaatay"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Waxa la hayn karo"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Diiwaan tirtir oo ugu yar"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: diiwaan gaaban oo ah goorta uu taleefankaagu diray warbixin kasta, iyadoo la adeegsanayo nuqul hal dhinac lagu qariyay oo ah aqoonsiga qalabka. Si toos ah ayaa loo tirtiraa 48 saacadood gudahood."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Xadka warbixinnada"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: haddii laga hakiyay warbixin ka dirista taleefankaaga, diiwaanka hakinta (nuqul hal dhinac lagu qariyay oo ah aqoonsiga qalabka, taariikhaha iyo sababta), oo la hayo inta hakintu socoto iyo 12 bilood kadib marka ay dhammaato."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Hakinta warbixinnada"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: haddii taleefankaagu ku soo biiray tixraac ama uu diray warbixin sugitaan, nuqul hal dhinac lagu qariyay oo ah aqoonsiga qalabkiisa, iyadoon faahfaahin kale lahayn, oo la hayo 12 bilood si aanu isla taleefankaasi mar kale u helin abaalmarinnada tixraaca."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Ilaalinta tixraacyada"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

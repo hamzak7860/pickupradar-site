@@ -1082,6 +1082,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "note": "List item."
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "note": "List item: the optional usage statistics from the app."
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "note": "Section heading."
@@ -1117,6 +1121,39 @@
     },
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
+      "note": "Bold start of the list item."
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "domSlots": [
+        "lead"
+      ],
+      "note": "{lead} is the bold start. Keep the number 48. Translate the meaning exactly."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "note": "Bold start of the list item."
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "domSlots": [
+        "lead"
+      ],
+      "note": "{lead} is the bold start. Keep the number 12. Translate the meaning exactly."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "note": "Bold start of the list item."
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "domSlots": [
+        "lead"
+      ],
+      "note": "{lead} is the bold start. Keep the number 12. Translate the meaning exactly."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
       "note": "Bold start of the list item."
     },
     "delete.kept.backups": {

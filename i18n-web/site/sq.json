@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Shënimet në raportet e problemeve, raportet e gjendjes dhe sugjerimet e lokaleve të lidhura me profilin tuaj"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Statistikat e tua të përdorimit, nëse i ke lejuar"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Çfarë mund të ruhet"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Një regjistrim minimal i fshirjes"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: një regjistrim i shkurtër i kohës kur telefoni yt dërgoi çdo raport, duke përdorur një kopje të ngatërruar në një drejtim të ID-së së pajisjes. Fshihet automatikisht brenda 48 orëve."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Kufijtë e raportimit"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: nëse raportimi nga telefoni yt u pezullua, një regjistrim i pezullimit (një kopje e ngatërruar në një drejtim e ID-së së pajisjes, datat dhe arsyeja), i ruajtur sa kohë pezullimi është aktiv dhe për 12 muaj pasi përfundon."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Pezullimet e raportimit"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: nëse telefoni yt u bashkua përmes një rekomandimi ose dërgoi një raport pritjeje, një kopje e ngatërruar në një drejtim e ID-së së pajisjes së tij, pa detaje të tjera, e ruajtur për 12 muaj që i njëjti telefon të mos fitojë më shpërblime rekomandimi."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Mbrojtja e rekomandimeve"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

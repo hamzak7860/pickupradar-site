@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "உங்கள் சுயவிவரத்துடன் இணைந்த சிக்கல் அறிக்கைகள், நிலை அறிக்கைகள் மற்றும் இடப் பரிந்துரைகளில் உள்ள குறிப்புகள்"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "நீங்கள் அனுமதித்திருந்தால், உங்கள் பயன்பாட்டு புள்ளிவிவரங்கள்"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "வைத்திருக்கப்படக்கூடியவை"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "குறைந்தபட்ச நீக்கப் பதிவு"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: உங்கள் தொலைபேசி ஒவ்வொரு அறிக்கையையும் எப்போது அனுப்பியது என்பதற்கான சிறிய பதிவு, சாதன IDயின் ஒருவழியாக மாற்றப்பட்ட நகலைப் பயன்படுத்தி. இது 48 மணி நேரத்திற்குள் தானாக நீக்கப்படும்."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "அறிக்கை வரம்புகள்"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: உங்கள் தொலைபேசியிலிருந்து அறிக்கையிடல் இடைநிறுத்தப்பட்டிருந்தால், இடைநிறுத்தத்தின் பதிவு (சாதன IDயின் ஒருவழியாக மாற்றப்பட்ட நகல், தேதிகள் மற்றும் காரணம்), இடைநிறுத்தம் நடைமுறையில் உள்ளவரை மற்றும் முடிந்த பிறகு 12 மாதங்கள் வைக்கப்படும்."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "அறிக்கையிடல் இடைநிறுத்தங்கள்"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: உங்கள் தொலைபேசி பரிந்துரை மூலம் சேர்ந்திருந்தால் அல்லது காத்திருப்பு அறிக்கையை அனுப்பியிருந்தால், அதே தொலைபேசி மீண்டும் பரிந்துரை வெகுமதிகளைப் பெறாமல் இருக்க, அதன் சாதன IDயின் ஒருவழியாக மாற்றப்பட்ட நகல் வேறு எந்த விவரமும் இல்லாமல் 12 மாதங்கள் வைக்கப்படும்."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "பரிந்துரை பாதுகாப்பு"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

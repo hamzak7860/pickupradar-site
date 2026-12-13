@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Poznámky v hlášeních problémů, hlášeních stavu a návrzích míst spojených s vaším profilem"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Vaše statistiky používání, pokud jste je povolili"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Co může být zachováno"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Minimální záznam o smazání"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: krátký záznam o tom, kdy váš telefon odeslal jednotlivá hlášení, s jednosměrně zašifrovanou kopií ID zařízení. Automaticky se smaže do 48 hodin."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Limity hlášení"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: pokud bylo hlášení z vašeho telefonu pozastaveno, záznam o pozastavení (jednosměrně zašifrovaná kopie ID zařízení, data a důvod), uchovaný po dobu pozastavení a 12 měsíců po jeho skončení."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Pozastavení hlášení"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: pokud se váš telefon připojil přes doporučení nebo odeslal hlášení o čekání, jednosměrně zašifrovaná kopie jeho ID zařízení bez dalších údajů, uchovaná 12 měsíců, aby stejný telefon nemohl znovu získat odměny za doporučení."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Ochrana doporučení"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Ebiwandiiko ku alipoota z'ebizibu, alipoota z'embeera n'ebiteeso by'ebifo ebikwataganyizibwa ne pulofayiro yo"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Ebibalo by'enkozesa yo, bw'oba wabikkiriza"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Ebiyinza okukuumibwa"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Ekiwandiiko ekitono eky'okusazaamu"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: ekiwandiiko ekimpi eky'ekiseera essimu yo we yaweerezza buli lipoota, nga kikozesa kkopi ya ID y'ekyuma ekyakyusibwa mu kkubo limu. Kisazibwamu kyokka mu ssaawa 48."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Ekkomo ku lipoota"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: singa okuweereza lipoota okuva ku ssimu yo kwayimirizibwa, ekiwandiiko ky'okuyimiriza (kkopi ya ID y'ekyuma ekyakyusibwa mu kkubo limu, ennaku n'ensonga), ekikuumibwa ng'okuyimiriza kukyakola n'okumala emyezi 12 nga kuwedde."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Okuyimiriza lipoota"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: singa essimu yo yayingira okuyita mu kuyitibwa oba yaweereza lipoota y'okulinda, kkopi ya ID y'ekyuma kyayo ekyakyusibwa mu kkubo limu, nga temuli bintu birala, ekikuumibwa emyezi 12 essimu y'emu ereme kuddamu kufuna birabo by'okuyita."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Obukuumi bw'okuyita"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

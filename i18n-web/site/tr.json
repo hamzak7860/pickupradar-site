@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Profilinize bağlı sorun bildirimleri, durum bildirimleri ve mekân önerilerindeki notlar"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Kullanım istatistikleriniz, izin verdiyseniz"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Neler saklanabilir"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Asgari bir silme kaydı"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: telefonunuzun her raporu ne zaman gönderdiğine dair kısa bir kayıt; cihaz kimliğinin tek yönlü karıştırılmış bir kopyası kullanılır. 48 saat içinde otomatik olarak silinir."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Rapor sınırları"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: telefonunuzdan raporlama duraklatıldıysa, duraklatmanın kaydı (cihaz kimliğinin tek yönlü karıştırılmış kopyası, tarihler ve neden); duraklatma sürdüğü sürece ve bittikten sonra 12 ay boyunca saklanır."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Raporlama duraklatmaları"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: telefonunuz bir davetle katıldıysa veya bekleme raporu gönderdiyse, aynı telefonun yeniden davet ödülü kazanamaması için cihaz kimliğinin tek yönlü karıştırılmış bir kopyası, başka hiçbir ayrıntı olmadan 12 ay boyunca saklanır."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Davet koruması"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

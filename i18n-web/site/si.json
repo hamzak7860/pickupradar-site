@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "ඔබේ පැතිකඩට සම්බන්ධ ගැටලු වාර්තා, තත්ත්ව වාර්තා සහ ස්ථාන යෝජනාවල සටහන්"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "ඔබ අවසර දී ඇත්නම්, ඔබේ භාවිත සංඛ්‍යාලේඛන"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "තබා ගත හැකි දේ"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "අවම මකා දැමීමේ වාර්තාවක්"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: ඔබේ දුරකථනය එක් එක් වාර්තාව යැවූ වේලාව පිළිබඳ කෙටි වාර්තාවක්, උපාංග හැඳුනුම්පතේ එක් දිශාවකට පමණක් සංකේතනය කළ පිටපතක් භාවිතයෙන්. එය පැය 48ක් ඇතුළත ස්වයංක්‍රීයව මකා දැමේ."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "වාර්තා සීමා"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: ඔබේ දුරකථනයෙන් වාර්තා කිරීම නවතා තිබුණේ නම්, නැවැත්වීමේ වාර්තාව (උපාංග හැඳුනුම්පතේ එක් දිශාවකට පමණක් සංකේතනය කළ පිටපතක්, දින සහ හේතුව), නැවැත්වීම ක්‍රියාත්මකව පවතින තාක් සහ එය අවසන් වී මාස 12ක් දක්වා තබා ගනී."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "වාර්තා කිරීම් නැවැත්වීම්"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: ඔබේ දුරකථනය යොමු කිරීමක් හරහා එක් වූයේ නම් හෝ රැඳී සිටීමේ වාර්තාවක් යැව්වේ නම්, එම දුරකථනයට නැවත යොමු කිරීමේ ත්‍යාග ලබා ගත නොහැකි වන පරිදි, එහි උපාංග හැඳුනුම්පතේ එක් දිශාවකට පමණක් සංකේතනය කළ පිටපතක් වෙනත් විස්තර නොමැතිව මාස 12ක් තබා ගනී."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "යොමු කිරීම් ආරක්ෂාව"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

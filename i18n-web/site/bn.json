@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "আপনার প্রোফাইলের সঙ্গে যুক্ত সমস্যা রিপোর্ট, স্ট্যাটাস রিপোর্ট ও ভেন্যু প্রস্তাবের নোট"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "আপনার ব্যবহারের পরিসংখ্যান, যদি আপনি অনুমতি দিয়ে থাকেন"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "যা রেখে দেওয়া হতে পারে"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "একটি ন্যূনতম মুছে ফেলার রেকর্ড"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: আপনার ফোন প্রতিটি রিপোর্ট কখন পাঠিয়েছে তার একটি সংক্ষিপ্ত রেকর্ড, যাতে ডিভাইস আইডির একমুখী এনক্রিপ্ট করা কপি ব্যবহার করা হয়। এটি 48 ঘণ্টার মধ্যে স্বয়ংক্রিয়ভাবে মুছে যায়।"
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "রিপোর্টের সীমা"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: আপনার ফোন থেকে রিপোর্ট করা স্থগিত হলে, স্থগিতের রেকর্ড (ডিভাইস আইডির একমুখী এনক্রিপ্ট করা কপি, তারিখ ও কারণ), স্থগিত চালু থাকা পর্যন্ত এবং শেষ হওয়ার পর 12 মাস রাখা হয়।"
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "রিপোর্ট স্থগিত"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: আপনার ফোন রেফারেলের মাধ্যমে যোগ দিলে বা অপেক্ষার রিপোর্ট পাঠালে, এর ডিভাইস আইডির একমুখী এনক্রিপ্ট করা কপি, অন্য কোনো তথ্য ছাড়া, 12 মাস রাখা হয় যাতে একই ফোন আবার রেফারেল পুরস্কার না পায়।"
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "রেফারেল সুরক্ষা"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

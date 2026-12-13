@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Manotsi ari pashumo dzematambudziko, shumo dzemamiriro nezvirevo zvenzvimbo zvakabatana nepurofira yako"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Nhamba dzako dzekushandisa, kana wakadzibvumira"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Zvingachengetwa"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Rekodhi diki yekudzima"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: rekodhi pfupi yekuti foni yako yakatumira riini mushumo wega wega, ichishandisa kopi yeID yemudziyo yakavhengwa nenzira imwe chete. Inodzimwa yega mukati memaawa 48."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Miganhu yemishumo"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: kana kutumira mishumo kubva pafoni yako kwakamiswa, rekodhi yekumiswa (kopi yeID yemudziyo yakavhengwa nenzira imwe chete, mazuva nechikonzero), inochengetwa kusvikira kumiswa kuchiri kushanda uye kwemwedzi 12 mushure mekupera kwako."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Kumiswa kwemishumo"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: kana foni yako yakapinda kuburikidza nekukurudzirwa kana kutumira mushumo wekumirira, kopi yeID yemudziyo wayo yakavhengwa nenzira imwe chete, isina rumwe ruzivo, inochengetwa kwemwedzi 12 kuti foni imwe chete isawane zvekare mibairo yekukurudzira."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Kudzivirira kukurudzira"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",

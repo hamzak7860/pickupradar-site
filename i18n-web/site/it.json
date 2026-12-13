@@ -698,6 +698,10 @@
       "en": "Notes on the problem reports, status reports and venue suggestions linked to your profile",
       "text": "Le note nelle segnalazioni di problemi, di stato e nei suggerimenti di locali collegati al tuo profilo"
     },
+    "delete.deleted.usageStats": {
+      "en": "Your usage statistics, if you allowed them",
+      "text": "Le tue statistiche di utilizzo, se le hai consentite"
+    },
     "delete.kept.title": {
       "en": "What may be kept",
       "text": "Cosa può essere conservato"
@@ -725,6 +729,30 @@
     "delete.kept.receiptLead": {
       "en": "A minimal deletion record",
       "text": "Un registro minimo dell'eliminazione"
+    },
+    "delete.kept.limits": {
+      "en": "{lead}: a short record of when your phone sent each report, using a one-way scrambled copy of its device ID. It is deleted automatically within 48 hours.",
+      "text": "{lead}: una breve registrazione di quando il tuo telefono ha inviato ogni segnalazione, con una copia cifrata a senso unico dell’ID del dispositivo. Viene eliminata automaticamente entro 48 ore."
+    },
+    "delete.kept.limitsLead": {
+      "en": "Reporting limits",
+      "text": "Limiti di segnalazione"
+    },
+    "delete.kept.pauses": {
+      "en": "{lead}: if reporting from your phone was paused, a record of the pause (a one-way scrambled copy of the device ID, the dates and the reason), kept while the pause is active and for 12 months after it ends.",
+      "text": "{lead}: se le segnalazioni dal tuo telefono sono state sospese, una registrazione della sospensione (una copia cifrata a senso unico dell’ID del dispositivo, le date e il motivo), conservata finché la sospensione è attiva e per 12 mesi dopo la sua fine."
+    },
+    "delete.kept.pausesLead": {
+      "en": "Reporting pauses",
+      "text": "Sospensioni delle segnalazioni"
+    },
+    "delete.kept.referralKey": {
+      "en": "{lead}: if your phone joined through a referral or sent a wait report, a one-way scrambled copy of its device ID, with no other details, kept for 12 months so the same phone cannot earn referral rewards again.",
+      "text": "{lead}: se il tuo telefono si è unito tramite un invito o ha inviato una segnalazione di attesa, una copia cifrata a senso unico del suo ID dispositivo, senza altri dettagli, conservata per 12 mesi affinché lo stesso telefono non possa ottenere di nuovo premi per gli inviti."
+    },
+    "delete.kept.referralKeyLead": {
+      "en": "Referral protection",
+      "text": "Protezione degli inviti"
     },
     "delete.kept.backups": {
       "en": "{lead}: our database provider keeps daily backups for 7 days, so deleted information can stay in a backup for up to 7 days.",
