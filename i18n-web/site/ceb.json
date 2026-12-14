@@ -2,7 +2,7 @@
   "language": "ceb",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Mahimo nimong bawion ang alerto sa paglunsad sa app, o i-email kami gikan sa address nga imong gigamit sa pag-sign up ug among i-delete ang mga sign-up alang niana nga address. Awtomatiko usab nga ma-delete ang mga email sa alerto sa paglunsad, sama sa gipatin-aw sa among {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Pagtangtang og datos nga dili papason ang imong account"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Mahimo nimong papason ang pipila sa imong datos ug magpabilin ang imong Radar profile, RadarPoints ug account."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Estadistika sa paggamit"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Sa app, i-tap ang {profile} sa ubos sa Home screen, unya ubos sa {settings} i-off ang {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Kini mopapas sa estadistika sa paggamit nga natala na para sa imong telepono ug mopahunong sa dugang pagkolekta. Kung offline ang imong telepono, papason kini dayon inig balik niini online."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Dili maapektuhan ang imong Radar profile, RadarPoints ug ang uban pa sa app. Usa lang ka gamay nga nota ang among gitipigan nga imong gi-off ang estadistika sa paggamit (usa ka numero sa pagpili ug wala nay lain), aron matahod ang imong pili."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Aron hunongon ang alerto sa paglunsad sa siyudad, gamita ang cancel link sa bisan unsang alert email. O, sa app, i-tap ang siyudad nga imong gi-sign up-an ug i-tap ang {stop}. Para sa siyudad nga imong gihangyo, i-tap ang {requestRow}, unya i-tap ang {remove} tupad niini ubos sa {yourRequests}. Mahimo usab nimong i-email ang {email} gikan sa address nga imong gigamit sa pag-sign up."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Ang pag-cancel mopapas dayon sa imong sign-up: ang imong email address, ang siyudad ug ang mga detalye sa imong hangyo, uban sa mga rekord sa alert email nga gipadala para niini. Ang usa ka mubo nga rekord nga gigamit sa paglimitar sa balik-balik nga sign-up mahimong tipigan hangtod sa 48 ka oras. Dili maapektuhan ang imong Radar profile ug RadarPoints."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

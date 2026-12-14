@@ -2,7 +2,7 @@
   "language": "vi",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Bạn có thể rút lại thông báo ra mắt trong ứng dụng, hoặc gửi email cho chúng tôi từ địa chỉ đã đăng ký và chúng tôi sẽ xóa các đăng ký của địa chỉ đó. Email thông báo ra mắt cũng được tự động xóa, như {privacy} của chúng tôi giải thích."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Xóa dữ liệu mà không xóa tài khoản"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Bạn có thể xóa một phần dữ liệu của mình mà vẫn giữ hồ sơ Radar, RadarPoints và tài khoản."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Thống kê sử dụng"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Trong ứng dụng, chạm vào {profile} ở cuối Màn hình chính, sau đó trong {settings} hãy tắt {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Thao tác này xóa thống kê sử dụng đã được ghi lại cho điện thoại của bạn và dừng mọi việc thu thập tiếp theo. Nếu điện thoại đang ngoại tuyến, dữ liệu sẽ bị xóa ngay khi điện thoại trực tuyến trở lại."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Hồ sơ Radar, RadarPoints và phần còn lại của ứng dụng không bị ảnh hưởng. Chúng tôi chỉ giữ một ghi chú tối thiểu rằng bạn đã tắt thống kê sử dụng (một số lựa chọn và không gì khác), để lựa chọn của bạn được tôn trọng."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Để dừng thông báo ra mắt tại một thành phố, hãy dùng liên kết hủy trong bất kỳ email thông báo nào. Hoặc trong ứng dụng, chạm vào thành phố bạn đã đăng ký rồi chạm vào {stop}. Với thành phố bạn đã yêu cầu, chạm vào {requestRow}, rồi chạm vào {remove} bên cạnh thành phố đó trong {yourRequests}. Bạn cũng có thể gửi email đến {email} từ địa chỉ bạn đã dùng để đăng ký."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Hủy sẽ xóa đăng ký của bạn ngay lập tức: địa chỉ email, thành phố và chi tiết yêu cầu của bạn, cùng với hồ sơ các email thông báo đã gửi cho đăng ký đó. Một bản ghi ngắn dùng để hạn chế đăng ký lặp lại có thể được giữ tối đa 48 giờ. Hồ sơ Radar và RadarPoints của bạn không bị ảnh hưởng."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

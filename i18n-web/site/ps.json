@@ -2,7 +2,7 @@
   "language": "ps",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "تاسو کولی شئ په اپلیکیشن کې د پیل خبرتیا بېرته واخلئ، یا له هغې پتې چې پرې مو نوم لیکنه کړې موږ ته برېښنالیک ولېږئ او موږ به د هغې پتې نوم لیکنې ړنګې کړو. د پیل خبرتیا برېښنالیکونه په اتومات ډول هم ړنګېږي، لکه څنګه چې زموږ په {privacy} کې تشریح شوي."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "خپل حساب له ړنګولو پرته معلومات ړنګ کړئ"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "تاسو کولای شئ خپل ځینې معلومات ړنګ کړئ او خپل Radar پروفایل، RadarPoints او حساب وساتئ."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "د کارونې احصایې"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "په اپلیکیشن کې، د کور سکرین په ښکته برخه کې {profile} ټک کړئ، بیا د {settings} لاندې {usageStats} بند کړئ."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "دا ستاسو د تلیفون لپاره دمخه ثبت شوې د کارونې احصایې ړنګوي او نور راټولول دروي. که ستاسو تلیفون آفلاین وي، څنګه چې بېرته آنلاین شي، ړنګې به شي."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "ستاسو Radar پروفایل، RadarPoints او د اپلیکیشن پاتې برخې اغېزمنې نه کېږي. موږ یوازې یو لنډ یادښت ساتو چې تاسو د کارونې احصایې بندې کړې دي (د انتخاب یوه شمېره او بل هیڅ نه)، ترڅو ستاسو انتخاب ته درناوی وشي."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "د ښار د پیل خبرتیا د بندولو لپاره، په هر خبرتیايي برېښنالیک کې د لغوه کولو لینک وکاروئ. یا په اپلیکیشن کې، هغه ښار ټک کړئ چې ورته مو نوم لیکلی او {stop} ټک کړئ. د هغه ښار لپاره چې تاسو غوښتی، {requestRow} ټک کړئ، بیا د {yourRequests} لاندې د هغه تر څنګ {remove} ټک کړئ. تاسو کولای شئ له هغه پتې چې نوم مو پرې لیکلی {email} ته برېښنالیک هم واستوئ."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "لغوه کول ستاسو نوم لیکنه سمدلاسه ړنګوي: ستاسو د برېښنالیک پته، ښار او ستاسو د غوښتنې جزئیات، د هغو خبرتیايي برېښنالیکونو له ریکارډونو سره چې ورته لېږل شوي. یو لنډ ریکارډ چې د تکراري نوم لیکنو د محدودولو لپاره کارول کېږي ممکن تر 48 ساعتونو پورې وساتل شي. ستاسو Radar پروفایل او RadarPoints اغېزمن نه کېږي."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

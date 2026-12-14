@@ -2,7 +2,7 @@
   "language": "yo",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "O lè yọ ìkìlọ̀ ìfilọ́lẹ̀ kúrò nínú àpù, tàbí kí o fi í-meèlì ránṣẹ́ sí wa láti àdírẹ́sì tí o fi forúkọ sílẹ̀, a ó sì pa àwọn ìforúkọsílẹ̀ àdírẹ́sì yẹn rẹ́. A tún ń pa àwọn í-meèlì ìkìlọ̀ ìfilọ́lẹ̀ rẹ́ fúnra wọn, gẹ́gẹ́ bí {privacy} wa ṣe ṣàlàyé."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Pa dátà rẹ́ láìpa àkọọ́lẹ̀ rẹ rẹ́"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "O lè pa díẹ̀ lára dátà rẹ rẹ́, kí o sì tọ́jú profaili Radar rẹ, RadarPoints àti àkọọ́lẹ̀ rẹ."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Ìṣirò ìlò"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Nínú ìṣàfilọ́lẹ̀ náà, tẹ {profile} ní ìsàlẹ̀ ojú-ìwé Ilé, lẹ́yìn náà lábẹ́ {settings} pa {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Èyí ń pa ìṣirò ìlò tí a ti kọ sílẹ̀ fún fóònù rẹ rẹ́, ó sì dá gbígbà mìíràn dúró. Tí fóònù rẹ kò bá sí lórí íńtánẹ́ẹ̀tì, a ó pa á rẹ́ ní kété tí ó bá padà sórí íńtánẹ́ẹ̀tì."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Kò kan profaili Radar rẹ, RadarPoints àti àwọn apá yòókù ti ìṣàfilọ́lẹ̀ náà. Àkíyèsí kékeré kan péré ni a ń tọ́jú pé o ti pa ìṣirò ìlò (nọ́mbà yíyàn kan, kò sí nǹkan mìíràn), kí a lè bọ̀wọ̀ fún yíyàn rẹ."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Láti dá ìkìlọ̀ ìfilọ́lẹ̀ ìlú dúró, lo ìjápọ̀ fagilé tó wà nínú ímeèlì ìkìlọ̀ èyíkéyìí. Tàbí, nínú ìṣàfilọ́lẹ̀ náà, tẹ ìlú tí o forúkọ sílẹ̀ fún, kí o sì tẹ {stop}. Fún ìlú tí o béèrè, tẹ {requestRow}, lẹ́yìn náà tẹ {remove} lẹ́gbẹ̀ẹ́ rẹ̀ lábẹ́ {yourRequests}. O tún lè fi ímeèlì ránṣẹ́ sí {email} láti àdírẹ́sì tí o fi forúkọ sílẹ̀."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Fífagilé ń pa ìforúkọsílẹ̀ rẹ rẹ́ lẹ́sẹ̀kẹsẹ̀: àdírẹ́sì ímeèlì rẹ, ìlú náà àti àlàyé ìbéèrè rẹ, pẹ̀lú àkọsílẹ̀ àwọn ímeèlì ìkìlọ̀ tí a fi ránṣẹ́ fún un. A lè tọ́jú àkọsílẹ̀ kúkúrú kan tí a fi ń dín ìforúkọsílẹ̀ àtúnṣe kù fún tó wákàtí 48. Kò kan profaili Radar rẹ àti RadarPoints."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

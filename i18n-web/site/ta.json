@@ -2,7 +2,7 @@
   "language": "ta",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "தொடக்க அறிவிப்பை ஆப்பில் திரும்பப் பெறலாம், அல்லது பதிவு செய்த முகவரியிலிருந்து எங்களுக்கு மின்னஞ்சல் அனுப்பினால் அந்த முகவரிக்கான பதிவுகளை நீக்குவோம். எங்கள் {privacy} விளக்குவது போல, தொடக்க அறிவிப்பு மின்னஞ்சல்கள் தானாகவும் நீக்கப்படும்."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "உங்கள் கணக்கை நீக்காமல் தரவை நீக்குதல்"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "உங்கள் Radar சுயவிவரம், RadarPoints மற்றும் கணக்கை வைத்துக்கொண்டே உங்கள் தரவில் சிலவற்றை நீக்கலாம்."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "பயன்பாட்டுப் புள்ளிவிவரம்"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "செயலியில், முகப்புத் திரையின் கீழே உள்ள {profile} ஐத் தட்டி, பின்னர் {settings} இல் {usageStats} ஐ முடக்கவும்."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "இது உங்கள் ஃபோனுக்காக ஏற்கெனவே பதிவுசெய்யப்பட்ட பயன்பாட்டுப் புள்ளிவிவரத்தை நீக்கி, மேலும் சேகரிப்பதை நிறுத்துகிறது. உங்கள் ஃபோன் ஆஃப்லைனில் இருந்தால், அது மீண்டும் ஆன்லைனுக்கு வந்தவுடன் நீக்கப்படும்."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "உங்கள் Radar சுயவிவரம், RadarPoints மற்றும் செயலியின் மற்ற பகுதிகள் பாதிக்கப்படாது. உங்கள் தேர்வை மதிக்க, நீங்கள் பயன்பாட்டுப் புள்ளிவிவரத்தை முடக்கினீர்கள் என்ற ஒரு சிறிய குறிப்பை மட்டுமே (ஒரு தேர்வு எண், வேறு எதுவும் இல்லை) வைத்திருக்கிறோம்."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "நகர அறிமுக அறிவிப்பை நிறுத்த, எந்த அறிவிப்பு மின்னஞ்சலிலும் உள்ள ரத்து இணைப்பைப் பயன்படுத்தவும். அல்லது செயலியில், நீங்கள் பதிவுசெய்த நகரத்தைத் தட்டி {stop} ஐத் தட்டவும். நீங்கள் கோரிய நகரத்துக்கு, {requestRow} ஐத் தட்டி, பின்னர் {yourRequests} இல் அதன் அருகே உள்ள {remove} ஐத் தட்டவும். நீங்கள் பதிவுசெய்த முகவரியிலிருந்து {email} க்கு மின்னஞ்சலும் அனுப்பலாம்."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "ரத்துசெய்தால் உங்கள் பதிவு உடனே நீக்கப்படும்: உங்கள் மின்னஞ்சல் முகவரி, நகரம் மற்றும் உங்கள் கோரிக்கையின் விவரங்கள், அதற்காக அனுப்பப்பட்ட அறிவிப்பு மின்னஞ்சல்களின் பதிவுகளுடன் சேர்த்து. மீண்டும் மீண்டும் பதிவுசெய்வதைக் கட்டுப்படுத்தப் பயன்படும் ஒரு சிறிய பதிவு 48 மணிநேரம் வரை வைத்திருக்கப்படலாம். உங்கள் Radar சுயவிவரம் மற்றும் RadarPoints பாதிக்கப்படாது."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

@@ -2,7 +2,7 @@
   "language": "ko",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "출시 알림은 앱에서 취소하거나, 신청한 주소로 이메일을 보내 주시면 해당 주소의 신청을 삭제합니다. 출시 알림 이메일은 {privacy}에 설명된 대로 자동으로도 삭제됩니다."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "계정을 삭제하지 않고 데이터 삭제하기"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Radar 프로필, RadarPoints, 계정은 그대로 두고 일부 데이터만 삭제할 수 있습니다."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "사용 통계"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "앱에서 홈 화면 하단의 {profile}을(를) 탭한 다음 {settings}에서 {usageStats}을(를) 끄세요."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "이렇게 하면 휴대폰에 대해 이미 기록된 사용 통계가 삭제되고 이후 수집도 중단됩니다. 휴대폰이 오프라인이면 다시 온라인이 되는 즉시 삭제됩니다."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Radar 프로필, RadarPoints 및 앱의 나머지 기능에는 영향이 없습니다. 선택을 존중하기 위해 사용 통계를 껐다는 최소한의 기록(선택 번호만, 그 밖의 정보 없음)만 보관합니다."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "도시 출시 알림을 중지하려면 알림 이메일에 있는 취소 링크를 사용하세요. 또는 앱에서 신청한 도시를 탭한 다음 {stop}을(를) 탭하세요. 요청한 도시의 경우 {requestRow}을(를) 탭한 다음 {yourRequests}에서 해당 도시 옆의 {remove}을(를) 탭하세요. 신청할 때 사용한 주소에서 {email}(으)로 이메일을 보낼 수도 있습니다."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "취소하면 신청 내역이 즉시 삭제됩니다. 이메일 주소, 도시, 요청 세부 정보와 함께 해당 신청으로 보낸 알림 이메일 기록도 삭제됩니다. 반복 신청을 제한하는 데 쓰이는 짧은 기록은 최대 48시간 동안 보관될 수 있습니다. Radar 프로필과 RadarPoints에는 영향이 없습니다."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

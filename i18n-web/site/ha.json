@@ -2,7 +2,7 @@
   "language": "ha",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Za ka iya janye sanarwar ƙaddamarwa a cikin manhajar, ko ka aiko mana da imel daga adireshin da ka yi rajista da shi kuma za mu goge rajistar wannan adireshin. Ana kuma goge imel ɗin sanarwar ƙaddamarwa ta atomatik, kamar yadda {privacy} ɗinmu ta bayyana."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Goge bayanai ba tare da goge asusunka ba"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Za ka iya goge wasu daga cikin bayananka ka kuma riƙe bayanan Radar ɗinka, RadarPoints da asusunka."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Ƙididdigar amfani"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "A cikin manhajar, taɓa {profile} a ƙasan allon Gida, sannan ƙarƙashin {settings} kashe {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Wannan yana goge ƙididdigar amfani da aka riga aka rubuta don wayarka kuma yana dakatar da ƙarin tattarawa. Idan wayarka ba ta kan layi, za a goge su da zarar ta dawo kan layi."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Bayanan Radar ɗinka, RadarPoints da sauran manhajar ba su shafu ba. Ƙaramin bayani kawai muke riƙewa cewa ka kashe ƙididdigar amfani (lambar zaɓi kawai, babu wani abu), don a mutunta zaɓinka."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Don dakatar da sanarwar ƙaddamarwa a birni, yi amfani da hanyar soke wa a kowane imel na sanarwa. Ko kuma a cikin manhajar, taɓa birnin da ka yi rajista don shi ka kuma taɓa {stop}. Don birnin da ka nema, taɓa {requestRow}, sannan taɓa {remove} kusa da shi ƙarƙashin {yourRequests}. Haka nan za ka iya aika imel zuwa {email} daga adireshin da ka yi rajista da shi."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Soke wa yana goge rajistarka nan take: adireshin imel ɗinka, birnin da cikakkun bayanan buƙatarka, tare da bayanan imel ɗin sanarwa da aka aika don ita. Ana iya riƙe gajeren bayani da ake amfani da shi don iyakance maimaita rajista har zuwa awa 48. Bayanan Radar ɗinka da RadarPoints ba su shafu ba."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

@@ -2,7 +2,7 @@
   "language": "sm",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "E mafai ona e toe aveese se faailoga o le amataga i le app, pe imeli mai i le tuatusi na e lesitala ai ma matou te tapeina lesitalaga mo lena tuatusi. E tapeina foi imeli o faailoga o le amataga e le masini, e pei ona faamatala i la matou {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Tape faamatalaga e aunoa ma le tapeina o lau account"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "E mafai ona e tapeina nisi o au faamatalaga ae teu pea lau Radar profile, RadarPoints ma lau account."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Fuainumera o le faaaogāina"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "I le app, oomi le {profile} i le pito i lalo o le mata Home, ona tape lea o le {usageStats} i lalo o le {settings}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "O lenei mea e tapeina ai fuainumera o le faaaogāina ua uma ona faamaumauina mo lau telefoni ma taofi ai le toe aoina. Afai e le o i luga o le initaneti lau telefoni, o le a tapeina loa i le taimi lava e toe foi ai i luga o le initaneti."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "E le aafia lau Radar profile, RadarPoints ma isi vaega o le app. Matou te teuina na o se faamatalaga laitiiti e faapea na e tapeina fuainumera o le faaaogāina (o se numera o le filifiliga ae leai se isi mea), ina ia faaaloalogia lau filifiliga."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Ina ia taofi se faailoga o le amataina i se aai, faaaoga le sootaga e faaleaogā ai i soo se imeli faailoga. Pe, i le app, oomi le aai na e lesitala ai ma oomi le {stop}. Mo se aai na e talosagaina, oomi le {requestRow}, ona oomi lea o le {remove} i ona tafatafa i lalo o le {yourRequests}. E mafai foi ona e imeli i le {email} mai le tuatusi na e lesitala ai."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "O le faaleaogāina e tapeina loa lau lesitalaga: lou tuatusi imeli, le aai ma faamatalaga o lau talosaga, faatasi ai ma faamaumauga o imeli faailoga na auina atu mo ia. O se faamaumauga puupuu e faaaoga e faatapulaa ai lesitalaga faifaipea e ono teuina mo le 48 itula. E le aafia lau Radar profile ma RadarPoints."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

@@ -2,7 +2,7 @@
   "language": "ht",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Ou ka retire yon avètisman lansman nan aplikasyon an, oswa ekri nou apati adrès ou te itilize pou enskri a, e n ap efase enskripsyon pou adrès sa a. Imèl avètisman lansman yo efase otomatikman tou, jan sa eksplike nan {privacy} nou an."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Efase done san w pa efase kont ou"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Ou ka efase kèk nan done ou yo epi kenbe pwofil Radar ou, RadarPoints ou ak kont ou."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Estatistik itilizasyon"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Nan aplikasyon an, peze {profile} anba ekran Akèy la, epi anba {settings} etenn {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Sa efase estatistik itilizasyon ki deja anrejistre pou telefòn ou epi li sispann tout lòt koleksyon. Si telefòn ou pa sou entènèt, yo efase yo depi li tounen sou entènèt."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Pwofil Radar ou, RadarPoints ou ak rès aplikasyon an pa afekte. Nou kenbe sèlman yon ti nòt ki di ou etenn estatistik itilizasyon (yon nimewo chwa e anyen lòt), pou nou respekte chwa ou."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Pou kanpe yon alèt lansman nan yon vil, sèvi ak lyen pou anile a nan nenpòt imèl alèt. Oswa, nan aplikasyon an, peze vil ou te enskri pou li a epi peze {stop}. Pou yon vil ou te mande, peze {requestRow}, epi peze {remove} bò kote l anba {yourRequests}. Ou ka voye imèl tou bay {email} depi adrès ou te itilize pou enskri a."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Lè ou anile, enskripsyon ou efase touswit: adrès imèl ou, vil la ak detay demann ou, ansanm ak dosye imèl alèt yo te voye pou li. Yon ti dosye ki sèvi pou limite enskripsyon ki repete ka rete jiska 48 èdtan. Pwofil Radar ou ak RadarPoints ou pa afekte."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

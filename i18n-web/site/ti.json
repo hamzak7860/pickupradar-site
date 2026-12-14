@@ -2,7 +2,7 @@
   "language": "ti",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "መጠንቀቕታ ምጅማር ኣብቲ ኣፕ ክትስሕቡ፣ ወይ ካብቲ ዝተመዝገብኩምሉ ኣድራሻ ኢመይል ክትሰዱልና ትኽእሉ ኢኹም፣ ንሕና ድማ ምዝገባታት ናይቲ ኣድራሻ ክንድምስስ ኢና። ኢመይላት መጠንቀቕታ ምጅማር ከምቲ ኣብ {privacy} ዝተገልጸ ብኣውቶማቲክ እውን ይድምሰሱ።"
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "ሕሳብካ ከይሰረዝካ ዳታ ሰርዝ"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "ናይ Radar መግለጺኻ፡ RadarPoints ከምኡ’ውን ሕሳብካ ሒዝካ ገለ ካብ ዳታኻ ክትሰርዝ ትኽእል ኢኻ።"
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "ናይ ኣጠቓቕማ ስታቲስቲክስ"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "ኣብቲ ኣፕ፡ ኣብ ታሕቲ ናይ Home ስክሪን {profile} ጠውቕ፡ ድሕሪኡ ኣብ ትሕቲ {settings} {usageStats} ኣጥፍእ።"
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "እዚ ንተሌፎንካ ድሮ ዝተመዝገበ ናይ ኣጠቓቕማ ስታቲስቲክስ ይሰርዝ፡ ተወሳኺ ምእካብ’ውን የቋርጽ። ተሌፎንካ ካብ መስመር ወጻኢ እንተሃልዩ፡ ኣብ መስመር ምስ ተመልሰ ብቕጽበት ይስረዝ።"
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "ናይ Radar መግለጺኻ፡ RadarPoints ከምኡ’ውን ካልእ ክፋል ናይቲ ኣፕ ኣይጽሎዉን። ምርጫኻ ንምኽባር፡ ናይ ኣጠቓቕማ ስታቲስቲክስ ከም ዘጥፋእካ ዝሕብር ንእሽቶ መዘኻኸሪ ጥራይ (ቁጽሪ ምርጫ፡ ካልእ ዋላ ሓንቲ የለን) ንሕዝ።"
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "ናይ ከተማ ምጅማር መጠንቀቕታ ንምቁራጽ፡ ኣብ ዝኾነ ናይ መጠንቀቕታ ኢመይል ዘሎ መሰረዚ ሊንክ ተጠቐም። ወይ ኣብቲ ኣፕ፡ ዝተመዝገብካላ ከተማ ጠውቕ እሞ {stop} ጠውቕ። ንዝሓተትካያ ከተማ፡ {requestRow} ጠውቕ፡ ድሕሪኡ ኣብ ትሕቲ {yourRequests} ኣብ ጥቓኣ ዘሎ {remove} ጠውቕ። ካብቲ ዝተመዝገብካሉ ኣድራሻ ናብ {email} ኢመይል’ውን ክትሰድድ ትኽእል ኢኻ።"
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "ምስራዝ ምዝገባኻ ብቕጽበት ይሰርዝ፦ ናይ ኢመይል ኣድራሻኻ፡ እታ ከተማን ዝርዝራት ሕቶኻን፡ ምስ መዛግብቲ እቶም ንዕኡ ዝተላእኩ ናይ መጠንቀቕታ ኢመይላት። ተደጋጋሚ ምዝገባታት ንምግዳብ ዝጥቀመሉ ሓጺር መዝገብ ክሳብ 48 ሰዓታት ክዕቀብ ይኽእል። ናይ Radar መግለጺኻን RadarPointsን ኣይጽሎዉን።"
     },
     "delete.deleted.title": {
       "en": "What is deleted",

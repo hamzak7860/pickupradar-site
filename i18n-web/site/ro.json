@@ -2,7 +2,7 @@
   "language": "ro",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Puteți retrage o alertă de lansare în aplicație sau ne puteți scrie de pe adresa cu care v-ați înscris, iar noi vom șterge înscrierile pentru acea adresă. E-mailurile pentru alertele de lansare sunt șterse și automat, așa cum se explică în {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Șterge date fără să-ți ștergi contul"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Poți șterge o parte din datele tale și îți poți păstra profilul Radar, RadarPoints și contul."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Statistici de utilizare"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "În aplicație, atinge {profile} în partea de jos a ecranului principal, apoi, la {settings}, dezactivează {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Astfel se șterg statisticile de utilizare deja înregistrate pentru telefonul tău și se oprește orice colectare ulterioară. Dacă telefonul este offline, ele sunt șterse imediat ce revine online."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Profilul tău Radar, RadarPoints și restul aplicației nu sunt afectate. Păstrăm doar o notă minimă că ai dezactivat statisticile de utilizare (un număr de alegere și nimic altceva), pentru ca alegerea ta să fie respectată."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Pentru a opri o alertă de lansare într-un oraș, folosește linkul de anulare din orice e-mail de alertă. Sau, în aplicație, atinge orașul pentru care te-ai înscris și atinge {stop}. Pentru un oraș pe care l-ai solicitat, atinge {requestRow}, apoi atinge {remove} lângă el, la {yourRequests}. Poți scrie și la {email} de pe adresa cu care te-ai înscris."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Anularea îți șterge imediat înscrierea: adresa de e-mail, orașul și detaliile cererii tale, împreună cu evidența e-mailurilor de alertă trimise pentru ea. O scurtă înregistrare folosită pentru a limita înscrierile repetate poate fi păstrată până la 48 de ore. Profilul tău Radar și RadarPoints nu sunt afectate."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

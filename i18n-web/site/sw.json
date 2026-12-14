@@ -2,7 +2,7 @@
   "language": "sw",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Unaweza kuondoa tahadhari ya uzinduzi ndani ya programu, au kututumia barua pepe kutoka anwani uliyotumia kujisajili na tutafuta usajili wa anwani hiyo. Barua pepe za tahadhari ya uzinduzi pia hufutwa kiotomatiki, kama {privacy} yetu inavyoeleza."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Futa data bila kufuta akaunti yako"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Unaweza kufuta baadhi ya data yako na kubaki na wasifu wako wa Radar, RadarPoints na akaunti yako."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Takwimu za matumizi"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Kwenye programu, gusa {profile} chini ya skrini ya Mwanzo, kisha chini ya {settings} zima {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Hii inafuta takwimu za matumizi ambazo tayari zimerekodiwa kwa simu yako na kusimamisha ukusanyaji zaidi. Ikiwa simu yako haiko mtandaoni, zitafutwa mara tu itakaporudi mtandaoni."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Wasifu wako wa Radar, RadarPoints na sehemu nyingine za programu haziathiriki. Tunahifadhi tu dokezo dogo kwamba umezima takwimu za matumizi (namba ya chaguo na hakuna kingine), ili chaguo lako liheshimiwe."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Ili kusimamisha arifa ya uzinduzi wa jiji, tumia kiungo cha kughairi kwenye barua pepe yoyote ya arifa. Au, kwenye programu, gusa jiji ulilojisajili nalo kisha gusa {stop}. Kwa jiji uliloomba, gusa {requestRow}, kisha gusa {remove} kando yake chini ya {yourRequests}. Unaweza pia kutuma barua pepe kwa {email} kutoka kwenye anwani uliyotumia kujisajili."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Kughairi kunafuta usajili wako mara moja: anwani yako ya barua pepe, jiji na maelezo ya ombi lako, pamoja na rekodi za barua pepe za arifa zilizotumwa kwa ajili yake. Rekodi fupi inayotumiwa kupunguza usajili unaorudiwa inaweza kuhifadhiwa hadi saa 48. Wasifu wako wa Radar na RadarPoints haviathiriki."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

@@ -2,7 +2,7 @@
   "language": "sq",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Mund ta tërhiqni njoftimin për nisjen në aplikacion, ose të na shkruani nga adresa me të cilën u regjistruat dhe do t'i fshijmë regjistrimet për atë adresë. Email-et e njoftimeve për nisjen fshihen edhe automatikisht, siç shpjegohet në {privacy} tonë."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Fshi të dhëna pa fshirë llogarinë tënde"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Mund të fshish disa nga të dhënat e tua dhe të mbash profilin tënd Radar, RadarPoints dhe llogarinë."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Statistikat e përdorimit"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Në aplikacion, prek {profile} në fund të ekranit kryesor, pastaj te {settings} çaktivizo {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Kjo fshin statistikat e përdorimit që janë regjistruar tashmë për telefonin tënd dhe ndalon çdo mbledhje tjetër. Nëse telefoni yt është jashtë linje, ato fshihen sapo të rikthehet në linjë."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Profili yt Radar, RadarPoints dhe pjesa tjetër e aplikacionit nuk preken. Ruajmë vetëm një shënim minimal që ke çaktivizuar statistikat e përdorimit (një numër zgjedhjeje dhe asgjë tjetër), që zgjedhja jote të respektohet."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Për të ndaluar një njoftim për nisjen në një qytet, përdor lidhjen e anulimit në çdo email njoftimi. Ose, në aplikacion, prek qytetin për të cilin je regjistruar dhe prek {stop}. Për një qytet që ke kërkuar, prek {requestRow}, pastaj prek {remove} pranë tij te {yourRequests}. Mund t’i shkruash edhe në {email} nga adresa me të cilën je regjistruar."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Anulimi e fshin menjëherë regjistrimin tënd: adresën e email-it, qytetin dhe hollësitë e kërkesës, bashkë me të dhënat e email-eve të njoftimit të dërguara për të. Një regjistrim i shkurtër që përdoret për të kufizuar regjistrimet e përsëritura mund të ruhet deri në 48 orë. Profili yt Radar dhe RadarPoints nuk preken."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

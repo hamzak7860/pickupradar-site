@@ -2,7 +2,7 @@
   "language": "cs",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Upozornění na spuštění můžete zrušit v aplikaci, nebo nám napište z adresy, kterou jste použili při registraci, a registrace pro tuto adresu smažeme. E-maily pro upozornění na spuštění se také mažou automaticky, jak vysvětlují naše {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Smazání dat bez smazání účtu"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Můžete smazat část svých dat a ponechat si svůj Radar profil, RadarPoints a účet."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Statistiky používání"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "V aplikaci klepněte na {profile} v dolní části domovské obrazovky a pak v části {settings} vypněte {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Tím se smažou statistiky používání, které už byly pro váš telefon zaznamenány, a další shromažďování se zastaví. Pokud je telefon offline, smažou se, jakmile bude znovu online."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Váš Radar profil, RadarPoints a zbytek aplikace to neovlivní. Uchováváme jen minimální záznam, že jste statistiky používání vypnuli (číslo volby a nic jiného), aby byla vaše volba respektována."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Upozornění na spuštění ve městě zrušíte odkazem pro zrušení v kterémkoli e-mailu s upozorněním. Nebo v aplikaci klepněte na město, ke kterému jste se přihlásili, a klepněte na {stop}. U města, o které jste požádali, klepněte na {requestRow} a pak klepněte na {remove} vedle něj v části {yourRequests}. Můžete také napsat na {email} z adresy, se kterou jste se přihlásili."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Zrušení okamžitě smaže vaši registraci: vaši e-mailovou adresu, město a podrobnosti vaší žádosti spolu se záznamy o upozorňovacích e-mailech, které k ní byly odeslány. Krátký záznam sloužící k omezení opakovaných registrací může být uchován až 48 hodin. Váš Radar profil a RadarPoints to neovlivní."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

@@ -2,7 +2,7 @@
   "language": "om",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Beeksisa jalqabaa appii keessatti deebisuu dandeessa, ykn teessoo ittiin galmoofte irraa imeelii nuuf ergi, galmee teessoo sanaa ni haqna. Imeelonni beeksisa jalqabaa ofumaanis ni haqamu, akkuma {privacy} keenya ibsu."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Herrega kee haquu malee daataa haqi"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Piroofaayilii Radar kee, RadarPoints fi herrega kee osoo hin haqiin daataa kee keessaa tokko tokko haquu dandeessa."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Istaatistiksii itti fayyadamaa"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Appii keessatti, jalqaba iskiriinii Mana jalatti {profile} tuqi, achiis {settings} jalatti {usageStats} cufi."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Kun istaatistiksii itti fayyadamaa bilbila keetiif duraan galmaa'e ni haqa, akkasumas walitti qabuu dabalataa ni dhaabsisa. Bilbilli kee interneetii irra yoo hin jirre, akkuma deebi'ee interneetii irra ta'een ni haqama."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Piroofaayilii Radar kee, RadarPoints fi kutaalee appii hafan irratti dhiibbaan hin jiru. Filannoon kee akka kabajamuuf, akka ati istaatistiksii itti fayyadamaa cufte yaadannoo xiqqaa qofa (lakkoofsa filannoo, waan biraa hin qabne) ni qabanna."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Beeksisa jalqabbii magaalaa dhaabuuf, liinkii haquu email beeksisaa kamiyyuu keessa jiru fayyadami. Ykn, appii keessatti, magaalaa itti galmoofte tuqiitii {stop} tuqi. Magaalaa ati gaafatteef, {requestRow} tuqi, achiis {yourRequests} jalatti cinaa isaatti {remove} tuqi. Teessoo ittiin galmoofte irraa gara {email}-tti email erguus ni dandeessa."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Haquun galmee kee yeroo sanatti haqa: teessoo email kee, magaalaa fi bal'ina gaaffii keetii, galmeewwan email beeksisaa isaaf ergaman waliin. Galmeen gabaabaan galmee irra deddeebi'ee daangessuuf fayyadu hanga sa'aatii 48tti kuufamuu danda'a. Piroofaayilii Radar kee fi RadarPoints irratti dhiibbaan hin jiru."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

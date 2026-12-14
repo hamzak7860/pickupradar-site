@@ -2,7 +2,7 @@
   "language": "si",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "ඔබට යෙදුමේ දියත් කිරීමේ දැනුම්දීම ඉල්ලා අස්කර ගත හැක, නැතහොත් ලියාපදිංචි වූ ලිපිනයෙන් අපට ඊමේල් කළහොත් එම ලිපිනයේ ලියාපදිංචි කිරීම් අප මකා දමන්නෙමු. අපගේ {privacy} හි පැහැදිලි කර ඇති පරිදි දියත් කිරීමේ දැනුම්දීම් ඊමේල් ස්වයංක්‍රීයවද මකා දැමේ."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "ඔබගේ ගිණුම මකා නොදමා දත්ත මකන්න"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "ඔබට ඔබගේ Radar පැතිකඩ, RadarPoints සහ ගිණුම තබා ගනිමින් ඔබගේ දත්ත කිහිපයක් මකා දැමිය හැක."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "භාවිත සංඛ්‍යාලේඛන"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "යෙදුමේ, මුල් තිරයේ පහළින් ඇති {profile} තට්ටු කරන්න, ඉන්පසු {settings} යටතේ {usageStats} ක්‍රියාවිරහිත කරන්න."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "මෙය ඔබගේ දුරකථනය සඳහා දැනටමත් වාර්තා කළ භාවිත සංඛ්‍යාලේඛන මකා දමා තවදුරටත් එකතු කිරීම නවත්වයි. ඔබගේ දුරකථනය නොබැඳි නම්, එය නැවත සබැඳි වූ වහාම ඒවා මකා දමනු ලැබේ."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "ඔබගේ Radar පැතිකඩ, RadarPoints සහ යෙදුමේ ඉතිරි කොටස්වලට බලපෑමක් නැත. ඔබගේ තේරීමට ගරු කිරීම සඳහා, ඔබ භාවිත සංඛ්‍යාලේඛන ක්‍රියාවිරහිත කළ බවට වූ කුඩා සටහනක් පමණක් (තේරීම් අංකයක්, වෙන කිසිවක් නැත) අපි තබා ගනිමු."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "නගර දියත් කිරීමේ ඇඟවීමක් නැවැත්වීමට, ඕනෑම ඇඟවීම් ඊමේල් එකක ඇති අවලංගු කිරීමේ සබැඳිය භාවිත කරන්න. නැතහොත් යෙදුමේ, ඔබ ලියාපදිංචි වූ නගරය තට්ටු කර {stop} තට්ටු කරන්න. ඔබ ඉල්ලූ නගරයක් සඳහා, {requestRow} තට්ටු කරන්න, ඉන්පසු {yourRequests} යටතේ එය අසල ඇති {remove} තට්ටු කරන්න. ඔබ ලියාපදිංචි වූ ලිපිනයෙන් {email} වෙත ඊමේල් කිරීමටද හැක."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "අවලංගු කිරීම ඔබගේ ලියාපදිංචිය වහාම මකා දමයි: ඔබගේ ඊමේල් ලිපිනය, නගරය සහ ඔබගේ ඉල්ලීමේ විස්තර, ඒ සඳහා යැවූ ඇඟවීම් ඊමේල්වල වාර්තා සමඟ. නැවත නැවත ලියාපදිංචි වීම සීමා කිරීමට භාවිත කරන කෙටි වාර්තාවක් පැය 48ක් දක්වා තබා ගත හැක. ඔබගේ Radar පැතිකඩ සහ RadarPoints වලට බලපෑමක් නැත."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

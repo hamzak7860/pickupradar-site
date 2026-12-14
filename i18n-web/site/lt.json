@@ -2,7 +2,7 @@
   "language": "lt",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Pranešimą apie paleidimą galite atšaukti programėlėje arba parašyti mums iš adreso, kuriuo užsiregistravote, ir ištrinsime to adreso registracijas. Pranešimų apie paleidimą el. pašto adresai taip pat ištrinami automatiškai, kaip paaiškinta mūsų {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Ištrinkite duomenis neištrindami paskyros"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Galite ištrinti dalį savo duomenų ir pasilikti savo Radar profilį, RadarPoints ir paskyrą."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Naudojimo statistika"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Programėlėje bakstelėkite {profile} pagrindinio ekrano apačioje, tada skiltyje {settings} išjunkite {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Tai ištrina jau užfiksuotą jūsų telefono naudojimo statistiką ir sustabdo tolesnį rinkimą. Jei telefonas neprisijungęs, ji ištrinama vos tik jis vėl prisijungia."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Jūsų Radar profiliui, RadarPoints ir likusiai programėlės daliai tai neturi įtakos. Saugome tik minimalų įrašą, kad išjungėte naudojimo statistiką (pasirinkimo numerį ir nieko daugiau), kad jūsų pasirinkimas būtų gerbiamas."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Norėdami sustabdyti pranešimą apie paleidimą mieste, naudokite atšaukimo nuorodą bet kuriame pranešimo el. laiške. Arba programėlėje bakstelėkite miestą, kurį užsisakėte, ir bakstelėkite {stop}. Jei miesto prašėte, bakstelėkite {requestRow}, tada skiltyje {yourRequests} šalia jo bakstelėkite {remove}. Taip pat galite rašyti adresu {email} iš adreso, kuriuo užsiregistravote."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Atšaukus jūsų registracija ištrinama iš karto: jūsų el. pašto adresas, miestas ir užklausos informacija kartu su įrašais apie jai išsiųstus pranešimų el. laiškus. Trumpas įrašas, naudojamas pakartotinėms registracijoms riboti, gali būti saugomas iki 48 valandų. Jūsų Radar profiliui ir RadarPoints tai neturi įtakos."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

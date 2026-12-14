@@ -2,7 +2,7 @@
   "language": "ml",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "ലോഞ്ച് അലേർട്ട് ആപ്പിൽ പിൻവലിക്കാം, അല്ലെങ്കിൽ സൈൻ അപ്പ് ചെയ്ത വിലാസത്തിൽ നിന്ന് ഞങ്ങൾക്ക് ഇമെയിൽ അയച്ചാൽ ആ വിലാസത്തിന്റെ സൈൻ-അപ്പുകൾ ഞങ്ങൾ ഇല്ലാതാക്കും. ഞങ്ങളുടെ {privacy} വിശദീകരിക്കുന്നതുപോലെ ലോഞ്ച് അലേർട്ട് ഇമെയിലുകൾ സ്വയമേവയും ഇല്ലാതാക്കപ്പെടും."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "അക്കൗണ്ട് ഇല്ലാതാക്കാതെ ഡാറ്റ ഇല്ലാതാക്കുക"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "നിങ്ങളുടെ Radar പ്രൊഫൈൽ, RadarPoints, അക്കൗണ്ട് എന്നിവ നിലനിർത്തിക്കൊണ്ട് നിങ്ങളുടെ ചില ഡാറ്റ ഇല്ലാതാക്കാം."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "ആപ്പിൽ, ഹോം സ്ക്രീനിന്റെ താഴെയുള്ള {profile} ടാപ്പ് ചെയ്യുക, തുടർന്ന് {settings}-ൽ {usageStats} ഓഫ് ചെയ്യുക."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "ഇത് നിങ്ങളുടെ ഫോണിനായി ഇതിനകം രേഖപ്പെടുത്തിയ ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ ഇല്ലാതാക്കുകയും തുടർന്നുള്ള ശേഖരണം നിർത്തുകയും ചെയ്യുന്നു. നിങ്ങളുടെ ഫോൺ ഓഫ്‌ലൈനാണെങ്കിൽ, അത് വീണ്ടും ഓൺലൈനായാലുടൻ അവ ഇല്ലാതാക്കും."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "നിങ്ങളുടെ Radar പ്രൊഫൈൽ, RadarPoints, ആപ്പിന്റെ ബാക്കി ഭാഗങ്ങൾ എന്നിവയെ ഇത് ബാധിക്കില്ല. നിങ്ങളുടെ തിരഞ്ഞെടുപ്പ് മാനിക്കാൻ, ഉപയോഗ സ്ഥിതിവിവരക്കണക്കുകൾ നിങ്ങൾ ഓഫ് ചെയ്തു എന്ന ഒരു ചെറിയ കുറിപ്പ് മാത്രമേ (ഒരു തിരഞ്ഞെടുപ്പ് നമ്പർ, മറ്റൊന്നുമില്ല) ഞങ്ങൾ സൂക്ഷിക്കുന്നുള്ളൂ."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "ഒരു നഗര ലോഞ്ച് അലേർട്ട് നിർത്താൻ, ഏതെങ്കിലും അലേർട്ട് ഇമെയിലിലെ റദ്ദാക്കൽ ലിങ്ക് ഉപയോഗിക്കുക. അല്ലെങ്കിൽ ആപ്പിൽ, നിങ്ങൾ സൈൻ അപ്പ് ചെയ്ത നഗരം ടാപ്പ് ചെയ്ത് {stop} ടാപ്പ് ചെയ്യുക. നിങ്ങൾ അഭ്യർത്ഥിച്ച നഗരത്തിനായി, {requestRow} ടാപ്പ് ചെയ്യുക, തുടർന്ന് {yourRequests}-ൽ അതിനടുത്തുള്ള {remove} ടാപ്പ് ചെയ്യുക. നിങ്ങൾ സൈൻ അപ്പ് ചെയ്ത വിലാസത്തിൽ നിന്ന് {email}-ലേക്ക് ഇമെയിൽ അയയ്ക്കാനും കഴിയും."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "റദ്ദാക്കുന്നത് നിങ്ങളുടെ സൈൻ-അപ്പ് ഉടൻ ഇല്ലാതാക്കുന്നു: നിങ്ങളുടെ ഇമെയിൽ വിലാസം, നഗരം, അഭ്യർത്ഥനയുടെ വിശദാംശങ്ങൾ, ഒപ്പം അതിനായി അയച്ച അലേർട്ട് ഇമെയിലുകളുടെ രേഖകളും. ആവർത്തിച്ചുള്ള സൈൻ-അപ്പുകൾ പരിമിതപ്പെടുത്താൻ ഉപയോഗിക്കുന്ന ഒരു ചെറിയ രേഖ 48 മണിക്കൂർ വരെ സൂക്ഷിച്ചേക്കാം. നിങ്ങളുടെ Radar പ്രൊഫൈലിനെയും RadarPoints-നെയും ഇത് ബാധിക്കില്ല."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

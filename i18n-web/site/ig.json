@@ -2,7 +2,7 @@
   "language": "ig",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Ị nwere ike iwepụ ọkwa mmalite na ngwa ahụ, ma ọ bụ ziga anyị email site n'adreesị i ji debanye aha, anyị ga-ehichapụkwa ndebanye aha nke adreesị ahụ. A na-ehichapụkwa email ọkwa mmalite na-akpaghị aka, dịka {privacy} anyị si kọwaa."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Hichapụ data na-ehichapụghị akaụntụ gị"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Ị nwere ike ihichapụ ụfọdụ data gị ma debe profaịlụ Radar gị, RadarPoints na akaụntụ gị."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Ọnụ ọgụgụ ojiji"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "N'ime ngwa ahụ, pịa {profile} na ala ihuenyo Home, wee n'okpuru {settings} gbanyụọ {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Nke a na-ehichapụ ọnụ ọgụgụ ojiji edeburu maka ekwentị gị ma kwụsị nchịkọta ọzọ ọ bụla. Ọ bụrụ na ekwentị gị anọghị n'ịntanetị, a ga-ehichapụ ha ozugbo ọ laghachiri n'ịntanetị."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Ọ naghị emetụta profaịlụ Radar gị, RadarPoints na akụkụ ndị ọzọ nke ngwa ahụ. Anyị na-edebe naanị obere ndetu na ị gbanyụrụ ọnụ ọgụgụ ojiji (nọmba nhọrọ, ọ dịghị ihe ọzọ), ka a sọpụrụ nhọrọ gị."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Iji kwụsị ọkwa mmalite obodo, jiri njikọ kagbuo dị na email ọkwa ọ bụla. Ma ọ bụ, n'ime ngwa ahụ, pịa obodo ị debanyere aha maka ya ma pịa {stop}. Maka obodo ị rịọrọ, pịa {requestRow}, wee pịa {remove} n'akụkụ ya n'okpuru {yourRequests}. Ị nwekwara ike izigara {email} email site n'adreesị ị ji debanye aha."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Ịkagbu na-ehichapụ ndebanye aha gị ozugbo: adreesị email gị, obodo ahụ na nkọwa arịrịọ gị, tinyere ndekọ email ọkwa ezigara maka ya. Enwere ike idobe obere ndekọ eji egbochi ndebanye aha ugboro ugboro ruo awa 48. Ọ naghị emetụta profaịlụ Radar gị na RadarPoints."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

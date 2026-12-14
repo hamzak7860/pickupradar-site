@@ -2,7 +2,7 @@
   "language": "wo",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Mën nga dindi yégleb tàmbali ci aplikasioŋ bi, walla nga yónnee nu email jóge ci adrees bi nga bindoo te dinanu far bind yu adrees boobu. Email yu yégleb tàmbali ñu ngi leen di far itam ci seen bopp, ni ko sunu {privacy} di leeralee."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Far ay done te doo far sa compte"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Mën nga far ay done yu la bokk te denc sa profil Radar, sa RadarPoints ak sa compte."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Limu jëfandikoo"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Ci app bi, bësal {profile} ci suufu ekraan bu njëkk bi, ba noppi ci {settings} fey {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Lii dina far limu jëfandikoo yi ñu bindoon ba noppi ci sa telefon te dakkal yeneen dajale. Su sa telefon nekkul ci internet, dinañu leen far bu delloo ci internet."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Sa profil Radar, sa RadarPoints ak li des ci app bi du ci dara soppeeku. Danuy denc rekk benn ndàmpaay bu tuuti bu wone ne fey nga limu jëfandikoo yi (benn nimero tànnéef te dara yeneen), ngir ñu sàmm sa tànn."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Ngir dakkal yégle bu tàmbali ci dëkk, jëfandikool lëkkalekaay bu neenal bi nekk ci benn imeel yégle. Walla, ci app bi, bësal dëkk bi nga bindu ngir moom te bës {stop}. Ngir dëkk bi nga laaj, bësal {requestRow}, ba noppi bës {remove} ci wetam ci suufu {yourRequests}. Mën nga itam yónne imeel ci {email} jóge ci adrees bi nga binduwe."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Neenal dafay far sa bindu ci saa si: sa adrees imeel, dëkk bi ak leeral yi ci sa laaj, ànd ak dencukaay yu imeel yégle yi ñu yónne ngir moom. Benn dencukaay bu gàtt bu ñuy jëfandikoo ngir digal bindu yu ñuy delluwaat mën nañu ko denc ba 48 waxtu. Sa profil Radar ak sa RadarPoints du ci dara soppeeku."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

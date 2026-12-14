@@ -2,7 +2,7 @@
   "language": "el",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Μπορείτε να ανακαλέσετε μια ειδοποίηση έναρξης στην εφαρμογή ή να μας στείλετε email από τη διεύθυνση με την οποία εγγραφήκατε, και θα διαγράψουμε τις εγγραφές αυτής της διεύθυνσης. Τα email των ειδοποιήσεων έναρξης διαγράφονται επίσης αυτόματα, όπως εξηγεί η {privacy} μας."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Διαγραφή δεδομένων χωρίς διαγραφή του λογαριασμού σας"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Μπορείτε να διαγράψετε ορισμένα από τα δεδομένα σας και να κρατήσετε το προφίλ Radar, τους RadarPoints και τον λογαριασμό σας."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Στατιστικά χρήσης"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Στην εφαρμογή, πατήστε {profile} στο κάτω μέρος της αρχικής οθόνης και, στη συνέχεια, στις {settings} απενεργοποιήστε τα {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Αυτό διαγράφει τα στατιστικά χρήσης που έχουν ήδη καταγραφεί για το τηλέφωνό σας και σταματά κάθε περαιτέρω συλλογή. Αν το τηλέφωνό σας είναι εκτός σύνδεσης, διαγράφονται μόλις συνδεθεί ξανά."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Το προφίλ Radar, οι RadarPoints και η υπόλοιπη εφαρμογή δεν επηρεάζονται. Κρατάμε μόνο μια ελάχιστη σημείωση ότι απενεργοποιήσατε τα στατιστικά χρήσης (έναν αριθμό επιλογής και τίποτα άλλο), ώστε να γίνεται σεβαστή η επιλογή σας."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Για να σταματήσετε μια ειδοποίηση έναρξης σε πόλη, χρησιμοποιήστε τον σύνδεσμο ακύρωσης σε οποιοδήποτε email ειδοποίησης. Ή, στην εφαρμογή, πατήστε την πόλη για την οποία εγγραφήκατε και πατήστε {stop}. Για μια πόλη που ζητήσατε, πατήστε {requestRow} και μετά πατήστε {remove} δίπλα της στα {yourRequests}. Μπορείτε επίσης να στείλετε email στο {email} από τη διεύθυνση με την οποία εγγραφήκατε."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Η ακύρωση διαγράφει αμέσως την εγγραφή σας: τη διεύθυνση email σας, την πόλη και τα στοιχεία του αιτήματός σας, μαζί με τα αρχεία των email ειδοποίησης που στάλθηκαν γι' αυτήν. Μια σύντομη καταγραφή που χρησιμοποιείται για τον περιορισμό των επαναλαμβανόμενων εγγραφών μπορεί να διατηρηθεί έως 48 ώρες. Το προφίλ Radar και οι RadarPoints δεν επηρεάζονται."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

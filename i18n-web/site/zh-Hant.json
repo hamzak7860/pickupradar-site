@@ -2,7 +2,7 @@
   "language": "zh-Hant",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "你可以在 App 中取消上線通知，或從你登記時使用的地址寫信給我們，我們會刪除該地址的登記。上線通知的電子郵件也會依照我們的{privacy}所述自動刪除。"
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "刪除資料而不刪除帳戶"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "你可以刪除部分資料，同時保留你的 Radar 個人檔案、RadarPoints 和帳戶。"
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "使用統計"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "在 App 中，輕觸主畫面底部的 {profile}，然後在 {settings} 中關閉 {usageStats}。"
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "這會刪除已為你的手機記錄的使用統計，並停止繼續收集。如果手機處於離線狀態，會在重新連線後立即刪除。"
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "你的 Radar 個人檔案、RadarPoints 和 App 的其他功能不受影響。為尊重你的選擇，我們只保留一筆你已關閉使用統計的最簡記錄（一個選擇編號，沒有其他內容）。"
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "若要停止城市上線通知，請使用任何通知郵件中的取消連結。或者在 App 中輕觸你已登記的城市，然後輕觸 {stop}。若是你申請的城市，請輕觸 {requestRow}，然後在 {yourRequests} 下輕觸其旁邊的 {remove}。你也可以用登記時使用的電子郵件地址寄信至 {email}。"
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "取消後，你的登記會立即刪除：包括你的電子郵件地址、城市和申請詳情，以及為該登記寄出的通知郵件記錄。用於限制重複登記的簡短記錄最多可能保留 48 小時。你的 Radar 個人檔案和 RadarPoints 不受影響。"
     },
     "delete.deleted.title": {
       "en": "What is deleted",

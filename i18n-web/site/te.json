@@ -2,7 +2,7 @@
   "language": "te",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "ప్రారంభ హెచ్చరికను యాప్‌లో ఉపసంహరించుకోవచ్చు, లేదా మీరు నమోదు చేసిన చిరునామా నుండి మాకు ఇమెయిల్ పంపితే ఆ చిరునామా నమోదులను తొలగిస్తాము. మా {privacy} వివరించినట్లు, ప్రారంభ హెచ్చరిక ఇమెయిల్‌లు ఆటోమేటిక్‌గా కూడా తొలగించబడతాయి."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "మీ ఖాతాను తొలగించకుండా డేటాను తొలగించండి"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "మీ Radar ప్రొఫైల్, RadarPoints మరియు ఖాతాను ఉంచుకుంటూనే మీ డేటాలో కొంత తొలగించవచ్చు."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "వినియోగ గణాంకాలు"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "యాప్‌లో, హోమ్ స్క్రీన్ దిగువన {profile} నొక్కండి, ఆపై {settings} కింద {usageStats} ఆఫ్ చేయండి."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "ఇది మీ ఫోన్ కోసం ఇప్పటికే నమోదైన వినియోగ గణాంకాలను తొలగించి, ఇకపై సేకరణను ఆపుతుంది. మీ ఫోన్ ఆఫ్‌లైన్‌లో ఉంటే, అది మళ్లీ ఆన్‌లైన్‌కి వచ్చిన వెంటనే వాటిని తొలగిస్తాము."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "మీ Radar ప్రొఫైల్, RadarPoints మరియు యాప్‌లోని మిగతా భాగాలపై ప్రభావం ఉండదు. మీ ఎంపికను గౌరవించేందుకు, మీరు వినియోగ గణాంకాలను ఆఫ్ చేశారనే చిన్న గమనికను మాత్రమే (ఒక ఎంపిక సంఖ్య, మరేమీ కాదు) మేము ఉంచుతాము."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "నగర ప్రారంభ హెచ్చరికను ఆపడానికి, ఏదైనా హెచ్చరిక ఇమెయిల్‌లోని రద్దు లింక్‌ను ఉపయోగించండి. లేదా యాప్‌లో, మీరు సైన్ అప్ చేసిన నగరాన్ని నొక్కి {stop} నొక్కండి. మీరు అభ్యర్థించిన నగరం కోసం, {requestRow} నొక్కండి, ఆపై {yourRequests} కింద దాని పక్కన ఉన్న {remove} నొక్కండి. మీరు సైన్ అప్ చేసిన చిరునామా నుండి {email} కి ఇమెయిల్ కూడా చేయవచ్చు."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "రద్దు చేస్తే మీ సైన్-అప్ వెంటనే తొలగిపోతుంది: మీ ఇమెయిల్ చిరునామా, నగరం మరియు మీ అభ్యర్థన వివరాలు, దాని కోసం పంపిన హెచ్చరిక ఇమెయిల్‌ల రికార్డులతో సహా. పదేపదే సైన్-అప్‌లను పరిమితం చేయడానికి ఉపయోగించే ఒక చిన్న రికార్డు 48 గంటల వరకు ఉంచబడవచ్చు. మీ Radar ప్రొఫైల్ మరియు RadarPoints పై ప్రభావం ఉండదు."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

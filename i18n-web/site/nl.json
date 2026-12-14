@@ -2,7 +2,7 @@
   "language": "nl",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Je kunt een lanceringsmelding in de app intrekken, of ons mailen vanaf het adres waarmee je je hebt aangemeld; dan verwijderen we de aanmeldingen voor dat adres. E-mails voor lanceringsmeldingen worden ook automatisch verwijderd, zoals uitgelegd in ons {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Gegevens verwijderen zonder je account te verwijderen"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Je kunt een deel van je gegevens verwijderen en je Radar-profiel, RadarPoints en account behouden."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Gebruiksstatistieken"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Tik in de app onderaan het startscherm op {profile} en zet vervolgens onder {settings} {usageStats} uit."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Hiermee worden de gebruiksstatistieken die al voor je telefoon zijn vastgelegd verwijderd en stopt het verzamelen. Is je telefoon offline, dan worden ze verwijderd zodra hij weer online is."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Je Radar-profiel, RadarPoints en de rest van de app blijven ongewijzigd. We bewaren alleen een minimale notitie dat je gebruiksstatistieken hebt uitgezet (een keuzenummer en verder niets), zodat je keuze wordt gerespecteerd."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Een melding over de lancering in een stad stop je met de annuleerlink in een willekeurige meldingsmail. Of tik in de app op de stad waarvoor je je hebt aangemeld en tik op {stop}. Voor een stad die je hebt aangevraagd, tik je op {requestRow} en daarna op {remove} ernaast onder {yourRequests}. Je kunt ook mailen naar {email} vanaf het adres waarmee je je hebt aangemeld."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Annuleren verwijdert je aanmelding meteen: je e-mailadres, de stad en de gegevens van je aanvraag, samen met de registraties van de meldingsmails die ervoor zijn verstuurd. Een korte registratie die wordt gebruikt om herhaalde aanmeldingen te beperken, kan tot 48 uur worden bewaard. Je Radar-profiel en RadarPoints blijven ongewijzigd."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

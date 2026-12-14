@@ -2,7 +2,7 @@
   "language": "ga",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Is féidir leat foláireamh seolta a tharraingt siar san aip, nó ríomhphost a sheoladh chugainn ón seoladh lenar chláraigh tú agus scriosfaimid na clárúcháin don seoladh sin. Scriostar ríomhphoist foláirimh seolta go huathoibríoch freisin, mar a mhíníonn ár {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Scrios sonraí gan do chuntas a scriosadh"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Is féidir leat cuid de do chuid sonraí a scriosadh agus do phróifíl Radar, do RadarPoints agus do chuntas a choinneáil."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Staitisticí úsáide"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "San aip, tapáil {profile} ag bun an scáileáin Baile, ansin faoi {settings} múch {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Scriosann sé seo na staitisticí úsáide atá taifeadta cheana féin do d’fhón agus stopann sé aon bhailiú breise. Má tá d’fhón as líne, scriosfar iad a luaithe a bheidh sé ar líne arís."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Ní théann sé i bhfeidhm ar do phróifíl Radar, ar do RadarPoints ná ar an gcuid eile den aip. Ní choinnímid ach nóta beag gur mhúch tú staitisticí úsáide (uimhir rogha agus faic eile), ionas go n-urramófar do rogha."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Chun foláireamh seolta cathrach a stopadh, úsáid an nasc cealaithe in aon ríomhphost foláirimh. Nó, san aip, tapáil an chathair ar chláraigh tú di agus tapáil {stop}. I gcás cathrach a d’iarr tú, tapáil {requestRow}, ansin tapáil {remove} lena taobh faoi {yourRequests}. Is féidir leat ríomhphost a sheoladh chuig {email} ón seoladh lenar chláraigh tú freisin."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Scriosann cealú do chlárú láithreach: do sheoladh ríomhphoist, an chathair agus sonraí d’iarratais, mar aon le taifid na ríomhphost foláirimh a seoladh dó. D’fhéadfaí taifead gearr a úsáidtear chun clárúcháin athuair a theorannú a choinneáil ar feadh suas le 48 uair an chloig. Ní théann sé i bhfeidhm ar do phróifíl Radar ná ar do RadarPoints."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

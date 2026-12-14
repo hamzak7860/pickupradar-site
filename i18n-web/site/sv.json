@@ -2,7 +2,7 @@
   "language": "sv",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Du kan återkalla en lanseringsavisering i appen, eller mejla oss från adressen du anmälde dig med, så raderar vi anmälningarna för den adressen. Mejl för lanseringsaviseringar raderas också automatiskt, enligt vår {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Radera data utan att radera ditt konto"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Du kan radera en del av dina data och behålla din Radar-profil, dina RadarPoints och ditt konto."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Användningsstatistik"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Tryck på {profile} längst ned på startskärmen i appen och stäng sedan av {usageStats} under {settings}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Det raderar den användningsstatistik som redan har registrerats för din telefon och stoppar all vidare insamling. Om telefonen är offline raderas den så snart telefonen är online igen."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Din Radar-profil, dina RadarPoints och resten av appen påverkas inte. Vi sparar bara en minimal anteckning om att du har stängt av användningsstatistik (ett valnummer och inget annat), så att ditt val respekteras."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Du stoppar en avisering om lansering i en stad med avregistreringslänken i valfritt aviseringsmejl. Eller tryck i appen på staden du anmälde dig för och tryck på {stop}. För en stad som du har begärt trycker du på {requestRow} och sedan på {remove} bredvid den under {yourRequests}. Du kan också mejla {email} från adressen du anmälde dig med."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Avregistrering raderar din anmälan direkt: din e-postadress, staden och uppgifterna i din begäran, tillsammans med registreringarna av aviseringsmejl som skickats för den. En kort registrering som används för att begränsa upprepade anmälningar kan sparas i upp till 48 timmar. Din Radar-profil och dina RadarPoints påverkas inte."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

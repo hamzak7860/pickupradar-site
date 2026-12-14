@@ -2,7 +2,7 @@
   "language": "id",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Anda dapat menarik pemberitahuan peluncuran di aplikasi, atau mengirim email kepada kami dari alamat yang Anda gunakan untuk mendaftar dan kami akan menghapus pendaftaran untuk alamat itu. Email pemberitahuan peluncuran juga dihapus otomatis, seperti dijelaskan dalam {privacy} kami."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Hapus data tanpa menghapus akun Anda"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Anda dapat menghapus sebagian data Anda dan tetap menyimpan profil Radar, RadarPoints, dan akun Anda."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Statistik penggunaan"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Di aplikasi, ketuk {profile} di bagian bawah layar Beranda, lalu di bagian {settings} matikan {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Ini menghapus statistik penggunaan yang sudah tercatat untuk ponsel Anda dan menghentikan pengumpulan berikutnya. Jika ponsel Anda sedang offline, data dihapus segera setelah ponsel kembali online."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Profil Radar, RadarPoints, dan bagian lain aplikasi tidak terpengaruh. Kami hanya menyimpan catatan minimal bahwa Anda mematikan statistik penggunaan (nomor pilihan dan tidak ada yang lain), agar pilihan Anda dihormati."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Untuk menghentikan peringatan peluncuran kota, gunakan tautan pembatalan di email peringatan mana pun. Atau, di aplikasi, ketuk kota yang Anda daftarkan lalu ketuk {stop}. Untuk kota yang Anda minta, ketuk {requestRow}, lalu ketuk {remove} di sebelahnya di bagian {yourRequests}. Anda juga dapat mengirim email ke {email} dari alamat yang Anda gunakan untuk mendaftar."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Pembatalan langsung menghapus pendaftaran Anda: alamat email, kota, dan detail permintaan Anda, beserta catatan email peringatan yang dikirim untuknya. Catatan singkat yang digunakan untuk membatasi pendaftaran berulang dapat disimpan hingga 48 jam. Profil Radar dan RadarPoints Anda tidak terpengaruh."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

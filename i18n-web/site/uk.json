@@ -2,7 +2,7 @@
   "language": "uk",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Ви можете скасувати сповіщення про запуск у застосунку або написати нам з адреси, вказаної під час підписки, і ми видалимо підписки для цієї адреси. Листи про запуск також видаляються автоматично, як описано в нашій {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Видалення даних без видалення облікового запису"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Ви можете видалити частину своїх даних і зберегти профіль Radar, RadarPoints та обліковий запис."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Статистика використання"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "У застосунку натисніть {profile} унизу головного екрана, потім у розділі {settings} вимкніть {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Це видаляє вже записану статистику використання для вашого телефона та припиняє подальший збір. Якщо телефон офлайн, її буде видалено, щойно він знову підключиться."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Ваш профіль Radar, RadarPoints та решта застосунку не змінюються. Ми зберігаємо лише мінімальну позначку про те, що ви вимкнули статистику використання (номер вибору й нічого більше), щоб поважати ваш вибір."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Щоб зупинити сповіщення про запуск у місті, скористайтеся посиланням для скасування в будь-якому листі зі сповіщенням. Або в застосунку натисніть місто, на яке ви підписалися, і натисніть {stop}. Для міста, яке ви запросили, натисніть {requestRow}, потім натисніть {remove} поруч із ним у розділі {yourRequests}. Також можна написати на {email} з адреси, яку ви вказали під час підписки."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Скасування одразу видаляє вашу підписку: адресу електронної пошти, місто й подробиці вашого запиту, а також записи про надіслані за ним листи зі сповіщеннями. Короткий запис, який використовується для обмеження повторних підписок, може зберігатися до 48 годин. Ваш профіль Radar і RadarPoints не змінюються."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

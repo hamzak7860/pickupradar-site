@@ -2,7 +2,7 @@
   "language": "cy",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Gallwch dynnu hysbysiad lansio yn ôl yn yr ap, neu anfon e-bost atom o'r cyfeiriad y gwnaethoch gofrestru ag ef a byddwn yn dileu'r cofrestriadau ar gyfer y cyfeiriad hwnnw. Mae e-byst hysbysiadau lansio hefyd yn cael eu dileu'n awtomatig, fel yr esbonia ein {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Dileu data heb ddileu eich cyfrif"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Gallwch ddileu rhywfaint o'ch data a chadw eich proffil Radar, RadarPoints a'ch cyfrif."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Ystadegau defnydd"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Yn yr ap, tapiwch {profile} ar waelod y sgrin Gartref, yna o dan {settings} diffoddwch {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Mae hyn yn dileu'r ystadegau defnydd sydd eisoes wedi'u cofnodi ar gyfer eich ffôn ac yn atal unrhyw gasglu pellach. Os yw eich ffôn all-lein, cânt eu dileu cyn gynted ag y bydd ar-lein eto."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Nid yw hyn yn effeithio ar eich proffil Radar, RadarPoints na gweddill yr ap. Dim ond nodyn bach eich bod wedi diffodd ystadegau defnydd a gadwn (rhif dewis a dim byd arall), er mwyn parchu eich dewis."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "I atal rhybudd lansio dinas, defnyddiwch y ddolen ganslo mewn unrhyw e-bost rhybudd. Neu, yn yr ap, tapiwch y ddinas y gwnaethoch gofrestru ar ei chyfer a thapiwch {stop}. Ar gyfer dinas y gwnaethoch ofyn amdani, tapiwch {requestRow}, yna tapiwch {remove} wrth ei hymyl o dan {yourRequests}. Gallwch hefyd e-bostio {email} o'r cyfeiriad y gwnaethoch gofrestru ag ef."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Mae canslo yn dileu eich cofrestriad ar unwaith: eich cyfeiriad e-bost, y ddinas a manylion eich cais, ynghyd â chofnodion yr e-byst rhybudd a anfonwyd ar ei gyfer. Gall cofnod byr a ddefnyddir i gyfyngu ar gofrestriadau ailadroddus gael ei gadw am hyd at 48 awr. Nid yw hyn yn effeithio ar eich proffil Radar na'ch RadarPoints."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

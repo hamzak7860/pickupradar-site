@@ -86,6 +86,31 @@
       "app": "radar.delete.anonymous.action",
       "note": "App dictionary label. Do not translate it in the website file."
     },
+    "shared.term.settings": {
+      "en": "Settings",
+      "app": "settings.title",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.alertStop": {
+      "en": "Stop notifying me",
+      "app": "cityAlert.stop",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.alertRequestRow": {
+      "en": "Can't find your city? Request it",
+      "app": "cityAlert.requestRow",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.alertYourRequests": {
+      "en": "Your requests",
+      "app": "cityAlert.yourRequests",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.alertRemove": {
+      "en": "Remove",
+      "app": "cityAlert.remove",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
     "shared.term.comingSoon": {
       "en": "Coming soon",
       "app": "common.comingSoon",
@@ -1053,6 +1078,50 @@
         "privacy"
       ],
       "note": "{privacy} is the link to the privacy policy."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "note": "Section heading. Google Play links to this section."
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "note": "Keep Radar and RadarPoints."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "note": "Sub-heading. Use exactly the app’s name for the Usage statistics switch in Settings."
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "domSlots": [
+        "profile",
+        "settings",
+        "usageStats"
+      ],
+      "note": "{profile} and {settings} are app labels in bold. {usageStats} is the switch name in bold."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "note": "Translate the meaning exactly: existing data is deleted and collection stops."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "note": "Keep Radar and RadarPoints. Translate the meaning exactly."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "domSlots": [
+        "stop",
+        "requestRow",
+        "remove",
+        "yourRequests",
+        "email"
+      ],
+      "note": "{stop}, {requestRow}, {remove} and {yourRequests} are app labels in bold. {email} is the support address."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "note": "Keep the number 48. Keep Radar and RadarPoints. Translate the meaning exactly."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

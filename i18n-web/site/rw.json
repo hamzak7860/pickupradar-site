@@ -2,7 +2,7 @@
   "language": "rw",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Ushobora gukuraho imenyesha ryo gutangiza muri porogaramu, cyangwa ukatwandikira uvuye kuri aderesi wiyandikishijeho tugasiba iyandikwa ry'iyo aderesi. Imeli z'imenyesha ryo gutangiza nazo zisibwa mu buryo bwikora, nk'uko {privacy} yacu ibisobanura."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Siba amakuru utasibye konti yawe"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Ushobora gusiba amwe mu makuru yawe ukagumana porofayili yawe ya Radar, RadarPoints na konti yawe."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Imibare y’imikoreshereze"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Muri porogaramu, kanda {profile} hasi kuri ekara y'Ahabanza, hanyuma munsi ya {settings} uzimye {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Ibi bisiba imibare y'imikoreshereze yari yaramaze kwandikwa kuri telefoni yawe kandi bigahagarika ikusanywa ry'indi. Niba telefoni yawe itari kuri interineti, isibwa ako kanya igarutse kuri interineti."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Porofayili yawe ya Radar, RadarPoints n'ibindi bice bya porogaramu ntibigira icyo bihinduka. Tubika gusa inyandiko nto ivuga ko wazimije imibare y'imikoreshereze (nimero y'amahitamo gusa, nta kindi), kugira ngo amahitamo yawe yubahirizwe."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Kugira ngo uhagarike imenyesha ry'itangizwa mu mujyi, koresha umuyoboro wo guhagarika uri muri imeyili iyo ari yo yose y'imenyesha. Cyangwa muri porogaramu, kanda umujyi wiyandikishijeho maze ukande {stop}. Ku mujyi wasabye, kanda {requestRow}, hanyuma ukande {remove} iruhande rwawo munsi ya {yourRequests}. Ushobora kandi kohereza imeyili kuri {email} uhereye kuri aderesi wiyandikishijeho."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Guhagarika bisiba iyandikisha ryawe ako kanya: aderesi yawe ya imeyili, umujyi n'ibisobanuro by'icyifuzo cyawe, hamwe n'inyandiko za imeyili z'imenyesha zoherejwe kubera ryo. Inyandiko ngufi ikoreshwa mu kugabanya iyandikisha risubirwamo ishobora kubikwa kugeza ku masaha 48. Porofayili yawe ya Radar na RadarPoints ntibigira icyo bihinduka."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

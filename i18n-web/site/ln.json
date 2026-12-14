@@ -2,7 +2,7 @@
   "language": "ln",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Okoki kolongola liyebisi ya kobanda na aplikasyo, to kotindela biso imɛli longwa na adrɛsi oyo okomisaki na yango mpe tokolongola bokomami ya adrɛsi yango. Ba imɛli ya liyebisi ya kobanda elongolamaka mpe yango moko, ndenge {privacy} na biso elimboli."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Kolongola ba données kozanga kolongola compte na yo"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Okoki kolongola ndambo ya ba données na yo mpe kobatela profil na yo ya Radar, RadarPoints mpe compte na yo."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Mitángo ya bosaleli"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Na application, finá {profile} na nse ya écran ya Accueil, sima na nse ya {settings} kanga {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Yango elongolaka mitángo ya bosaleli oyo esilaki kokomama mpo na telefone na yo mpe etelemisaka kosangisa mosusu. Soki telefone na yo ezali na internet te, ekolongolama kaka ntango ekozonga na internet."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Profil na yo ya Radar, RadarPoints mpe biteni mosusu ya application ebongwanaka te. Tobombaka kaka likomi moke ete okangaki mitángo ya bosaleli (motango ya kopona, eloko mosusu te), mpo pona na yo etosama."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Mpo na kotelemisa likebisi ya kobanda na engumba, salelá lien ya koboya oyo ezali na email nyonso ya likebisi. To, na application, finá engumba oyo omikomisaki mpo na yango mpe finá {stop}. Mpo na engumba oyo osengaki, finá {requestRow}, sima finá {remove} pembeni na yango na nse ya {yourRequests}. Okoki mpe kotinda email na {email} uta na adresi oyo osalelaki mpo na komikomisa."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Koboya elongolaka bomikomisi na yo mbala moko: adresi na yo ya email, engumba mpe makambo ya bosenga na yo, elongo na makomi ya ba email ya likebisi oyo etindamaki mpo na yango. Makomi moke oyo esalelamaka mpo na kokatela bomikomisi oyo ezongelami ekoki kobombama tii na ngonga 48. Profil na yo ya Radar mpe RadarPoints ebongwanaka te."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

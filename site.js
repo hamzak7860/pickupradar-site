@@ -36,6 +36,11 @@
     app('shared.term.messages', 'Messages', 'radar.messages.title', appLabel);
     app('shared.term.deleteAccount', 'Delete account', 'radar.delete.protected.action', appLabel);
     app('shared.term.deleteProfile', 'Delete Radar profile', 'radar.delete.anonymous.action', appLabel);
+    app('shared.term.settings', 'Settings', 'settings.title', appLabel);
+    app('shared.term.alertStop', 'Stop notifying me', 'cityAlert.stop', appLabel);
+    app('shared.term.alertRequestRow', "Can't find your city? Request it", 'cityAlert.requestRow', appLabel);
+    app('shared.term.alertYourRequests', 'Your requests', 'cityAlert.yourRequests', appLabel);
+    app('shared.term.alertRemove', 'Remove', 'cityAlert.remove', appLabel);
     app('shared.term.comingSoon', 'Coming soon', 'common.comingSoon', appLabel);
     app('shared.term.comingNext', 'Coming next', 'city.comingNext', appLabel);
     app('shared.term.notify', 'Notify me when live', 'cityAlert.notifyLine', appLabel);
@@ -238,6 +243,14 @@
     line('delete.anon.p3', 'Ownership of an anonymous profile can only be proven from the phone it was created on, using the random ID and secret code stored in the app. Details such as a Radar name, a city or the dates you used the app can’t prove that a profile is yours, because other people could know them. So if you no longer have the app, we may not be able to delete an anonymous profile. You can still email {email} and we will explain what we can do.', '{email} is the support address. Keep Radar. Translate the meaning exactly.', { domSlots: ['email'] });
     line('delete.alerts.title', 'City launch alert emails', 'Section heading.');
     line('delete.alerts.body', 'You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.', '{privacy} is the link to the privacy policy.', { domSlots: ['privacy'] });
+    line('delete.data.title', 'Delete data without deleting your account', 'Section heading. Google Play links to this section.');
+    line('delete.data.intro', 'You can delete some of your data and keep your Radar profile, RadarPoints and account.', 'Keep Radar and RadarPoints.');
+    line('delete.data.statsTitle', 'Usage statistics', 'Sub-heading. Use exactly the app’s name for the Usage statistics switch in Settings.');
+    line('delete.data.statsStep', 'In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.', '{profile} and {settings} are app labels in bold. {usageStats} is the switch name in bold.', { domSlots: ['profile', 'settings', 'usageStats'] });
+    line('delete.data.statsEffect', 'This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.', 'Translate the meaning exactly: existing data is deleted and collection stops.');
+    line('delete.data.statsKept', 'Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.', 'Keep Radar and RadarPoints. Translate the meaning exactly.');
+    line('delete.data.alertsStep', 'To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.', '{stop}, {requestRow}, {remove} and {yourRequests} are app labels in bold. {email} is the support address.', { domSlots: ['stop', 'requestRow', 'remove', 'yourRequests', 'email'] });
+    line('delete.data.alertsEffect', 'Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.', 'Keep the number 48. Keep Radar and RadarPoints. Translate the meaning exactly.');
     line('delete.deleted.title', 'What is deleted', 'Section heading.');
     line('delete.deleted.profile', 'Your Radar profile, Radar name, RadarPoints and contribution history', 'List item. Keep Radar and RadarPoints.');
     line('delete.deleted.email', 'Your email sign-in, if you had an email account', 'List item.');

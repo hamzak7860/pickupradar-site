@@ -2,7 +2,7 @@
   "language": "so",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Waxaad ka noqon kartaa ogeysiiska furitaanka gudaha abka, ama iimayl noogu soo dir ciwaanka aad isku diiwaangelisay, waxaanan tirtiri doonnaa diiwaangelinta ciwaankaas. Iimaylada ogeysiiska furitaanka si toos ah ayaa sidoo kale loo tirtiraa, sida ay sharaxayso {privacy} -ayadu."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Tirtir xogta adigoon tirtirin akoonkaaga"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Waxaad tirtiri kartaa qayb ka mid ah xogtaada adigoo haysta profile-kaaga Radar, RadarPoints iyo akoonkaaga."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Tirakoobka isticmaalka"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "App-ka gudihiisa, taabo {profile} xagga hoose ee shaashadda Guriga, kadibna hoosta {settings} dami {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Tani waxay tirtirtaa tirakoobka isticmaalka ee horay loogu diiwaangeliyay taleefankaaga, waxayna joojisaa ururin kale. Haddii taleefankaagu uusan khadka ku jirin, waa la tirtiraa isla marka uu khadka ku soo laabto."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Profile-kaaga Radar, RadarPoints iyo qaybaha kale ee app-ka saameyn kuma yeeshaan. Waxaan kaliya haynaa qoraal yar oo muujinaya inaad damisay tirakoobka isticmaalka (lambar doorasho ah, wax kale ma jiro), si doorashadaada loo ixtiraamo."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Si aad u joojiso digniinta furitaanka magaalo, isticmaal xiriirka joojinta ee ku jira email kasta oo digniin ah. Ama, app-ka gudihiisa, taabo magaalada aad isu diiwaangelisay kadibna taabo {stop}. Magaalo aad codsatay, taabo {requestRow}, kadibna taabo {remove} agtiisa hoosta {yourRequests}. Sidoo kale waxaad email u diri kartaa {email} adigoo ka diraya ciwaanka aad isku diiwaangelisay."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Joojintu waxay isla markiiba tirtirtaa diiwaangelintaada: ciwaanka email-kaaga, magaalada iyo faahfaahinta codsigaaga, iyo sidoo kale diiwaanka email-yada digniinta ee loo diray. Diiwaan gaaban oo loo isticmaalo xaddidaadda diiwaangelinta soo noqnoqota waxaa la hayn karaa ilaa 48 saacadood. Profile-kaaga Radar iyo RadarPoints saameyn kuma yeeshaan."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

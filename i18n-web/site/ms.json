@@ -2,7 +2,7 @@
   "language": "ms",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Anda boleh menarik balik makluman pelancaran dalam aplikasi, atau e-mel kami daripada alamat yang anda gunakan untuk mendaftar dan kami akan memadam pendaftaran bagi alamat itu. E-mel makluman pelancaran juga dipadam secara automatik, seperti yang diterangkan dalam {privacy} kami."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Padam data tanpa memadam akaun anda"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Anda boleh memadam sebahagian data anda dan mengekalkan profil Radar, RadarPoints dan akaun anda."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Statistik penggunaan"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Dalam aplikasi, ketik {profile} di bahagian bawah skrin Utama, kemudian di bawah {settings} matikan {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Ini memadam statistik penggunaan yang telah direkodkan untuk telefon anda dan menghentikan sebarang pengumpulan selanjutnya. Jika telefon anda di luar talian, ia dipadam sebaik sahaja telefon kembali dalam talian."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Profil Radar, RadarPoints dan bahagian lain aplikasi tidak terjejas. Kami hanya menyimpan nota minimum bahawa anda telah mematikan statistik penggunaan (nombor pilihan dan tiada yang lain), supaya pilihan anda dihormati."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Untuk menghentikan amaran pelancaran bandar, gunakan pautan pembatalan dalam mana-mana e-mel amaran. Atau, dalam aplikasi, ketik bandar yang anda daftarkan dan ketik {stop}. Untuk bandar yang anda minta, ketik {requestRow}, kemudian ketik {remove} di sebelahnya di bawah {yourRequests}. Anda juga boleh menghantar e-mel ke {email} daripada alamat yang anda gunakan untuk mendaftar."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Pembatalan memadam pendaftaran anda serta-merta: alamat e-mel anda, bandar dan butiran permintaan anda, bersama rekod e-mel amaran yang dihantar untuknya. Rekod ringkas yang digunakan untuk mengehadkan pendaftaran berulang mungkin disimpan sehingga 48 jam. Profil Radar dan RadarPoints anda tidak terjejas."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

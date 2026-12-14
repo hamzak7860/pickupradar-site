@@ -2,7 +2,7 @@
   "language": "fr",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Vous pouvez retirer une alerte de lancement dans l’application, ou nous écrire depuis l’adresse utilisée pour l’inscription, et nous supprimerons les inscriptions de cette adresse. Les e-mails d’alerte de lancement sont aussi supprimés automatiquement, comme l’explique notre {privacy}."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Supprimer des données sans supprimer votre compte"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Vous pouvez supprimer une partie de vos données et conserver votre profil Radar, vos RadarPoints et votre compte."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Statistiques d’utilisation"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Dans l’app, touchez {profile} en bas de l’écran d’accueil, puis, dans {settings}, désactivez {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Cela supprime les statistiques d’utilisation déjà enregistrées pour votre téléphone et arrête toute nouvelle collecte. Si votre téléphone est hors ligne, elles sont supprimées dès qu’il est de nouveau en ligne."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Votre profil Radar, vos RadarPoints et le reste de l’app ne sont pas concernés. Nous conservons seulement une note minimale indiquant que vous avez désactivé les statistiques d’utilisation (un numéro de choix et rien d’autre), afin que votre choix soit respecté."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Pour arrêter une alerte de lancement dans une ville, utilisez le lien d’annulation présent dans n’importe quel e-mail d’alerte. Ou, dans l’app, touchez la ville pour laquelle vous vous êtes inscrit, puis {stop}. Pour une ville que vous avez demandée, touchez {requestRow}, puis {remove} à côté de celle-ci sous {yourRequests}. Vous pouvez aussi écrire à {email} depuis l’adresse utilisée pour vous inscrire."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "L’annulation supprime immédiatement votre inscription : votre adresse e-mail, la ville et les détails de votre demande, ainsi que les traces des e-mails d’alerte envoyés pour celle-ci. Un bref enregistrement servant à limiter les inscriptions répétées peut être conservé jusqu’à 48 heures. Votre profil Radar et vos RadarPoints ne sont pas concernés."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

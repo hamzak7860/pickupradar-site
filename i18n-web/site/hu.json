@@ -2,7 +2,7 @@
   "language": "hu",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Az indulási értesítőt visszavonhatod az alkalmazásban, vagy írj nekünk arról a címről, amellyel feliratkoztál, és töröljük az adott cím feliratkozásait. Az indulási értesítők e-mail-címei automatikusan is törlődnek, ahogy az {privacy} leírja."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Adatok törlése a fiók törlése nélkül"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Törölheted az adataid egy részét, és megtarthatod a Radar-profilodat, a RadarPoints pontjaidat és a fiókodat."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Használati statisztika"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Az appban koppints a {profile} gombra a kezdőképernyő alján, majd a {settings} részben kapcsold ki a {usageStats} lehetőséget."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Ez törli a telefonodhoz már rögzített használati statisztikát, és leállítja a további gyűjtést. Ha a telefonod offline, a törlés azonnal megtörténik, amint újra online lesz."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "A Radar-profilodat, a RadarPoints pontjaidat és az app többi részét ez nem érinti. Csak egy minimális feljegyzést őrzünk arról, hogy kikapcsoltad a használati statisztikát (egy választási számot, semmi mást), hogy a döntésedet tiszteletben tartsuk."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Egy városi indulási értesítést bármelyik értesítő e-mailben található lemondási linkkel állíthatsz le. Vagy az appban koppints arra a városra, amelyre feliratkoztál, majd a {stop} gombra. Az általad kért városnál koppints a {requestRow} sorra, majd a {yourRequests} alatt a város melletti {remove} gombra. Írhatsz a(z) {email} címre is arról a címről, amellyel feliratkoztál."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "A lemondás azonnal törli a feliratkozásodat: az e-mail-címedet, a várost és a kérésed részleteit, a hozzá küldött értesítő e-mailek nyilvántartásával együtt. Az ismételt feliratkozások korlátozására szolgáló rövid feljegyzést legfeljebb 48 óráig őrizhetünk. A Radar-profilodat és a RadarPoints pontjaidat ez nem érinti."
     },
     "delete.deleted.title": {
       "en": "What is deleted",

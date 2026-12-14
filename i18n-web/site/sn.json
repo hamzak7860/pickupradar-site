@@ -2,7 +2,7 @@
   "language": "sn",
   "status": "machine",
   "machineTranslatedBy": "Claude Opus 5.5",
-  "machineTranslatedOn": "2026-11-27",
+  "machineTranslatedOn": "2026-12-14",
   "reviewedBy": "",
   "reviewedOn": "",
   "strings": {
@@ -669,6 +669,38 @@
     "delete.alerts.body": {
       "en": "You can withdraw a launch alert in the app, or email us from the address you signed up with and we will delete the sign-ups for that address. Launch-alert emails are also deleted automatically, as explained in our {privacy}.",
       "text": "Unogona kubvisa yambiro yekuvhurwa muapp, kana kutitumira email uchishandisa kero yawakanyoresa nayo uye tichadzima zvinyoreso zvekero iyoyo. Maemail eyambiro yekuvhurwa anodzimwawo otomatiki, sezvinotsanangurwa ne{privacy} yedu."
+    },
+    "delete.data.title": {
+      "en": "Delete data without deleting your account",
+      "text": "Dzima data usingadzime account yako"
+    },
+    "delete.data.intro": {
+      "en": "You can delete some of your data and keep your Radar profile, RadarPoints and account.",
+      "text": "Unogona kudzima imwe data yako uchichengeta Radar profile yako, RadarPoints ne account yako."
+    },
+    "delete.data.statsTitle": {
+      "en": "Usage statistics",
+      "text": "Nhamba dzekushandisa"
+    },
+    "delete.data.statsStep": {
+      "en": "In the app, tap {profile} at the bottom of the Home screen, then under {settings} switch off {usageStats}.",
+      "text": "Muapp, baya {profile} pazasi pescreen yeHome, wobva pasi pe{settings} wadzima {usageStats}."
+    },
+    "delete.data.statsEffect": {
+      "en": "This deletes the usage statistics already recorded for your phone and stops any further collection. If your phone is offline, they are deleted as soon as it is back online.",
+      "text": "Izvi zvinodzima nhamba dzekushandisa dzakatonyorwa nokuda kwefoni yako uye zvinomisa kumwe kuunganidza. Kana foni yako isiri painternet, dzinodzimwa pakarepo kana yadzoka painternet."
+    },
+    "delete.data.statsKept": {
+      "en": "Your Radar profile, RadarPoints and the rest of the app are not affected. We keep only a minimal note that you switched usage statistics off (a choice number and nothing else), so that your choice is respected.",
+      "text": "Radar profile yako, RadarPoints nezvimwe zvikamu zveapp hazvikanganiswi. Tinochengeta chete katsamba kadiki kanoti wakadzima nhamba dzekushandisa (nhamba yesarudzo chete, hapana chimwe), kuitira kuti sarudzo yako iremekedzwe."
+    },
+    "delete.data.alertsStep": {
+      "en": "To stop a city launch alert, use the cancel link in any alert email. Or, in the app, tap the city you signed up for and tap {stop}. For a city you requested, tap {requestRow}, then tap {remove} next to it under {yourRequests}. You can also email {email} from the address you signed up with.",
+      "text": "Kumisa yambiro yekuvhurwa muguta, shandisa link yekukanzura iri mu-email ipi neipi yeyambiro. Kana kuti, muapp, baya guta rawakanyoresera wobaya {stop}. Kuguta rawakakumbira, baya {requestRow}, wobva wabaya {remove} padivi paro pasi pe{yourRequests}. Unogonawo kutumira email ku{email} uchibva pakero yawakanyoresa nayo."
+    },
+    "delete.data.alertsEffect": {
+      "en": "Cancelling deletes your sign-up straight away: your email address, the city and the details of your request, together with the records of alert emails sent for it. A short record used to limit repeated sign-ups may be kept for up to 48 hours. Your Radar profile and RadarPoints are not affected.",
+      "text": "Kukanzura kunodzima kunyoresa kwako pakarepo: kero yako ye-email, guta uye ruzivo rwechikumbiro chako, pamwe chete nemarekodhi ema-email eyambiro akatumirwa nokuda kwacho. Rekodhi pfupi inoshandiswa kudzikamisa kunyoresa kunodzokororwa inogona kuchengetwa kusvika maawa 48. Radar profile yako neRadarPoints hazvikanganiswi."
     },
     "delete.deleted.title": {
       "en": "What is deleted",
