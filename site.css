@@ -910,6 +910,28 @@ body.page-home #live-preview {
 
 .w-footer .w-brand:hover { text-decoration: none; }
 
+.w-footer .w-footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0 0;
+}
+
+.w-footer .w-footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--w-line-2);
+  border-radius: 999px;
+  color: var(--w-mist);
+}
+
+.w-footer .w-footer-social a:hover { color: var(--w-radar); border-color: var(--w-radar); text-decoration: none; }
+
+.w-footer-social svg { display: block; width: 20px; height: 20px; fill: currentColor; }
+
 .w-footer-small {
   margin-top: 40px;
   padding-top: 20px;
