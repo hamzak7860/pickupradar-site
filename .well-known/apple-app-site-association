@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "3B82CKW9WX.com.pickupradar.app"
+        ],
+        "components": [
+          {
+            "/": "/v/?*",
+            "comment": "Shared venue pages open in the PickupRadar app when it is installed."
+          }
+        ]
+      }
+    ]
+  }
+}

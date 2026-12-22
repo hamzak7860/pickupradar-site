@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pickupradar.app",
+      "sha256_cert_fingerprints": [
+        "75:F4:1A:A5:28:C0:31:96:21:FE:B5:A3:A7:C8:4F:D2:38:17:F2:DA:28:58:12:CC:E1:51:BC:B3:BC:56:39:69",
+        "E7:B5:0F:FB:6D:8A:C6:90:6B:CF:98:AC:21:E3:8E:E2:77:00:7A:71:1C:0C:88:75:49:13:9D:3A:13:47:7A:67",
+        "AA:13:E3:6A:AE:36:33:93:CC:CD:98:D7:94:2F:CA:27:DC:FD:91:8D:BF:79:A7:80:BC:01:FD:AE:9B:EB:C5:50"
+      ]
+    }
+  }
+]
