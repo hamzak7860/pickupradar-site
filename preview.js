@@ -1963,6 +1963,12 @@ function mountPickupRadarPreview(container, options) {
       '<p class="missing-venue-title">' + escapeHtml(t('missing.title', "Can't find it?")) + '</p>' +
       '<div class="missing-venue-form">' +
       '<p class="missing-venue-reward">' + isolateRpAmounts(escapeHtml(t('missing.rewardHint', 'Approved pickup point suggestions earn +20 RP.'))) + '</p>' +
+      // App: the Google place search comes first, then "Or enter manually". On the website
+      // it only opens "Get the app" (no Google search from the website).
+      '<input type="text" class="missing-venue-input missing-venue-place" data-suggestion-place readonly dir="auto" placeholder="' +
+      escapeHtml(cityText('report.search.placeholder', 'Name, area or postcode')) + '" aria-label="' +
+      escapeHtml(cityText('report.search.placeholder', 'Name, area or postcode')) + '" aria-haspopup="dialog" autocomplete="off" data-lpignore="true" />' +
+      '<p class="missing-venue-manual-heading">' + escapeHtml(t('missing.manualHeading', 'Or enter manually')) + '</p>' +
       '<input type="text" class="missing-venue-input" data-suggestion-name dir="auto" placeholder="' + escapeHtml(t('missing.name', 'Venue name')) + '" aria-label="' + escapeHtml(t('missing.name', 'Venue name')) + '" value="' +
       escapeHtml(suggestionVenueName) +
       '" autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true" />' +
@@ -2006,6 +2012,16 @@ function mountPickupRadarPreview(container, options) {
         if (first) first.focus({ preventScroll: true });
       });
       return;
+    }
+
+    const placeInput = container.querySelector('[data-suggestion-place]');
+    if (placeInput) {
+      placeInput.addEventListener('click', () => openDownloadModal(placeInput));
+      placeInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Tab' || event.key === 'Shift' || event.key === 'Escape') return;
+        event.preventDefault();
+        openDownloadModal(placeInput);
+      });
     }
 
     const nameInput = container.querySelector('[data-suggestion-name]');

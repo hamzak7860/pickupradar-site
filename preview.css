@@ -2926,3 +2926,14 @@
 .report-submit-btn:disabled {
   cursor: default;
 }
+
+/* Suggest pickup point: the app's place search (opens "Get the app" here), then "Or enter manually". */
+.missing-venue-place {
+  cursor: pointer;
+}
+.missing-venue-manual-heading {
+  margin: 16px 0 4px;
+  color: #a8bed1;
+  font-size: 12px;
+  font-weight: 800;
+}
