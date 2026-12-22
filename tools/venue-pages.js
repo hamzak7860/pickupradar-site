@@ -27,7 +27,7 @@
  *   --from     read venues from a JSON file (an array of venue rows) instead.
  *   --only     only write pages for these venue ids (the others are still used
  *              to tell same-name venues apart, as in the app).
- *   --city     a live city (repeatable). Default: the live cities in preview.js (SITE_CITIES).
+ *   --city     a live city (repeatable). Default: this website's live cities in preview.js (SITE_CONFIGS).
  *   --images   also draw card.jpg with Playwright (npm install playwright).
  *              Without it, existing images are kept and new venues get none.
  *   --prune    with --fetch and no --only: delete pages of venues that are no
@@ -74,13 +74,14 @@ function args() {
   return out;
 }
 
+// The live cities of this website: preview.js holds the settings of both websites, by address.
 function liveCities() {
-  const src = fs.readFileSync(path.join(SITE, 'preview.js'), 'utf8');
-  const m = src.match(/const SITE_CITIES = (\[[^\]]*\]);/);
-  if (!m) throw new Error('Could not find SITE_CITIES in preview.js');
-  const list = vm.runInNewContext(m[1]);
-  if (!Array.isArray(list) || !list.length) throw new Error('SITE_CITIES is empty');
-  return list.map(String);
+  const src = fs.readFileSync(path.join(SITE, 'preview.js'), 'utf8').replace(/\r\n/g, '\n');
+  const m = src.match(/const SITE_CONFIGS = (\{[\s\S]*?\n  \});/);
+  if (!m) throw new Error('Could not find SITE_CONFIGS in preview.js');
+  const site = Object.values(vm.runInNewContext('(' + m[1] + ')')).find((config) => config.origin === ORIGIN);
+  if (!site || !Array.isArray(site.cities) || !site.cities.length) throw new Error('No live cities for ' + ORIGIN + ' in preview.js');
+  return site.cities.map(String);
 }
 
 // Write only when the content changes, so unchanged pages are not touched.

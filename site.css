@@ -1565,7 +1565,7 @@ body.page-live-preview #livePreview {
 .w-signal-ui { min-width: 0; }
 .w-signal-ui .w-pill,
 .w-signal .w-h3 { white-space: normal; max-width: 100%; min-width: 0; overflow-wrap: anywhere; }
-.w-display, .w-h2, .w-h3, .w-lede, .w-text { overflow-wrap: break-word; }
+.w-display, .w-h2, .w-h3, .w-lede, .w-text, .w-doc { overflow-wrap: break-word; }
 .w-ledger li > span:first-child { min-width: 0; overflow-wrap: anywhere; }
 /* Keep amounts such as "+10 RP" on one line. */
 bdi { white-space: nowrap; }
