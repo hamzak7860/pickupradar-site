@@ -8,11 +8,11 @@
  * files hold exactly the app's strings. Missing keys fall back to English at runtime,
  * the same as the app.
  *
- * Usage (from the pickupradar-site folder):
+ * Usage (from the website folder):
  *   node tools/build-translations.js                 build with the default commit
  *   node tools/build-translations.js --check         exit 1 if any i18n file differs from a fresh build
  *   node tools/build-translations.js --commit <sha>  build from another app commit
- *   node tools/build-translations.js --app <path>    app repo location (default ../pickupradar-app)
+ *   node tools/build-translations.js --app <path>    app repo location (default ../pickupradar-android)
  */
 'use strict';
 
@@ -21,11 +21,11 @@ const path = require('path');
 const vm = require('vm');
 const { execFileSync } = require('child_process');
 
-const DEFAULT_COMMIT = 'ad1c900';
+const DEFAULT_COMMIT = 'c096956'; // app 1.0.3 (release-1.0.3-android)
 const OUTPUT_DIR = path.resolve(__dirname, '..', 'i18n');
 
 function parseArgs(argv) {
-  const args = { commit: DEFAULT_COMMIT, app: path.resolve(__dirname, '..', '..', 'pickupradar-app'), check: false };
+  const args = { commit: DEFAULT_COMMIT, app: path.resolve(__dirname, '..', '..', 'pickupradar-android'), check: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--check') args.check = true;

@@ -2721,3 +2721,208 @@
 @media (prefers-reduced-motion: reduce) {
   .share-toast { transition: none; }
 }
+
+/* ---- App 1.0.3 (21 Dec 2026) ---- */
+
+/* Report wait search: the clear button inside the box (app: close-circle, 44 wide). */
+.report-search-input-wrap {
+  position: relative;
+}
+.report-search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
+.report-search-input-wrap.has-clear .report-search-input {
+  padding-right: 44px;
+}
+.report-search-clear {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: none;
+  color: #89a0b8;
+  cursor: pointer;
+  padding: 0;
+}
+.report-search-clear.hidden {
+  display: none;
+}
+.phone-screen[dir="rtl"] .report-search-input-wrap.has-clear .report-search-input {
+  padding-right: 14px;
+  padding-left: 44px;
+}
+.phone-screen[dir="rtl"] .report-search-clear {
+  right: auto;
+  left: 0;
+}
+
+/* Tutorial, last slide: "Try a practice report" above Continue. */
+.onb-actions {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.onb-secondary {
+  width: 100%;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background: #12324a;
+  border: 1px solid #2d5876;
+  color: #f6faff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.onb-secondary svg {
+  flex-shrink: 0;
+  color: #f2c46b;
+}
+.onb-secondary.hidden {
+  display: none;
+}
+
+/* How it works: the two buttons side by side, the second moves below when there is no room. */
+.how-buttons-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+}
+.how-buttons-row.hidden {
+  display: none;
+}
+.how-btn {
+  min-height: 40px;
+  max-width: 100%;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #12324a;
+  border: 1px solid #2d5876;
+  color: #f6faff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+/* Practice report (app: PracticeReportScreen). */
+.practice-screen {
+  position: relative;
+  background: #071018;
+}
+.practice-scroll {
+  padding: 0 20px 24px;
+}
+.practice-title {
+  color: #f6faff;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 900;
+  margin: 10px 0 0;
+}
+.practice-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: #2e2512;
+  border: 1px solid #6b5424;
+  color: #f6e3b8;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+}
+.practice-banner-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  color: #f2c46b;
+}
+.practice-venue {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 20px;
+  background: #0e1822;
+  border: 1px solid #182837;
+}
+.practice-venue-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  background: #10202d;
+  color: #8fb5d7;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.practice-venue-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.practice-venue-name {
+  color: #f6faff;
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 800;
+}
+.practice-venue-area {
+  color: #89a0b8;
+  font-size: 14px;
+  margin-top: 2px;
+}
+.practice-complete {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 0 28px;
+  text-align: center;
+}
+.practice-complete-icon {
+  display: inline-flex;
+  color: #8be6ae;
+}
+.practice-complete-title {
+  margin: 0;
+  color: #f6faff;
+  font-size: 26px;
+  font-weight: 900;
+}
+.practice-complete-body {
+  margin: 0;
+  color: #bfd0e0;
+  font-size: 16px;
+  line-height: 23px;
+}
+.practice-footer {
+  flex-shrink: 0;
+  padding: 0 20px 16px;
+}
+.report-submit-btn.disabled,
+.report-submit-btn:disabled {
+  cursor: default;
+}

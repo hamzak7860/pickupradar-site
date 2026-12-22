@@ -351,7 +351,7 @@
   if (!document.body.hasAttribute('data-site-i18n-page')) return;
 
   var STORAGE_KEY = 'pickupradar_language_v1';
-  var I18N_VERSION = '5dcfec4';
+  var I18N_VERSION = 'c096956';
   var CC = window.PickupRadarLogic && window.PickupRadarLogic.countryConfig;
   var RTL = (CC && CC.RTL_LANGUAGE_CODES) || ['ur', 'ar', 'fa', 'ps', 'prs'];
   var LANGUAGE_ENTRIES = CC && CC.getAllLanguageEntries

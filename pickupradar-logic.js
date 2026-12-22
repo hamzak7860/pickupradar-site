@@ -1,16 +1,16 @@
 /*
  * pickupradar-logic.js — GENERATED FILE, DO NOT EDIT BY HAND.
  *
- * The PickupRadar mobile app's own venue display, prediction, wait-colour and
- * city/country modules, bundled for the website preview.
+ * The PickupRadar mobile app's own venue display, prediction, wait-colour,
+ * city/country, search-ranking and tab-layout modules, bundled for the website preview.
  *
- * Source:   pickupradar-app @ bd8bb9f657d37d928929fcf490a1a3923111cc27
- * Files:    lib/countryConfig.ts, lib/geo.ts, lib/liveCitySelection.ts, lib/waitColors.ts, lib/venuePrediction.ts, lib/venueDisplay.ts
- * Compiler: TypeScript 5.9.3 (transpileModule, CommonJS, ES2019)
- * Rebuild:  node tools/build-logic.js --commit bd8bb9f
+ * Source:   pickupradar-app @ c096956b4aff43124ecabcecaebdae553a118a3d
+ * Files:    lib/countryConfig.ts, lib/geo.ts, lib/liveCitySelection.ts, lib/waitColors.ts, lib/venuePrediction.ts, lib/venueDisplay.ts, lib/venueSearchRank.ts, lib/adaptiveRowLayout.ts
+ * Compiler: TypeScript 6.0.3 (transpileModule, CommonJS, ES2019)
+ * Rebuild:  node tools/build-logic.js --commit c096956
  * Check:    node tools/build-logic.js --check
  *
- * Exposes window.PickupRadarLogic = { commit, countryConfig, geo, liveCitySelection, waitColors, venuePrediction, venueDisplay }.
+ * Exposes window.PickupRadarLogic = { commit, countryConfig, geo, liveCitySelection, waitColors, venuePrediction, venueDisplay, venueSearchRank, adaptiveRowLayout }.
  */
 (function (global) {
   'use strict';
@@ -4334,14 +4334,263 @@
     }
   };
 
+  // ---- lib/venueSearchRank.ts ----
+  defs["./venueSearchRank"] = function (exports, require, module) {
+    "use strict";
+    // Typed venue search ranking (1.0.3, R037).
+    //
+    // When a driver types a search on Report wait, venue NAMES decide the order:
+    //   0. the name is exactly the query,
+    //   1. the name begins with the query,
+    //   2. the name contains the query,
+    //   3. only another field matches (brand, branch, area, street, ZIP code or postcode).
+    // Distance decides the order inside each group; without a location the order falls
+    // back to name, then id, so it never changes between renders.
+    // Matching other fields is unchanged: this only orders results, it never removes one.
+    Object.defineProperty(exports, "__esModule", { value: true });
+    exports.foldAccents = foldAccents;
+    exports.normaliseSearchText = normaliseSearchText;
+    exports.compactSearchText = compactSearchText;
+    exports.venueNameMatchTier = venueNameMatchTier;
+    exports.rankTypedVenueSearch = rankTypedVenueSearch;
+    // Accented letters are matched without their accents (1.0.3 audit): "caffe nero"
+    // finds "Caffè Nero" and "andale" finds "Ándale Market". Before, the accented letter
+    // was deleted ("caff nero"), so a search typed without accents found nothing.
+    // NFD splits "è" into "e" plus a combining accent, which is then removed; letters
+    // that don't split that way are mapped below. Falls back safely if normalize()
+    // is unavailable.
+    const COMBINING_MARKS = /[\u0300-\u036f]/g;
+    // Lower-case accented letters and their plain letters, position by position.
+    const ACCENTED = 'àáâãäåāăąçćčďèéêëēėęěìíîïīįñńňòóôõöōőùúûüūůűųýÿźżžśšşťřŕľĺğţșțǎǐǒǔ';
+    const PLAIN = 'aaaaaaaaacccdeeeeeeeeiiiiiinnnooooooouuuuuuuuyyzzzssstrrllgtstaiou';
+    const LETTER_FOLDS = {
+        'æ': 'ae', 'œ': 'oe', 'ø': 'o', 'ß': 'ss', 'ł': 'l', 'đ': 'd', 'ð': 'd', 'þ': 'th', 'ı': 'i',
+    };
+    for (let i = 0; i < ACCENTED.length; i += 1) {
+        LETTER_FOLDS[ACCENTED[i]] = PLAIN[i];
+    }
+    const LETTER_FOLD_PATTERN = new RegExp(`[${Object.keys(LETTER_FOLDS).join('')}]`, 'g');
+    // Expects lower-case text (normaliseSearchText lower-cases first).
+    function foldAccents(value) {
+        let folded = value.replace(LETTER_FOLD_PATTERN, (letter) => { var _a; return (_a = LETTER_FOLDS[letter]) !== null && _a !== void 0 ? _a : letter; });
+        try {
+            if (typeof folded.normalize === 'function') {
+                folded = folded.normalize('NFD').replace(COMBINING_MARKS, '');
+            }
+        }
+        catch {
+            // Keep the table-folded text.
+        }
+        return folded;
+    }
+    // Same normalisation the Report wait search uses for matching and ranking.
+    function normaliseSearchText(value) {
+        return foldAccents(value.toLowerCase()).replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
+    }
+    function compactSearchText(value) {
+        return normaliseSearchText(value).replace(/\s+/g, '');
+    }
+    function venueNameMatchTier(name, query) {
+        const normalisedQuery = normaliseSearchText(query);
+        const compactQuery = compactSearchText(query);
+        if (!normalisedQuery && !compactQuery) {
+            return 3;
+        }
+        const normalisedName = normaliseSearchText(String(name !== null && name !== void 0 ? name : ''));
+        const compactName = compactSearchText(String(name !== null && name !== void 0 ? name : ''));
+        if (!normalisedName && !compactName) {
+            return 3;
+        }
+        if ((normalisedQuery && normalisedName === normalisedQuery) || (compactQuery && compactName === compactQuery)) {
+            return 0;
+        }
+        if ((normalisedQuery && normalisedName.startsWith(normalisedQuery)) || (compactQuery && compactName.startsWith(compactQuery))) {
+            return 1;
+        }
+        if ((normalisedQuery && normalisedName.includes(normalisedQuery)) || (compactQuery && compactName.includes(compactQuery))) {
+            return 2;
+        }
+        return 3;
+    }
+    // Returns a NEW array; the input is never mutated. distanceOf returns miles, or
+    // null when the driver's location or the venue's coordinates are unknown.
+    function rankTypedVenueSearch(venues, query, distanceOf) {
+        const decorated = venues.map((venue) => {
+            var _a;
+            const distance = distanceOf ? distanceOf(venue) : null;
+            return {
+                venue,
+                tier: venueNameMatchTier(venue.name, query),
+                distance: typeof distance === 'number' && Number.isFinite(distance) ? distance : null,
+                sortName: String((_a = venue.name) !== null && _a !== void 0 ? _a : ''),
+            };
+        });
+        decorated.sort((a, b) => {
+            if (a.tier !== b.tier) {
+                return a.tier - b.tier;
+            }
+            if (a.distance !== null && b.distance !== null) {
+                if (a.distance !== b.distance) {
+                    return a.distance - b.distance;
+                }
+            }
+            else if (a.distance !== null || b.distance !== null) {
+                // A venue with a known distance comes before one without.
+                return a.distance !== null ? -1 : 1;
+            }
+            const nameDiff = a.sortName.localeCompare(b.sortName);
+            if (nameDiff !== 0) {
+                return nameDiff;
+            }
+            return a.venue.id.localeCompare(b.venue.id);
+        });
+        return decorated.map((item) => item.venue);
+    }
+  };
+
+  // ---- lib/adaptiveRowLayout.ts ----
+  defs["./adaptiveRowLayout"] = function (exports, require, module) {
+    "use strict";
+    // R063 (1.0.3): layout plan for a row of equal buttons with translated labels
+    // (Home filters, Leaderboard period selector).
+    //
+    // Order of preference, so languages that fit today look exactly the same:
+    //   1. equal widths (today's layout) when every label fits on one line, or when
+    //      labels with spaces fit by wrapping between words (icons stay aligned);
+    //   2. unequal widths: long labels borrow spare width from short ones;
+    //   3. the same with text at no less than 90% of its size;
+    //   4. labels with spaces wrap between words (two lines at most), at 100% then 90%;
+    //   5. fallback grid (Home: two rows of two), then one button per row;
+    //   6. last resort (only with the very largest accessibility text): one button
+    //      per row, and a label may shrink further rather than break inside a word.
+    // Buttons are never narrower than minItemWidth (Home: 48). A word is never split. Widths come from measuring the real text on the phone,
+    // so this works for every script, screen width and text size.
+    // Pure functions only (unit-tested in scripts/__tests__/release-1.0.3-adaptive-rows.test.js).
+    Object.defineProperty(exports, "__esModule", { value: true });
+    exports.ADAPTIVE_MIN_SCALE = void 0;
+    exports.equalRowPlan = equalRowPlan;
+    exports.twoLineWidth = twoLineWidth;
+    exports.waterFillWidths = waterFillWidths;
+    exports.planAdaptiveRow = planAdaptiveRow;
+    exports.ADAPTIVE_MIN_SCALE = 0.9;
+    /** Equal-widths plan (today's layout); also used until measurements arrive. */
+    function equalRowPlan(count) {
+        return {
+            mode: 'equal',
+            widths: null,
+            scale: 1,
+            lines: Array.from({ length: count }, () => 1),
+            columns: count,
+            anyTwoLines: false,
+            shrinkToFit: false,
+        };
+    }
+    /** Narrowest width that fits the words on two lines (balanced split). */
+    function twoLineWidth(words, spaceWidth) {
+        var _a;
+        if (words.length <= 1) {
+            return (_a = words[0]) !== null && _a !== void 0 ? _a : 0;
+        }
+        const lineWidth = (part) => part.reduce((sum, w) => sum + w, 0) + spaceWidth * Math.max(0, part.length - 1);
+        let best = Infinity;
+        for (let k = 1; k < words.length; k += 1) {
+            best = Math.min(best, Math.max(lineWidth(words.slice(0, k)), lineWidth(words.slice(k))));
+        }
+        return best;
+    }
+    /**
+     * Widths that add up to `total`, each at least its need, as equal as possible:
+     * short labels share the spare width evenly, long labels keep what they need.
+     */
+    function waterFillWidths(needs, total) {
+        const sorted = [...needs].sort((a, b) => b - a);
+        let remaining = total;
+        let count = needs.length;
+        let level = total / Math.max(1, count);
+        for (const need of sorted) {
+            level = remaining / count;
+            if (need <= level) {
+                break;
+            }
+            remaining -= need;
+            count -= 1;
+            level = count > 0 ? remaining / count : need;
+        }
+        return needs.map((need) => Math.max(need, level));
+    }
+    function sum(values) {
+        return values.reduce((total, value) => total + value, 0);
+    }
+    function planAdaptiveRow(input) {
+        var _a, _b, _c;
+        const { available, gap, chipExtra, labels, spaceWidth, gridColumns } = input;
+        const minScale = (_a = input.minScale) !== null && _a !== void 0 ? _a : exports.ADAPTIVE_MIN_SCALE;
+        const slack = (_b = input.slack) !== null && _b !== void 0 ? _b : 2;
+        const minItemWidth = (_c = input.minItemWidth) !== null && _c !== void 0 ? _c : 0;
+        const n = labels.length;
+        if (n === 0 || !(available > 0) || labels.some((label) => !(label.full > 0))) {
+            return equalRowPlan(n);
+        }
+        const rowSpace = available - gap * (n - 1);
+        const textWidth = (i, scale) => labels[i].full * scale + chipExtra + slack;
+        const single = (i, scale) => Math.max(minItemWidth, textWidth(i, scale));
+        const wrapped = (i, scale) => labels[i].words.length > 1
+            ? Math.max(minItemWidth, twoLineWidth(labels[i].words, spaceWidth) * scale + chipExtra + slack)
+            : single(i, scale);
+        const indexes = labels.map((_, i) => i);
+        const linesFor = (widths, scale) => indexes.map((i) => (textWidth(i, scale) <= widths[i] + 0.01 ? 1 : 2));
+        const plan = (mode, widths, scale, lines, columns, shrinkToFit = false) => ({ mode, widths, scale, lines, columns, anyTwoLines: lines.some((l) => l > 1), shrinkToFit });
+        // 1. Today's layout, on one line, or wrapping between words.
+        const equalWidth = rowSpace / n;
+        if (indexes.every((i) => single(i, 1) <= equalWidth)) {
+            return equalRowPlan(n);
+        }
+        if (indexes.every((i) => wrapped(i, 1) <= equalWidth)) {
+            return plan('equal', null, 1, indexes.map((i) => (textWidth(i, 1) <= equalWidth ? 1 : 2)), n);
+        }
+        // 2-3. One line each, borrowing spare width; then at 90%.
+        for (const scale of [1, minScale]) {
+            const needs = indexes.map((i) => single(i, scale));
+            if (sum(needs) <= rowSpace) {
+                return plan('flexible', waterFillWidths(needs, rowSpace), scale, indexes.map(() => 1), n);
+            }
+        }
+        // 4. Wrap multi-word labels between words.
+        for (const scale of [1, minScale]) {
+            const needs = indexes.map((i) => wrapped(i, scale));
+            if (sum(needs) <= rowSpace) {
+                const widths = waterFillWidths(needs, rowSpace);
+                return plan('flexible', widths, scale, linesFor(widths, scale), n);
+            }
+        }
+        // 5. Fallback grid, then one button per row.
+        const columnOptions = Array.from(new Set([Math.max(1, Math.min(gridColumns, n)), 1]));
+        // Rounded down so the cells never wrap early because of fractional points.
+        const cellsFor = (columns) => indexes.map(() => Math.floor((available - gap * (columns - 1)) / columns));
+        for (const columns of columnOptions) {
+            const cellWidths = cellsFor(columns);
+            for (const scale of [1, minScale]) {
+                if (indexes.every((i) => wrapped(i, scale) <= cellWidths[i])) {
+                    return plan('grid', cellWidths, scale, linesFor(cellWidths, scale), columns);
+                }
+            }
+        }
+        // 6. Last resort: the very largest accessibility text.
+        const widest = cellsFor(1);
+        return plan('grid', widest, minScale, linesFor(widest, minScale), 1, true);
+    }
+  };
+
   var api = Object.freeze({
-    commit: "bd8bb9f657d37d928929fcf490a1a3923111cc27",
+    commit: "c096956b4aff43124ecabcecaebdae553a118a3d",
     countryConfig: req("./countryConfig"),
     geo: req("./geo"),
     liveCitySelection: req("./liveCitySelection"),
     waitColors: req("./waitColors"),
     venuePrediction: req("./venuePrediction"),
     venueDisplay: req("./venueDisplay"),
+    venueSearchRank: req("./venueSearchRank"),
+    adaptiveRowLayout: req("./adaptiveRowLayout"),
   });
   global.PickupRadarLogic = api;
   if (typeof module === 'object' && module && module.exports) module.exports = api;

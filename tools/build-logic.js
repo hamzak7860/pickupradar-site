@@ -6,11 +6,12 @@
  * Source files are read from a COMMITTED app revision with `git show`, never
  * from the app's working tree, so unfinished local work is never included.
  *
- * Usage (from the pickupradar-site folder):
+ * Usage (from the website folder):
  *   node tools/build-logic.js                 build with the defaults below
  *   node tools/build-logic.js --check         rebuild in memory; exit 1 if pickupradar-logic.js differs
  *   node tools/build-logic.js --commit <sha>  build from another app commit
- *   node tools/build-logic.js --app <path>    app repo location (default ../pickupradar-app)
+ *   node tools/build-logic.js --app <path>    app repo location (default ../pickupradar-android, the
+ *                                             same app code as ../pickupradar-ios)
  *
  * Output is deterministic: it depends only on the source files at the given
  * commit, the TypeScript version in the app's node_modules and the options below.
@@ -21,7 +22,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-const DEFAULT_COMMIT = 'bd8bb9f';
+const DEFAULT_COMMIT = 'c096956'; // app 1.0.3 (release-1.0.3-android)
 const OUTPUT_FILE = path.resolve(__dirname, '..', 'pickupradar-logic.js');
 
 // Bundled modules, in load order. Keys are the ids used by the app's imports.
@@ -32,6 +33,8 @@ const MODULES = [
   { id: './waitColors', file: 'lib/waitColors.ts', exportAs: 'waitColors' },
   { id: './venuePrediction', file: 'lib/venuePrediction.ts', exportAs: 'venuePrediction' },
   { id: './venueDisplay', file: 'lib/venueDisplay.ts', exportAs: 'venueDisplay' },
+  { id: './venueSearchRank', file: 'lib/venueSearchRank.ts', exportAs: 'venueSearchRank' },
+  { id: './adaptiveRowLayout', file: 'lib/adaptiveRowLayout.ts', exportAs: 'adaptiveRowLayout' },
 ];
 
 const COMPILER_OPTIONS = {
@@ -52,7 +55,7 @@ const FORBIDDEN_PATTERNS = [
 ];
 
 function parseArgs(argv) {
-  const args = { commit: DEFAULT_COMMIT, app: path.resolve(__dirname, '..', '..', 'pickupradar-app'), check: false };
+  const args = { commit: DEFAULT_COMMIT, app: path.resolve(__dirname, '..', '..', 'pickupradar-android'), check: false };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--check') args.check = true;
@@ -147,8 +150,8 @@ function build(args) {
     '/*\n' +
     ' * pickupradar-logic.js — GENERATED FILE, DO NOT EDIT BY HAND.\n' +
     ' *\n' +
-    ' * The PickupRadar mobile app\'s own venue display, prediction, wait-colour and\n' +
-    ' * city/country modules, bundled for the website preview.\n' +
+    ' * The PickupRadar mobile app\'s own venue display, prediction, wait-colour,\n' +
+    ' * city/country, search-ranking and tab-layout modules, bundled for the website preview.\n' +
     ' *\n' +
     ' * Source:   pickupradar-app @ ' + fullCommit + '\n' +
     ' * Files:    ' + MODULES.map((m) => m.file).join(', ') + '\n' +

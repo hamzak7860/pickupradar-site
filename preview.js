@@ -38,6 +38,11 @@ const PR_ICONS = {
   'close-circle':
     '<circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="m9 9 6 6M15 9l-6 6"/>',
   'arrow-up': '<path fill="currentColor" d="M11 20V7.4l-5.6 5.7L4 11.7 12 3.6l8 8.1-1.4 1.4L13 7.4V20z"/>',
+  // App: Ionicons school-outline (practice report) and checkmark-circle (practice complete).
+  school:
+    '<path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M2.6 9.2 12 4.8l9.4 4.4L12 13.6z"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M6.4 11.2v4.5c1.5 1.4 3.4 2.2 5.6 2.2s4.1-.8 5.6-2.2v-4.5M21.4 9.2v5.2"/>',
+  'checkmark-circle':
+    '<circle cx="12" cy="12" r="10" fill="currentColor"/><path fill="none" stroke="#071018" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m7.4 12.4 3.1 3.1 6.1-6.4"/>',
   cloud:
     '<path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M7.2 17.2h9.2a3.6 3.6 0 0 0 .4-7.2 4.6 4.6 0 0 0-8.8-1.2A3.2 3.2 0 0 0 7.2 17.2zM5 19.4l14-12"/>',
 };
@@ -79,7 +84,10 @@ const PREVIEW_MARKUP = `
               <button type="button" class="onb-dot" data-onb-dot="1" aria-label="Slide 2 of 3" data-web-aria="aria.slide" data-web-number="2" data-web-total="3"></button>
               <button type="button" class="onb-dot" data-onb-dot="2" aria-label="Slide 3 of 3" data-web-aria="aria.slide" data-web-number="3" data-web-total="3"></button>
             </div>
-            <button type="button" class="onb-primary" data-onb-next>Next</button>
+            <div class="onb-actions">
+              <button type="button" class="onb-secondary hidden" data-onb-practice>${prIcon('school', 18)}<span data-i18n="onboarding.practice">Try a practice report</span></button>
+              <button type="button" class="onb-primary" data-onb-next>Next</button>
+            </div>
           </div>
         </div>
         <div data-screen="location-intro" class="screen hidden onboarding-screen">
@@ -103,7 +111,7 @@ const PREVIEW_MARKUP = `
               <div class="city-pill-row">
                 <button type="button" data-city-pill class="city-pill-btn" aria-label="Browse cities" data-i18n-aria="city.title">
                   ${prIcon('location', 13)}
-                  <span data-city-name>Milton Keynes</span>
+                  <span data-city-name>Chicago</span>
                   ${prIcon('chevron', 12)}
                 </button>
                 <span class="city-pill-spacer"></span>
@@ -145,7 +153,6 @@ const PREVIEW_MARKUP = `
               <p id="helpSheetTitle" class="help-sheet-title" data-i18n="home.help">Help</p>
               <button type="button" class="help-sheet-row" data-how-it-works data-i18n="home.help.howItWorks">How it works</button>
               <a class="help-sheet-row" data-support href="support.html" data-i18n="home.help.support">Support</a>
-              <button type="button" class="help-sheet-row hidden" data-tutorial-replay data-i18n="how.tutorial.replay">View tutorial again</button>
               <button type="button" class="help-sheet-close" data-help-close data-i18n="common.close">Close</button>
             </div>
           </div>
@@ -179,7 +186,10 @@ const PREVIEW_MARKUP = `
               <p class="report-screen-subtitle" data-i18n="report.choosePickup">Choose a pickup point.</p>
               <div class="report-search-box">
                 <label class="report-search-label" id="reportSearchLabel" data-i18n="report.search.label">Search pickup points</label>
-                <input data-search-input class="report-search-input" type="search" dir="auto" aria-labelledby="reportSearchLabel" placeholder="Name, area or postcode" data-i18n-placeholder="report.search.placeholder" autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true" />
+                <div class="report-search-input-wrap">
+                  <input data-search-input class="report-search-input" type="search" dir="auto" aria-labelledby="reportSearchLabel" placeholder="Name, area or postcode" data-i18n-placeholder="report.search.placeholder" autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true" />
+                  <button type="button" class="report-search-clear hidden" data-search-clear aria-label="Clear search" data-i18n-aria="report.search.clear">${prIcon('close-circle', 20)}</button>
+                </div>
                 <p class="report-search-hint hidden" data-search-empty data-i18n="report.search.noResults">No pickup points found</p>
               </div>
               <div data-missing-zero></div>
@@ -189,6 +199,7 @@ const PREVIEW_MARKUP = `
             <div data-missing-results></div>
           </div>
         </div>
+        <div data-screen="practice" class="screen hidden practice-screen" data-practice></div>
         <div data-screen="report-wait" class="screen hidden">
           <div class="report-top-bar">
             <button type="button" class="back-btn" data-report-back>${prIcon('arrow', 16)}<span data-i18n="common.back">Back</span></button>
@@ -220,6 +231,10 @@ const PREVIEW_MARKUP = `
           <p class="support-body" data-i18n="how.noLogin.body">You do not need an account to use PickupRadar or earn RadarPoints. An optional email account can protect your RadarPoints so they can be recovered on another phone.</p>
           <h3 class="support-section-title" data-i18n="how.help.title">Help other drivers</h3>
           <p class="support-body" data-i18n="how.help.body">Accurate reports help the driver community make better pickup decisions.</p>
+          <div class="how-buttons-row hidden" data-how-buttons>
+            <button type="button" class="how-btn" data-tutorial-replay data-i18n="how.tutorial.replay">View tutorial again</button>
+            <button type="button" class="how-btn" data-how-practice data-i18n="onboarding.practice">Try a practice report</button>
+          </div>
         </div>
         <button type="button" data-info-close class="modal-close" data-i18n="common.close">Close</button>
       </div>
@@ -231,16 +246,20 @@ const PREVIEW_MARKUP = `
           <h3 class="support-section-title" data-i18n="support.about.title">PickupRadar</h3>
           <p class="support-body" data-i18n="support.about.body">PickupRadar helps delivery drivers see and report pickup wait times.</p>
           <h3 class="support-section-title" data-i18n="support.email.title">Support email</h3>
-          <p class="support-body"><a class="support-link" href="mailto:support@pickupradar.co.uk">support@pickupradar.co.uk</a></p>
+          <p class="support-body"><a class="support-link" data-support-email href="mailto:support@pickupradar.com">support@pickupradar.com</a></p>
           <h3 class="support-section-title" data-i18n="support.website.title">Website</h3>
-          <p class="support-body"><a class="support-link" href="https://pickupradar.co.uk" target="_blank" rel="noopener noreferrer">pickupradar.co.uk</a></p>
+          <p class="support-body"><a class="support-link" data-support-website href="https://pickupradar.com" target="_blank" rel="noopener noreferrer">pickupradar.com</a></p>
+          <h3 class="support-section-title" data-i18n="support.privacyPolicy">Privacy Policy</h3>
+          <p class="support-body"><a class="support-link" data-support-privacy href="https://pickupradar.com/privacy.html" target="_blank" rel="noopener noreferrer" data-i18n="support.privacyPolicy">Privacy Policy</a></p>
           <h3 class="support-section-title" data-i18n="support.privacy.title">Privacy summary</h3>
           <ul class="info-list support-privacy-list">
             <li data-i18n="support.privacy.noLogin" data-i18n-bullet>No login is required to use PickupRadar or earn RadarPoints</li>
-            <li data-i18n="support.privacy.radarProfile" data-i18n-bullet>PickupRadar creates an anonymous Radar profile to track RadarPoints. Creating an account is optional and helps protect and recover your points.</li>
-            <li data-i18n="support.privacy.accountEmail" data-i18n-bullet>If you choose to create an account, your email is used for sign-in and account recovery.</li>
             <li data-i18n="support.privacy.deviceId" data-i18n-bullet>Reports and anonymous RadarPoints are linked to a device ID to reduce spam and keep points associated with this device</li>
             <li data-i18n="support.privacy.reportData" data-i18n-bullet>Wait reports may include venue, platform, wait time, whether the venue starts preparing the order on arrival, and time submitted</li>
+            <li data-i18n="support.privacy.locationOfflineQueue" data-i18n-bullet data-i18n-report-radius>While PickupRadar is open, location is used to show nearby pickup points. You can also browse without location. For live wait and venue-status reports, your location is used to verify you are within {distance} of the pickup point. Coordinates used for this check are not saved with wait-report records. If a wait report cannot be sent immediately, it may be saved on your phone with its coordinates for retrying. Queued reports older than 15 minutes are not sent, and the saved report and its coordinates are removed when PickupRadar next checks the queue. PickupRadar does not track your location in the background.</li>
+            <li data-i18n="support.privacy.radarProfile" data-i18n-bullet>PickupRadar creates an anonymous Radar profile to track RadarPoints. Creating an account is optional and helps protect and recover your points.</li>
+            <li data-i18n="support.privacy.accountEmail" data-i18n-bullet>If you choose to create an account, your email is used for sign-in and account recovery.</li>
+            <li data-i18n="support.privacy.usageStats" data-i18n-bullet>Usage statistics are off unless you allow them. If you do, PickupRadar records which days you use the app, your phone type, app version, language and selected city and country. This helps us understand usage and improve PickupRadar. No GPS location is collected for usage statistics, and they are never used for advertising. Switch them off any time in Settings and the recorded data is deleted.</li>
           </ul>
         </div>
         <button type="button" data-support-close class="modal-close" data-i18n="common.close">Close</button>
@@ -304,12 +323,19 @@ function mountPickupRadarPreview(container, options) {
   const GEO = LOGIC.geo || null;
   const LCS = LOGIC.liveCitySelection || null;
   const CC = LOGIC.countryConfig || null;
+  // App: lib/venueSearchRank.ts (1.0.3): accented letters match without their accents,
+  // so "caffe nero" finds "Caffè Nero". An older cached bundle keeps the old rule.
+  // (Defined here, before anything calls normalise().)
+  const SR = LOGIC.venueSearchRank || null;
+  // App: lib/adaptiveRowLayout.ts, for the Home tabs (see layoutFilterRow).
+  const ARL = LOGIC.adaptiveRowLayout || null;
+  let measureCanvas = null;
   const HAS_LOCATION_LOGIC = Boolean(GEO && LCS && CC && navigator.geolocation);
 
   // ---- Language (app: lib/i18n.tsx + lib/translations, built by tools/build-translations.js) ----
   // i18n/<code>.json are the app's own dictionaries. Missing keys fall back to English.
   const I18N_STORAGE_KEY = 'pickupradar_language_v1';
-  const I18N_VERSION = 'ad1c900';
+  const I18N_VERSION = 'c096956';
   const I18N_BASE = options.i18nBase || 'i18n/';
   const RTL_CODES = (CC && CC.RTL_LANGUAGE_CODES) || ['ur', 'ar', 'fa', 'ps', 'prs'];
   const LANGUAGE_ENTRIES = CC && CC.getAllLanguageEntries
@@ -336,6 +362,29 @@ function mountPickupRadarPreview(container, options) {
     if (value === null && englishDict && typeof englishDict[key] === 'string') value = englishDict[key];
     if (value === null) value = fallback || '';
     return interpolate(value, params);
+  }
+
+  // US English says "ZIP code" where UK English says "postcode" (same rule as the app, Stage 3).
+  // Other languages keep their own translation.
+  function cityText(key, fallback) {
+    const usEnglish = String(languageCode).toLowerCase().indexOf('en') === 0 &&
+      CC && CC.getCountryCodeForCity && CC.getCountryCodeForCity(activeCity) === 'US';
+    if (usEnglish && key === 'report.search.placeholder') return 'Name, area or ZIP code';
+    if (usEnglish && key === 'missing.postcode') return 'ZIP code';
+    return t(key, fallback);
+  }
+
+  function refreshCityWording() {
+    rootFindAll('[data-i18n-placeholder="report.search.placeholder"]').forEach((el) => {
+      el.setAttribute('placeholder', cityText('report.search.placeholder', el.getAttribute('data-i18n-en-placeholder') || 'Name, area or postcode'));
+    });
+    // Support / About follows the city, like the app (addresses and the report distance).
+    applySupportLinks();
+    rootFindAll('[data-i18n-report-radius]').forEach((el) => {
+      if (!el.hasAttribute('data-i18n-en')) el.setAttribute('data-i18n-en', el.textContent);
+      const text = t(el.getAttribute('data-i18n'), el.getAttribute('data-i18n-en'), { distance: reportRadiusText() });
+      el.textContent = text.replace(/^\s*[\u2022\u00B7-]\s*/, '');
+    });
   }
 
   // ---- Website-only words (no matching key in the app's dictionaries) ----
@@ -579,7 +628,8 @@ function mountPickupRadarPreview(container, options) {
   function applyStaticTranslations() {
     rootFindAll('[data-i18n]').forEach((el) => {
       if (!el.hasAttribute('data-i18n-en')) el.setAttribute('data-i18n-en', el.textContent);
-      let text = t(el.getAttribute('data-i18n'), el.getAttribute('data-i18n-en'));
+      const params = el.hasAttribute('data-i18n-report-radius') ? { distance: reportRadiusText() } : undefined;
+      let text = t(el.getAttribute('data-i18n'), el.getAttribute('data-i18n-en'), params);
       // App privacy lines start with "• "; the list already draws a bullet.
       if (el.hasAttribute('data-i18n-bullet')) text = text.replace(/^\s*[\u2022\u00B7-]\s*/, '');
       el.textContent = text;
@@ -591,7 +641,7 @@ function mountPickupRadarPreview(container, options) {
     });
     rootFindAll('[data-i18n-placeholder]').forEach((el) => {
       if (!el.hasAttribute('data-i18n-en-placeholder')) el.setAttribute('data-i18n-en-placeholder', el.getAttribute('placeholder') || '');
-      el.setAttribute('placeholder', t(el.getAttribute('data-i18n-placeholder'), el.getAttribute('data-i18n-en-placeholder')));
+      el.setAttribute('placeholder', cityText(el.getAttribute('data-i18n-placeholder'), el.getAttribute('data-i18n-en-placeholder')));
     });
     rootFindAll('[data-i18n-aria]').forEach((el) => {
       if (!el.hasAttribute('data-i18n-en-aria')) el.setAttribute('data-i18n-en-aria', el.getAttribute('aria-label') || '');
@@ -600,6 +650,7 @@ function mountPickupRadarPreview(container, options) {
     rootFindAll('[data-language-label]').forEach((el) => {
       el.textContent = languageDisplayName(languageCode);
     });
+    applySupportLinks();
     rootFindAll('[data-web-text]').forEach((el) => {
       const id = el.getAttribute('data-web-text');
       el.textContent = webText(id);
@@ -613,13 +664,68 @@ function mountPickupRadarPreview(container, options) {
     });
   }
 
+  // App: formatReportRadius(getDistanceUnitForCity(city)), "0.5 mi" or "0.8 km".
+  function reportRadiusText() {
+    if (GEO && GEO.formatReportRadius && CC && CC.getDistanceUnitForCity) {
+      return GEO.formatReportRadius(CC.getDistanceUnitForCity(activeCity));
+    }
+    return '0.5 mi';
+  }
+
+  // App: lib/supportLinks.ts. UK cities use the .co.uk addresses, every other city .com.
+  function supportLinksForCity(city) {
+    const uk = Boolean(CC && CC.getCountryForCity && CC.getCountryForCity(city) === 'UK');
+    const host = uk ? 'pickupradar.co.uk' : 'pickupradar.com';
+    return { email: 'support@' + host, website: 'https://' + host, host: host, privacy: 'https://' + host + '/privacy.html' };
+  }
+
+  function applySupportLinks() {
+    const links = supportLinksForCity(activeCity);
+    rootFindAll('[data-support-email]').forEach((el) => {
+      el.setAttribute('href', 'mailto:' + links.email);
+      el.textContent = links.email;
+    });
+    rootFindAll('[data-support-website]').forEach((el) => {
+      el.setAttribute('href', links.website);
+      el.textContent = links.host;
+    });
+    rootFindAll('[data-support-privacy]').forEach((el) => el.setAttribute('href', links.privacy));
+  }
+
   const APP_STORE_URL = '';
   const PLAY_STORE_URL = '';
 
   const SUPABASE_URL = 'https://jvsseskherxmtcuumldq.supabase.co';
   const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp2c3Nlc2toZXJ4bXRjdXVtbGRxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg1MTQwMTcsImV4cCI6MjA5NDA5MDAxN30.lsbs-umYa1a05GUi3sLZUvS609XlyPQjrcgAPp7HvOU';
-  const DEFAULT_CITY = 'Milton Keynes';
-  const SITE_CITIES = ['Milton Keynes'];
+  // One preview for both websites (21 Dec 2026): the same code and look on pickupradar.com
+  // and pickupradar.co.uk. Only the city shown and the site's own address differ; the page
+  // names its site with options.site ('us' or 'uk').
+  const SITE_CONFIGS = {
+    // pickupradar.com is the international site: Chicago when the visitor's country is unknown.
+    us: {
+      defaultCity: 'Chicago',
+      cities: ['Chicago'],
+      origin: 'https://pickupradar.com',
+      // App: the US city list in Browse cities.
+      gpsCountryIso: 'US',
+      // The nearest live city can be any live city (the website can't detect the country).
+      nearestCountry: null,
+      // Well-known chains first when there are no nearby or reported venues to show.
+      venueOrder: ["McDonald's", 'Chipotle Mexican Grill', 'Chick-fil-A', 'Starbucks Coffee Company', 'Popeyes Louisiana Kitchen', 'Taco Bell', 'Shake Shack River North'],
+    },
+    uk: {
+      defaultCity: 'Milton Keynes',
+      cities: ['Milton Keynes'],
+      origin: 'https://pickupradar.co.uk',
+      gpsCountryIso: 'GB',
+      nearestCountry: 'UK',
+      venueOrder: ["McDonald's", 'KFC', 'Greggs', "Nando's", 'Tesco Express', 'Subway', 'Burger King'],
+    },
+  };
+  const SITE = SITE_CONFIGS[options.site] ||
+    (/\.co\.uk$/i.test(window.location.hostname) ? SITE_CONFIGS.uk : SITE_CONFIGS.us);
+  const DEFAULT_CITY = SITE.defaultCity;
+  const SITE_CITIES = SITE.cities;
   const CITY_STORAGE_KEY = 'pickupradar_active_city';
 
   const TAG_LABELS = {
@@ -633,16 +739,7 @@ function mountPickupRadarPreview(container, options) {
     staff_issue: 'Staff issue',
   };
 
-  const VENUE_ORDER = [
-    "McDonald's - Winchester Circle",
-    "McDonald's - Watling Street",
-    'KFC - Bletchley',
-    "Nando's - Xscape",
-    'Co-op - Fishermead',
-    'Asda - Milton Keynes',
-    'Tesco - Kingston',
-    'Greggs - Central Milton Keynes',
-  ];
+  const VENUE_ORDER = SITE.venueOrder;
 
   const CURATED_FALLBACK_LIMIT = 6;
   // Same caps as the app's Home screen (HOME_TAB_LIMITS / NEARBY_WITH_LOCATION_LIMIT).
@@ -660,12 +757,23 @@ function mountPickupRadarPreview(container, options) {
     '10-15 min': '10–15',
     '15+ min': '15+',
   };
-  const PLATFORMS = ['Uber Eats', 'Deliveroo', 'Just Eat'];
-  const PLATFORM_COLORS = {
-    'Uber Eats': { selected: '#06C167', unselectedBg: 'rgba(6, 193, 103, 0.14)', border: 'rgba(6, 193, 103, 0.55)' },
-    Deliveroo: { selected: '#00CCBC', unselectedBg: 'rgba(0, 204, 188, 0.14)', border: 'rgba(0, 204, 188, 0.55)' },
-    'Just Eat': { selected: '#F36D00', unselectedBg: 'rgba(243, 109, 0, 0.14)', border: 'rgba(243, 109, 0, 0.55)' },
+  // App: get_public_delivery_platforms(p_country_code, p_city). Same lists, order and
+  // colours as the database returns for each country (checked 2 Nov 2026).
+  const PLATFORMS_BY_COUNTRY = {
+    GB: ['Uber Eats', 'Deliveroo', 'Just Eat'],
+    US: ['DoorDash', 'Uber Eats', 'Grubhub'],
   };
+  const PLATFORM_COLORS = {
+    'Uber Eats': { selected: '#06C167', unselectedBg: 'rgba(6, 193, 103, 0.14)', border: 'rgba(6, 193, 103, 0.55)', darkText: true },
+    Deliveroo: { selected: '#00CCBC', unselectedBg: 'rgba(0, 204, 188, 0.14)', border: 'rgba(0, 204, 188, 0.55)', darkText: true },
+    'Just Eat': { selected: '#F36D00', unselectedBg: 'rgba(243, 109, 0, 0.14)', border: 'rgba(243, 109, 0, 0.55)', darkText: true },
+    DoorDash: { selected: '#FF3008', unselectedBg: 'rgba(255, 48, 8, 0.16)', border: 'rgba(255, 48, 8, 0.60)', darkText: false },
+    Grubhub: { selected: '#F63440', unselectedBg: 'rgba(246, 52, 64, 0.16)', border: 'rgba(246, 52, 64, 0.60)', darkText: false },
+  };
+  function platformsForCity(city) {
+    const code = CC && CC.getCountryCodeForCity ? CC.getCountryCodeForCity(city) : 'GB';
+    return PLATFORMS_BY_COUNTRY[code] || [];
+  }
   const ISSUE_OPTIONS = [
     { key: 'wrong_address', label: 'Wrong address' },
     { key: 'wrong_branch', label: 'Wrong branch/name' },
@@ -734,6 +842,7 @@ function mountPickupRadarPreview(container, options) {
   const homeBody = rootFind('[data-home-body]');
   const searchBody = rootFind('[data-search-body]');
   const searchInput = rootFind('[data-search-input]');
+  const searchClearBtn = rootFind('[data-search-clear]');
   const searchHeading = rootFind('[data-search-heading]');
   const searchEmpty = rootFind('[data-search-empty]');
   const missingZero = rootFind('[data-missing-zero]');
@@ -746,6 +855,7 @@ function mountPickupRadarPreview(container, options) {
   const reportWaitScreen = rootFind('[data-screen="report-wait"]');
   const onboardingScreen = rootFind('[data-screen="onboarding"]');
   const locationIntroScreen = rootFind('[data-screen="location-intro"]');
+  const practiceScreen = rootFind('[data-screen="practice"]');
   const downloadModal = rootFind('[data-download-modal]');
   const infoModal = rootFind('[data-info-modal]');
   const supportModal = rootFind('[data-support-modal]');
@@ -793,11 +903,21 @@ function mountPickupRadarPreview(container, options) {
 
 
   function normalise(value) {
+    if (SR) return SR.normaliseSearchText(String(value || ''));
     return String(value || '').toLowerCase().replace(/[^a-z0-9\s]/g, '').replace(/\s+/g, ' ').trim();
   }
 
   function compact(value) {
+    if (SR) return SR.compactSearchText(String(value || ''));
     return normalise(value).replace(/\s+/g, '');
+  }
+
+  function venueDistanceFn() {
+    if (!userCoords || !GEO) return undefined;
+    return function (venue) {
+      const coords = venueCoords(venue);
+      return coords ? GEO.distanceInMiles(userCoords, coords) : null;
+    };
   }
 
   function getBrandRank(venue) {
@@ -1192,14 +1312,22 @@ function mountPickupRadarPreview(container, options) {
     bindVenueCards(homeBody, 'home');
   }
 
+  // App: ReportWaitScreen suggestedVenues. With a location the nearest pickup points
+  // come first (1.0.3); brand order and name break ties.
   function suggestedReportVenues(eligible) {
+    const distance = venueDistanceFn();
     return eligible
-      .map((venue) => ({
-        venue: venue,
-        brandRank: getBrandRank(venue),
-        sortName: normalise(venue.name || venue.brand || ''),
-      }))
+      .map((venue) => {
+        const miles = distance ? distance(venue) : null;
+        return {
+          venue: venue,
+          distance: typeof miles === 'number' ? miles : Number.POSITIVE_INFINITY,
+          brandRank: getBrandRank(venue),
+          sortName: normalise(venue.name || venue.brand || ''),
+        };
+      })
       .sort((a, b) => {
+        if (a.distance !== b.distance) return a.distance < b.distance ? -1 : 1;
         const rankDiff = a.brandRank - b.brandRank;
         if (rankDiff !== 0) return rankDiff;
         return a.sortName.localeCompare(b.sortName);
@@ -1208,16 +1336,20 @@ function mountPickupRadarPreview(container, options) {
       .map((item) => item.venue);
   }
 
+  // App: typed search on Report wait (1.0.3). Only punctuation finds nothing (never every
+  // venue). Names that are the query come first, then names starting with it, then names
+  // containing it, then other matches; the nearest first inside each group (R037).
   function searchReportVenues(eligible, trimmedQuery) {
     const query = normalise(trimmedQuery);
     const compactQuery = compact(trimmedQuery);
-    return eligible
-      .filter((venue) => {
-        return getVenueSearchText(venue).some((value) => {
-          return normalise(value).includes(query) || compact(value).includes(compactQuery);
-        });
-      })
-      .slice(0, 50);
+    if (!query && !compactQuery) return [];
+    const matches = eligible.filter((venue) => {
+      return getVenueSearchText(venue).some((value) => {
+        return normalise(value).includes(query) || compact(value).includes(compactQuery);
+      });
+    });
+    const ranked = SR ? SR.rankTypedVenueSearch(matches, trimmedQuery, venueDistanceFn()) : matches;
+    return ranked.slice(0, 50);
   }
 
   function renderSearchVenueRow(venue, eligible) {
@@ -1248,9 +1380,12 @@ function mountPickupRadarPreview(container, options) {
     const trimmedQuery = searchInput.value.trim();
     const searchActive = trimmedQuery.length >= 2;
     const eligible = eligibleReportVenues();
-    const baseList = searchActive ? searchReportVenues(eligible, trimmedQuery) : suggestedReportVenues(eligible);
-    // App: ReportWaitScreen sortVenuesByDistance when location is on.
-    const list = userCoords ? sortByDistance(baseList) : baseList;
+    // App: typed results keep their ranking; suggestions are sorted by distance when
+    // location is on (ReportWaitScreen visibleVenues).
+    const list = searchActive
+      ? searchReportVenues(eligible, trimmedQuery)
+      : (userCoords ? sortByDistance(suggestedReportVenues(eligible)) : suggestedReportVenues(eligible));
+    updateSearchClear();
     const zeroResults = searchActive && list.length === 0;
 
     if (!searchActive) {
@@ -1313,29 +1448,55 @@ function mountPickupRadarPreview(container, options) {
     homeBody.innerHTML = '<div class="state-box"><strong>' + escapeHtml(t('startup.loading.title', 'Loading PickupRadar')) + '</strong><span>' +
       escapeHtml(t('startup.loading.body', 'Syncing live pickup points…')) + '</span></div>';
 
+    // Faster start (21 Dec 2026): the waits are fetched alongside the pickup points, and
+    // after a full first page the remaining pages are fetched together (Chicago has about
+    // 5,000 pickup points: 2 round trips instead of 6). Same data, same order.
     const pageSize = 1000;
-    const venueRows = [];
-    let offset = 0;
+    const PARALLEL_PAGES = 4;
+    const MAX_PAGES = 100;
+    lastStatsRefreshAt = Date.now();
+    const statsPromise = fetchStatsRows(city);
+    // Awaited below; this only stops an early failure being reported twice.
+    statsPromise.catch(function () {});
 
-    while (true) {
-      const page = await supabaseGet(
+    function fetchVenuePage(offset) {
+      return supabaseGet(
         '/venues?select=id,name,area,brand,branch,address,postcode,lat,lng,google_place_id,city,zone,venue_type,admin_edited_at,is_active,created_at&city=eq.' +
           encodeURIComponent(city) +
           '&is_active=eq.true&order=id.asc&limit=' +
           pageSize +
           '&offset=' +
           offset
-      );
-      if (!Array.isArray(page)) {
-        throw new Error('Live data request failed');
-      }
-      venueRows.push.apply(venueRows, page);
-      if (page.length < pageSize) break;
-      offset += pageSize;
+      ).then(function (page) {
+        if (!Array.isArray(page)) {
+          throw new Error('Live data request failed');
+        }
+        return page;
+      });
     }
 
-    lastStatsRefreshAt = Date.now();
-    const statsRows = await fetchStatsRows(city);
+    const venueRows = [];
+    let nextPage = 0;
+    let complete = false;
+    while (!complete) {
+      const batchSize = nextPage === 0 ? 1 : PARALLEL_PAGES;
+      if (nextPage + batchSize > MAX_PAGES) {
+        throw new Error('Live data request failed');
+      }
+      const offsets = [];
+      for (let i = 0; i < batchSize; i += 1) offsets.push((nextPage + i) * pageSize);
+      const pages = await Promise.all(offsets.map(fetchVenuePage));
+      for (const page of pages) {
+        venueRows.push.apply(venueRows, page);
+        if (page.length < pageSize) {
+          complete = true;
+          break;
+        }
+      }
+      nextPage += batchSize;
+    }
+
+    const statsRows = await statsPromise;
 
     lastVenueRows = venueRows;
     lastStatsRows = statsRows;
@@ -1351,9 +1512,11 @@ function mountPickupRadarPreview(container, options) {
     onboardingScreen.classList.toggle('hidden', name !== 'onboarding');
     locationIntroScreen.classList.toggle('hidden', name !== 'location-intro');
     homeScreen.classList.toggle('hidden', name !== 'home');
+    if (name === 'home') layoutFilterRow();
     cityScreen.classList.toggle('hidden', name !== 'city');
     searchScreen.classList.toggle('hidden', name !== 'search');
     reportWaitScreen.classList.toggle('hidden', name !== 'report-wait');
+    practiceScreen.classList.toggle('hidden', name !== 'practice');
     const languageScreenEl = rootFind('[data-screen="language"]');
     if (languageScreenEl) languageScreenEl.classList.toggle('hidden', name !== 'language');
   }
@@ -1546,6 +1709,7 @@ function mountPickupRadarPreview(container, options) {
           return;
         }
         activeCity = city;
+        refreshCityWording();
         saveSelectedCity(activeCity);
         updateCityPill();
         updateFirstTab();
@@ -1565,10 +1729,24 @@ function mountPickupRadarPreview(container, options) {
     }
   }
 
+  // The browser's time zone stands in for the phone's (App: deviceTimeZone).
+  function deviceTimeZone() {
+    try {
+      return Intl.DateTimeFormat().resolvedOptions().timeZone || null;
+    } catch (error) {
+      return null;
+    }
+  }
+
   // App: nearestCity (App.tsx) - the nearest live city within NEAREST_CITY_MAX_MILES.
   function nearestLiveCityName() {
     if (!userCoords || !GEO) return null;
-    const pool = liveCities.filter((city) => !CC || CC.getCountryForCity(city) === 'UK');
+    // The website cannot detect the visitor's country, so like the app without a
+    // detected country it uses every live city (still limited to NEAREST_CITY_MAX_MILES).
+    // pickupradar.co.uk only suggests UK cities.
+    const pool = SITE.nearestCountry
+      ? liveCities.filter((city) => !CC || CC.getCountryForCity(city) === SITE.nearestCountry)
+      : liveCities.slice();
     const nearest = GEO.findNearestCity(userCoords, pool, venueStats);
     return nearest && nearest.distance <= NEAREST_CITY_MAX_MILES ? nearest.city : null;
   }
@@ -1582,7 +1760,8 @@ function mountPickupRadarPreview(container, options) {
         activeCity: activeCity,
         userCoords: userCoords,
         venues: venueStats,
-        gpsCountryIso: 'GB',
+        // Each site shows its own country's city list.
+        gpsCountryIso: SITE.gpsCountryIso,
         query: query,
       });
       rows = view.rows;
@@ -1612,6 +1791,80 @@ function mountPickupRadarPreview(container, options) {
 
   // App: HomeScreen firstTabLabel. "Nearby" unless location is on and the city
   // being viewed is not the one you are in, then "All".
+  // ---- Home tabs in every language (app: components/useAdaptiveRow.tsx with
+  // lib/adaptiveRowLayout.ts, R063 in 1.0.3) ----
+  // Labels that fit keep equal buttons. Otherwise long labels borrow width from short ones,
+  // then text goes down to 90%, then labels with spaces wrap between words, then two rows
+  // of two. A word is never split. Widths come from measuring the real text here.
+  function measureTextWidth(text, font) {
+    if (!measureCanvas) measureCanvas = document.createElement('canvas');
+    const ctx = measureCanvas.getContext && measureCanvas.getContext('2d');
+    if (!ctx) return null;
+    ctx.font = font;
+    const width = ctx.measureText(text).width;
+    return Number.isFinite(width) ? width : null;
+  }
+
+  function layoutFilterRow() {
+    const row = rootFind('.filter-row');
+    if (!row || !ARL) return;
+    const chips = Array.prototype.slice.call(row.querySelectorAll('.filter-chip'));
+    const labelEls = chips.map((chip) => chip.lastElementChild);
+    // Back to the equal layout first, so a hidden or changed row never keeps old widths.
+    row.style.flexWrap = '';
+    row.style.rowGap = '';
+    chips.forEach((chip, index) => {
+      chip.style.flex = '';
+      chip.style.width = '';
+      chip.style.justifyContent = '';
+      labelEls[index].style.fontSize = '';
+      labelEls[index].style.whiteSpace = '';
+    });
+    const available = row.clientWidth;
+    if (!available || labelEls.some((el) => !el)) return;
+    const style = window.getComputedStyle(labelEls[0]);
+    const baseSize = parseFloat(style.fontSize) || 12;
+    const font = (style.fontStyle || 'normal') + ' ' + (style.fontWeight || '700') + ' ' + baseSize + 'px ' + style.fontFamily;
+    const measure = (text) => measureTextWidth(text, font);
+    const spaceWith = measure('a a');
+    const spaceWithout = measure('aa');
+    if (spaceWith === null || spaceWithout === null) return;
+    const labels = labelEls.map((el) => {
+      const text = (el.textContent || '').trim();
+      const words = text.split(/\s+/).filter(Boolean);
+      return {
+        full: measure(text) || 0,
+        words: words.length > 1 ? words.map((word) => measure(word) || 0) : [measure(text) || 0],
+      };
+    });
+    const plan = ARL.planAdaptiveRow({
+      available: available,
+      gap: 6,
+      chipExtra: 10, // padding 4 x 2 + border 1 x 2, as in the app
+      gridColumns: 2,
+      minItemWidth: 48,
+      spaceWidth: Math.max(0, spaceWith - spaceWithout),
+      labels: labels,
+    });
+    if (plan.mode === 'grid') {
+      row.style.flexWrap = 'wrap';
+      row.style.rowGap = '6px';
+    }
+    chips.forEach((chip, index) => {
+      const width = plan.widths ? plan.widths[index] : null;
+      if (typeof width === 'number' && Number.isFinite(width) && width > 0) {
+        chip.style.flex = '0 0 ' + width + 'px';
+        chip.style.width = width + 'px';
+      }
+      if (plan.anyTwoLines) chip.style.justifyContent = 'flex-start';
+      const label = labelEls[index];
+      if (plan.scale !== 1) label.style.fontSize = (baseSize * plan.scale) + 'px';
+      // One line unless the plan wraps this label between its words.
+      label.style.whiteSpace = (plan.lines[index] || 1) > 1 ? 'normal' : 'nowrap';
+    });
+  }
+  window.addEventListener('resize', layoutFilterRow);
+
   function updateFirstTab() {
     const label = rootFind('[data-first-tab-label]');
     const icon = rootFind('[data-first-tab-icon]');
@@ -1642,6 +1895,8 @@ function mountPickupRadarPreview(container, options) {
       line.classList.toggle('hidden', !text);
       line.classList.toggle('warning', locationStatus === 'denied' || locationStatus === 'error');
     }
+    // The tab labels may have changed (language, or Nearby/All).
+    layoutFilterRow();
   }
 
   function refreshForLocation() {
@@ -1714,7 +1969,7 @@ function mountPickupRadarPreview(container, options) {
       '<input type="text" class="missing-venue-input" data-suggestion-address dir="auto" placeholder="' + escapeHtml(t('missing.address', 'Address or area')) + '" aria-label="' + escapeHtml(t('missing.address', 'Address or area')) + '" value="' +
       escapeHtml(suggestionVenueAddress) +
       '" autocomplete="off" autocapitalize="off" spellcheck="false" data-lpignore="true" />' +
-      '<input type="text" class="missing-venue-input" data-suggestion-postcode dir="ltr" placeholder="' + escapeHtml(t('missing.postcode', 'Postcode')) + '" aria-label="' + escapeHtml(t('missing.postcode', 'Postcode')) + '" value="' +
+      '<input type="text" class="missing-venue-input" data-suggestion-postcode dir="ltr" placeholder="' + escapeHtml(cityText('missing.postcode', 'Postcode')) + '" aria-label="' + escapeHtml(cityText('missing.postcode', 'Postcode')) + '" value="' +
       escapeHtml(suggestionVenuePostcode) +
       '" autocomplete="off" autocapitalize="characters" spellcheck="false" data-lpignore="true" />' +
       '<textarea class="missing-venue-input missing-venue-note" data-suggestion-note dir="auto" placeholder="' + escapeHtml(t('missing.note', 'Note (optional)')) + '" aria-label="' + escapeHtml(t('missing.note', 'Note (optional)')) + '" rows="3">' +
@@ -1933,7 +2188,7 @@ function mountPickupRadarPreview(container, options) {
       );
     }).join('');
 
-    const platformChips = PLATFORMS.map(function (platform) {
+    const platformChips = platformsForCity(activeCity).map(function (platform) {
       const active = reportFormState.platform === platform;
       return (
         '<button type="button" class="platform-chip' + (active ? ' active' : '') + '" data-platform="' + escapeHtml(platform) + '" style="' +
@@ -2070,7 +2325,7 @@ function mountPickupRadarPreview(container, options) {
     const brand = PLATFORM_COLORS[platform];
     if (!brand) return '';
     if (active) {
-      return 'background:' + brand.selected + ';border-color:' + brand.selected + ';color:#081018;';
+      return 'background:' + brand.selected + ';border-color:' + brand.selected + ';color:' + (brand.darkText ? '#081018' : '#FFFFFF') + ';';
     }
     return 'background:' + brand.unselectedBg + ';border-color:' + brand.border + ';color:#A8BED1;';
   }
@@ -2232,6 +2487,9 @@ function mountPickupRadarPreview(container, options) {
       return item.id === venueId;
     });
     if (!venue) return;
+    // The share links' venue list (about 800 KB) is read when a pickup point is first
+    // opened, not on every visit to the page.
+    loadVenuePageIds();
 
     previousScreen = backScreen || 'home';
     reportVenueId = venueId;
@@ -2267,6 +2525,16 @@ function mountPickupRadarPreview(container, options) {
       }
     } catch (error) {
       // Ignore storage errors in private browsing or restricted contexts.
+    }
+
+    // First visit: the live city of the visitor's country, from the browser's time zone
+    // (App: launchCountryForTimeZone + PUBLIC_LAUNCH_MARKETS). Otherwise Chicago.
+    if (LCS && LCS.launchCountryForTimeZone && LCS.PUBLIC_LAUNCH_MARKETS) {
+      const country = LCS.launchCountryForTimeZone(deviceTimeZone());
+      const market = country ? LCS.PUBLIC_LAUNCH_MARKETS[country] : null;
+      if (market && liveList.includes(market.liveCity)) {
+        return market.liveCity;
+      }
     }
 
     if (liveList.includes(DEFAULT_CITY)) {
@@ -2525,6 +2793,22 @@ function mountPickupRadarPreview(container, options) {
     renderSearchList();
   });
 
+  // App 1.0.3: the clear button empties the search and keeps the keyboard up.
+  function updateSearchClear() {
+    if (!searchClearBtn) return;
+    const hasText = searchInput.value.length > 0;
+    searchClearBtn.classList.toggle('hidden', !hasText);
+    if (searchClearBtn.parentElement) searchClearBtn.parentElement.classList.toggle('has-clear', hasText);
+  }
+  if (searchClearBtn) {
+    searchClearBtn.addEventListener('click', function () {
+      searchInput.value = '';
+      rememberSearchQuery();
+      renderSearchList();
+      searchInput.focus({ preventScroll: true });
+    });
+  }
+
   rootFind('[data-report-back]').addEventListener('click', previewBack);
 
   const howItWorksBtn = rootFind('[data-how-it-works]');
@@ -2604,6 +2888,7 @@ function mountPickupRadarPreview(container, options) {
     renderDownloadModal();
     updateFirstTab();
     if (onboardingScreen && !onboardingScreen.classList.contains('hidden')) renderOnboardingSlide();
+    if (practiceState && !practiceScreen.classList.contains('hidden')) rerenderPractice(null);
     if (!languageScreen.classList.contains('hidden')) renderLanguageList();
     // Keeps the chosen wait, delivery app, open problem options, typed note and scroll position.
     if (currentReportVenue && !reportWaitScreen.classList.contains('hidden')) rerenderReport(false);
@@ -3078,6 +3363,8 @@ function mountPickupRadarPreview(container, options) {
       else dot.removeAttribute('aria-current');
     });
     const isLast = onboardingIndex === ONBOARDING_SLIDES.length - 1;
+    // App 1.0.3: "Try a practice report" sits above Continue on the last slide.
+    onboardingScreen.querySelector('[data-onb-practice]').classList.toggle('hidden', !isLast);
     onboardingScreen.querySelector('[data-onb-next]').textContent = isLast ? t('onboarding.getStarted', 'Continue') : t('onboarding.next', 'Next');
     const body = onboardingScreen.querySelector('[data-onb-body]');
     if (body) body.scrollTop = 0;
@@ -3094,8 +3381,150 @@ function mountPickupRadarPreview(container, options) {
     tutorialReplay = false;
     onboardingActive = false;
     showScreen('home');
-    const helpButton = rootFind('[data-help-open]');
-    if (helpButton && onboardingScreen.contains(document.activeElement)) helpButton.focus({ preventScroll: true });
+    // App: the replay starts from How it works and goes back there.
+    reopenHowItWorks();
+  }
+
+  function reopenHowItWorks() {
+    openInfoModal(rootFind('[data-help-open]'));
+  }
+
+  // Leave How it works for another screen without moving focus back to Help.
+  function leaveHowItWorks() {
+    infoModal.classList.remove('open');
+    if (activeDialog === infoModal) activeDialog = null;
+  }
+
+  // ---- Practice report (app: PracticeReportScreen, 1.0.3 R061) ----
+  // Nothing is sent and nothing is saved: it only shows how reporting works.
+  let practiceFrom = null; // 'onboarding' or 'how'
+  let practiceState = null;
+
+  function openPractice(from) {
+    practiceFrom = from;
+    practiceState = { bucket: null, platform: '', arrival: false, complete: false };
+    renderPractice();
+    showScreen('practice');
+    const first = practiceScreen.querySelector('[data-practice-back]');
+    if (first) first.focus({ preventScroll: true });
+  }
+
+  // Back (not finished) or Continue (finished), as in the app.
+  function leavePractice(finished) {
+    const from = practiceFrom;
+    practiceFrom = null;
+    practiceState = null;
+    if (from === 'onboarding') {
+      showScreen('onboarding');
+      if (finished) {
+        // Same as Continue on the last slide.
+        showLocationIntro();
+      } else {
+        const button = onboardingScreen.querySelector('[data-onb-practice]');
+        if (button) button.focus({ preventScroll: true });
+      }
+      return;
+    }
+    showScreen('home');
+    reopenHowItWorks();
+  }
+
+  function renderPractice() {
+    if (!practiceState) return;
+    if (practiceState.complete) {
+      practiceScreen.innerHTML =
+        '<div class="practice-complete">' +
+        '<span class="practice-complete-icon">' + prIcon('checkmark-circle', 72) + '</span>' +
+        '<h2 class="practice-complete-title">' + escapeHtml(t('practice.complete.title', 'Practice complete!')) + '</h2>' +
+        '<p class="practice-complete-body">' + escapeHtml(t('practice.complete.body', "That's all it takes. Real wait reports help other drivers and earn you RadarPoints.")) + '</p>' +
+        '</div>' +
+        '<div class="practice-footer"><button type="button" class="report-submit-btn" data-practice-continue>' + escapeHtml(t('practice.continue', 'Continue')) + '</button></div>';
+      practiceScreen.querySelector('[data-practice-continue]').addEventListener('click', () => leavePractice(true));
+      return;
+    }
+    const waitTiles = WAIT_BUCKETS.map(function (bucket) {
+      const colors = WC.WAIT_BUCKET_COLORS[bucket];
+      const active = practiceState.bucket === bucket;
+      const style = active
+        ? 'background:' + colors.backgroundColor + ';border-color:' + colors.borderColor + ';color:' + colors.color + ';'
+        : 'background:' + waitColorWithAlpha(colors.backgroundColor, 0x26) + ';border-color:' + waitColorWithAlpha(colors.borderColor, 0x80) + ';color:' + waitColorWithAlpha(colors.backgroundColor, 0xd0) + ';';
+      return '<button type="button" class="wait-tile' + (active ? ' active' : '') + '" dir="ltr" role="radio" aria-checked="' + (active ? 'true' : 'false') + '" data-practice-bucket="' + escapeHtml(bucket) + '" style="' + style + '">' +
+        escapeHtml(WAIT_BUCKET_LABELS[bucket]) + '</button>';
+    }).join('');
+    const platforms = platformsForCity(activeCity);
+    const platformChips = platforms.map(function (platform) {
+      const active = practiceState.platform === platform;
+      return '<button type="button" class="platform-chip' + (active ? ' active' : '') + '" data-practice-platform="' + escapeHtml(platform) + '" style="' +
+        getPlatformChipStyle(platform, active) + '">' + escapeHtml(platform) + '</button>';
+    }).join('');
+    const arrivalOn = practiceState.arrival;
+    const canSubmit = Boolean(practiceState.bucket);
+    practiceScreen.innerHTML =
+      '<div class="app-scroll practice-scroll">' +
+      '<div class="report-top-bar"><button type="button" class="back-btn" data-practice-back>' + prIcon('arrow', 16) + '<span>' + escapeHtml(t('common.back', 'Back')) + '</span></button></div>' +
+      '<h2 class="practice-title">' + escapeHtml(t('practice.title', 'Practice report')) + '</h2>' +
+      '<div class="practice-banner"><span class="practice-banner-icon">' + prIcon('school', 18) + '</span><span>' + escapeHtml(t('practice.banner', 'Practice mode: nothing is sent or saved, and no RadarPoints are added.')) + '</span></div>' +
+      '<div class="details-gap"></div>' +
+      '<div class="practice-venue"><span class="practice-venue-icon">' + prIcon('restaurant-outline', 20) + '</span>' +
+      '<span class="practice-venue-text"><span class="practice-venue-name">' + escapeHtml(t('practice.venue.name', 'Example Pizza')) + '</span>' +
+      '<span class="practice-venue-area">' + escapeHtml(t('practice.venue.area', 'Example Street')) + '</span></span></div>' +
+      '<div class="details-gap"></div>' +
+      '<div class="section-heading">' + prIcon('clock', 18) + '<span>' + escapeHtml(t('report.waitTime', 'Wait time (minutes)')) + '</span></div>' +
+      '<div class="wait-grid" role="radiogroup" aria-label="' + escapeHtml(t('report.waitTime', 'Wait time (minutes)')) + '">' + waitTiles + '</div>' +
+      (platforms.length
+        ? '<div class="details-gap"></div>' +
+          '<div class="section-heading">' + prIcon('phone', 18) + '<span>' + escapeHtml(t('report.deliveryApp', 'Delivery app (optional)')) + '</span></div>' +
+          '<div class="platform-row">' + platformChips + '</div>'
+        : '') +
+      '<div class="details-gap"></div>' +
+      '<button type="button" class="toggle-row' + (arrivalOn ? ' on' : '') + '" data-practice-arrival role="switch" aria-checked="' + (arrivalOn ? 'true' : 'false') + '">' +
+      '<span class="toggle-copy">' +
+      '<span class="toggle-title-row"><span style="color:#8FB5D7;">' + prIcon('restaurant-outline', 18) + '</span><span>' + escapeHtml(t('report.orderStartsOnArrival.title', 'Order starts after arrival')) + '</span></span>' +
+      '<span class="toggle-subtitle">' + escapeHtml(t('report.orderStartsOnArrival.subtitle', 'Staff start preparing the order when you arrive.')) + '</span>' +
+      '</span>' +
+      '<span class="switch" aria-hidden="true"><span class="switch-track"><span class="switch-thumb"></span></span></span>' +
+      '</button>' +
+      '</div>' +
+      // Docked at the bottom, as on the real Report wait screen (app 1.0.3 device test).
+      '<div class="report-footer"><button type="button" class="report-submit-btn' + (canSubmit ? '' : ' disabled') + '" data-practice-submit' +
+      (canSubmit ? '' : ' disabled aria-disabled="true"') + '>' + escapeHtml(t('practice.submit', 'Submit practice report')) + '</button></div>';
+
+    practiceScreen.querySelector('[data-practice-back]').addEventListener('click', () => leavePractice(false));
+    practiceScreen.querySelectorAll('[data-practice-bucket]').forEach((tile) => {
+      tile.addEventListener('click', () => {
+        practiceState.bucket = tile.getAttribute('data-practice-bucket');
+        rerenderPractice('[data-practice-bucket="' + practiceState.bucket + '"]');
+      });
+    });
+    practiceScreen.querySelectorAll('[data-practice-platform]').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const value = chip.getAttribute('data-practice-platform');
+        practiceState.platform = practiceState.platform === value ? '' : value;
+        rerenderPractice('[data-practice-platform="' + value.replace(/"/g, '') + '"]');
+      });
+    });
+    practiceScreen.querySelector('[data-practice-arrival]').addEventListener('click', () => {
+      practiceState.arrival = !practiceState.arrival;
+      rerenderPractice('[data-practice-arrival]');
+    });
+    practiceScreen.querySelector('[data-practice-submit]').addEventListener('click', () => {
+      if (!practiceState.bucket) return;
+      practiceState.complete = true;
+      renderPractice();
+      const next = practiceScreen.querySelector('[data-practice-continue]');
+      if (next) next.focus({ preventScroll: true });
+    });
+  }
+
+  // Redraw and keep the scroll position and keyboard focus.
+  function rerenderPractice(focusSelector) {
+    const scroller = practiceScreen.querySelector('.practice-scroll');
+    const top = scroller ? scroller.scrollTop : 0;
+    renderPractice();
+    const again = practiceScreen.querySelector('.practice-scroll');
+    if (again) again.scrollTop = top;
+    const focusEl = focusSelector ? practiceScreen.querySelector(focusSelector) : null;
+    if (focusEl) focusEl.focus({ preventScroll: true });
   }
 
   function showLocationIntro() {
@@ -3131,6 +3560,7 @@ function mountPickupRadarPreview(container, options) {
       dot.addEventListener('click', () => goToOnboardingSlide(Number(dot.getAttribute('data-onb-dot'))));
     });
     locationIntroScreen.querySelector('[data-location-intro-next]').addEventListener('click', finishTutorial);
+    onboardingScreen.querySelector('[data-onb-practice]').addEventListener('click', () => openPractice('onboarding'));
     // Swipe between slides (app: 48px, mostly horizontal).
     const body = onboardingScreen.querySelector('[data-onb-body]');
     let start = null;
@@ -3160,15 +3590,19 @@ function mountPickupRadarPreview(container, options) {
     showScreen('onboarding');
   }
 
+  // App 1.0.3: How it works ends with "View tutorial again" and "Try a practice report".
   if (options.tutorial) {
-    const replayButton = rootFind('[data-tutorial-replay]');
-    replayButton.classList.remove('hidden');
-    replayButton.addEventListener('click', () => {
-      closeHelpSheet({ keepFocus: true });
+    rootFind('[data-how-buttons]').classList.remove('hidden');
+    rootFind('[data-tutorial-replay]').addEventListener('click', () => {
+      leaveHowItWorks();
       // Replaying never changes the saved first-visit flag.
       startTutorial(true);
       const next = onboardingScreen.querySelector('[data-onb-next]');
       if (next) next.focus({ preventScroll: true });
+    });
+    rootFind('[data-how-practice]').addEventListener('click', () => {
+      leaveHowItWorks();
+      openPractice('how');
     });
   }
 
@@ -3198,8 +3632,9 @@ function mountPickupRadarPreview(container, options) {
   // ---- Sharing a pickup point (full live preview only) ----
   // Venues with their own share page (made by tools/venue-pages.js) get /v/<id>/, which shows
   // that venue's card in WhatsApp. Others get the direct live preview link, which still opens
-  // the venue. The list is read once in the background so the share sheet opens straight away.
-  const SITE_ORIGIN = 'https://pickupradar.co.uk';
+  // the venue. The list is read once in the background when a pickup point is first opened,
+  // so the share sheet still opens straight away.
+  const SITE_ORIGIN = SITE.origin;
   let venuePageIds = null;
   function loadVenuePageIds() {
     if (venuePageIds || !options.deepLink) return;
@@ -3334,13 +3769,12 @@ function mountPickupRadarPreview(container, options) {
     }
   }
 
-  loadVenuePageIds();
-
   (async function initPreview() {
     try {
       liveCities = await loadLiveCities();
       if (liveCities.length === 0) liveCities = [DEFAULT_CITY];
       activeCity = resolveActiveCity(liveCities);
+      refreshCityWording();
       saveSelectedCity(activeCity);
       updateCityPill();
       if (options.resetOnLoad && !onboardingActive) resetPreviewHome();
