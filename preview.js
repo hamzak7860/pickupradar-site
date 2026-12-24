@@ -861,40 +861,45 @@ function mountPickupRadarPreview(container, options) {
   const supportModal = rootFind('[data-support-modal]');
   const supportMode = options.supportMode === 'modal' ? 'modal' : 'link';
 
-  async function supabaseGet(path) {
-    const response = await fetch(SUPABASE_URL + '/rest/v1' + path, {
-      method: 'GET',
-      headers: {
-        apikey: SUPABASE_ANON_KEY,
-        Authorization: 'Bearer ' + SUPABASE_ANON_KEY,
-      },
-    });
+  // Every request has a time limit, the answer's body included (fetch has none of its own), so a
+  // connection that stalls ends in "Try again" and not in a page that keeps loading. Same limits
+  // as the app: 45 seconds for a page of 1,000 pickup points, 20 for everything else.
+  const REQUEST_TIMEOUT_MS = 20000;
+  const VENUE_PAGE_TIMEOUT_MS = 45000;
 
-    if (!response.ok) {
-      throw new Error('Live data request failed (' + response.status + ')');
+  async function supabaseRequest(path, init, timeoutMs) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const response = await fetch(SUPABASE_URL + '/rest/v1' + path, {
+        ...init,
+        headers: {
+          apikey: SUPABASE_ANON_KEY,
+          Authorization: 'Bearer ' + SUPABASE_ANON_KEY,
+          ...init.headers,
+        },
+        signal: controller.signal,
+      });
+      if (!response.ok) {
+        throw new Error('Live data request failed (' + response.status + ')');
+      }
+      const text = await response.text();
+      return text ? JSON.parse(text) : [];
+    } finally {
+      clearTimeout(timer);
     }
-
-    const text = await response.text();
-    return text ? JSON.parse(text) : [];
   }
 
-  async function supabasePost(path, body) {
-    const response = await fetch(SUPABASE_URL + '/rest/v1' + path, {
-      method: 'POST',
-      headers: {
-        apikey: SUPABASE_ANON_KEY,
-        Authorization: 'Bearer ' + SUPABASE_ANON_KEY,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify(body),
-    });
+  function supabaseGet(path, timeoutMs) {
+    return supabaseRequest(path, { method: 'GET' }, timeoutMs || REQUEST_TIMEOUT_MS);
+  }
 
-    if (!response.ok) {
-      throw new Error('Live data request failed (' + response.status + ')');
-    }
-
-    const text = await response.text();
-    return text ? JSON.parse(text) : [];
+  function supabasePost(path, body) {
+    return supabaseRequest(
+      path,
+      { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) },
+      REQUEST_TIMEOUT_MS
+    );
   }
 
   async function loadLiveCities() {
@@ -950,20 +955,24 @@ function mountPickupRadarPreview(container, options) {
     return venueStats.filter(isValidReportVenue);
   }
 
-  function buildVenueStats(venueRows, statsRows) {
-    const now = Date.now();
-    const statsByVenueId = new Map();
-    for (const row of statsRows) {
-      if (row && row.venue_id) statsByVenueId.set(row.venue_id, row);
-    }
-
+  // Sorted once when a city is loaded: with 5,000 pickup points this is the slow part.
+  function sortVenueRows(venueRows) {
     const orderIndex = new Map(VENUE_ORDER.map((name, index) => [name, index]));
-    const orderedVenues = [...venueRows].sort((a, b) => {
+    return [...venueRows].sort((a, b) => {
       const aIndex = orderIndex.get(a.name) ?? Number.MAX_SAFE_INTEGER;
       const bIndex = orderIndex.get(b.name) ?? Number.MAX_SAFE_INTEGER;
       if (aIndex !== bIndex) return aIndex - bIndex;
       return a.name.localeCompare(b.name);
     });
+  }
+
+  /** The pickup points (already in order) with their latest waits. */
+  function buildVenueStats(orderedVenues, statsRows) {
+    const now = Date.now();
+    const statsByVenueId = new Map();
+    for (const row of statsRows) {
+      if (row && row.venue_id) statsByVenueId.set(row.venue_id, row);
+    }
 
     return orderedVenues.map((venue) => {
       const s = statsByVenueId.get(venue.id) || null;
@@ -1422,16 +1431,30 @@ function mountPickupRadarPreview(container, options) {
     if (searchActive && !zeroResults) bindMissingVenueSection(missingResults);
   }
 
+  // The database answers with 1,000 rows at most, so the waits are read page by page, like in the
+  // app (lib/publicVenueStatsPaging.ts). All pages or an error: part of a list would show venues
+  // with reports as "No recent data". "Today" is the day in the city itself.
   async function fetchStatsRows(city) {
-    const statsRows = await supabasePost('/rpc/get_public_venue_stats_sparse_v2', {
+    const pageSize = 1000;
+    const maxPages = 30;
+    const body = {
       p_city: city,
       p_internal_zones: null,
-      p_timezone: 'Europe/London',
-    });
-    if (!Array.isArray(statsRows)) {
-      throw new Error('Live data request failed');
+      p_timezone: (CC && CC.getTimeZoneForCity(city)) || 'Europe/London',
+    };
+    const rows = [];
+    for (let page = 0; page < maxPages; page += 1) {
+      const pageRows = await supabasePost(
+        '/rpc/get_public_venue_stats_sparse_v2?order=venue_id.asc&limit=' + pageSize + '&offset=' + page * pageSize,
+        body
+      );
+      if (!Array.isArray(pageRows)) {
+        throw new Error('Live data request failed');
+      }
+      rows.push.apply(rows, pageRows);
+      if (pageRows.length < pageSize) return rows;
     }
-    return statsRows;
+    throw new Error('Live data request failed');
   }
 
   async function loadCityData(city) {
@@ -1461,12 +1484,13 @@ function mountPickupRadarPreview(container, options) {
 
     function fetchVenuePage(offset) {
       return supabaseGet(
-        '/venues?select=id,name,area,brand,branch,address,postcode,lat,lng,google_place_id,city,zone,venue_type,admin_edited_at,is_active,created_at&city=eq.' +
+        '/venues?select=id,name,area,brand,branch,address,postcode,lat,lng,city,zone,venue_type,admin_edited_at,is_active&city=eq.' +
           encodeURIComponent(city) +
           '&is_active=eq.true&order=id.asc&limit=' +
           pageSize +
           '&offset=' +
-          offset
+          offset,
+        VENUE_PAGE_TIMEOUT_MS
       ).then(function (page) {
         if (!Array.isArray(page)) {
           throw new Error('Live data request failed');
@@ -1485,8 +1509,15 @@ function mountPickupRadarPreview(container, options) {
       }
       const offsets = [];
       for (let i = 0; i < batchSize; i += 1) offsets.push((nextPage + i) * pageSize);
-      const pages = await Promise.all(offsets.map(fetchVenuePage));
-      for (const page of pages) {
+      const requests = offsets.map(function (offset) {
+        const request = fetchVenuePage(offset);
+        request.catch(function () {}); // a page after the last one may fail unseen
+        return request;
+      });
+      // In order, like the app: once the last page is in, the ones after it (always empty) are not
+      // waited for, and one of them failing can't fail a complete list.
+      for (const request of requests) {
+        const page = await request;
         venueRows.push.apply(venueRows, page);
         if (page.length < pageSize) {
           complete = true;
@@ -1498,11 +1529,11 @@ function mountPickupRadarPreview(container, options) {
 
     const statsRows = await statsPromise;
 
-    lastVenueRows = venueRows;
+    lastVenueRows = sortVenueRows(venueRows);
     lastStatsRows = statsRows;
-    venueStats = buildVenueStats(venueRows, statsRows);
+    venueStats = buildVenueStats(lastVenueRows, statsRows);
     // Follow the city that is now on screen.
-    if (rtWanted) connectRealtime();
+    connectRealtime();
 
     renderHomeList();
     if (!searchScreen.classList.contains('hidden')) renderSearchList();
@@ -3101,7 +3132,6 @@ function mountPickupRadarPreview(container, options) {
   let rtHeartbeat = null;
   let rtRetry = 0;
   let rtRetryTimer = null;
-  let rtWanted = false;
   let statsRefreshTimer = null;
   let statsRefreshInFlight = false;
   let statsRefreshQueued = false;
@@ -3189,7 +3219,7 @@ function mountPickupRadarPreview(container, options) {
   }
 
   function scheduleRealtimeReconnect() {
-    if (rtRetryTimer || !rtWanted || document.hidden) return;
+    if (rtRetryTimer || !isShowing()) return;
     const delay = RECONNECT_DELAYS_MS[Math.min(rtRetry, RECONNECT_DELAYS_MS.length - 1)];
     rtRetry += 1;
     rtRetryTimer = setTimeout(() => {
@@ -3199,7 +3229,7 @@ function mountPickupRadarPreview(container, options) {
   }
 
   function connectRealtime() {
-    if (!('WebSocket' in window) || !rtWanted || document.hidden) return;
+    if (!('WebSocket' in window) || !isShowing()) return;
     if (rtSocket && rtTopic === cityTopic(activeCity)) return;
     stopRealtimeSocket();
     const topic = cityTopic(activeCity);
@@ -3261,38 +3291,19 @@ function mountPickupRadarPreview(container, options) {
     };
   }
 
-  function startLiveUpdates() {
-    const begin = () => {
-      rtWanted = true;
-      connectRealtime();
-    };
-    // Connect once the preview has been on screen (the homepage preview sits below the fold).
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          observer.disconnect();
-          begin();
-        }
-      });
-      observer.observe(root);
-    } else {
-      begin();
-    }
-    // App: live only in the foreground. Close in a hidden tab, catch up on return.
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) {
-        stopRealtimeSocket();
-      } else if (rtWanted) {
-        rtRetry = 0;
-        connectRealtime();
-      }
-    });
-  }
-
-  // ---- Keep waits current (app: 30 s nowTick redraw, 120 s stats poll on Home / venue) ----
+  // ---- Live only while it can be seen (app: only in the foreground) ----
+  // With the tab hidden, or the phone scrolled out of view for ten seconds, the preview stops:
+  // no live connection, no requests, no redraws. Back in view it redraws at once and catches up.
+  // While it shows: a redraw every 30 seconds and the waits every 2 minutes, like the app.
   const REDRAW_MS = 30 * 1000;
   const STATS_POLL_MS = 120 * 1000;
-  let liveTimersStarted = false;
+  const OUT_OF_VIEW_MS = 10 * 1000;
+  let inView = false;
+  let outOfViewTimer = null;
+
+  function isShowing() {
+    return inView && !document.hidden;
+  }
 
   function liveWaitScreenShowing() {
     return !homeScreen.classList.contains('hidden') || !reportWaitScreen.classList.contains('hidden');
@@ -3301,25 +3312,48 @@ function mountPickupRadarPreview(container, options) {
   // Rebuild from the data already loaded, so a wait older than two hours stops showing
   // as live. No network request.
   function redrawWaits() {
-    if (document.hidden || !lastVenueRows || !lastStatsRows || cityLoadInFlight) return;
+    if (!isShowing() || !lastVenueRows || !lastStatsRows || cityLoadInFlight) return;
     venueStats = buildVenueStats(lastVenueRows, lastStatsRows);
     rerenderAfterLiveUpdate();
   }
 
-  function startLiveTimers() {
-    if (liveTimersStarted) return;
-    liveTimersStarted = true;
+  function showingChanged() {
+    if (!isShowing()) {
+      stopRealtimeSocket();
+      return;
+    }
+    rtRetry = 0;
+    connectRealtime();
+    // Also covers a blocked live channel.
+    redrawWaits();
+    if (Date.now() - lastStatsRefreshAt > 20000) requestStatsRefresh();
+  }
+
+  function setInView(next) {
+    clearTimeout(outOfViewTimer);
+    if (next === inView) return;
+    if (next) {
+      inView = true;
+      showingChanged();
+      return;
+    }
+    outOfViewTimer = setTimeout(() => {
+      inView = false;
+      showingChanged();
+    }, OUT_OF_VIEW_MS);
+  }
+
+  function startLiveUpdates() {
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver((entries) => setInView(entries[entries.length - 1].isIntersecting)).observe(root);
+    } else {
+      setInView(true);
+    }
+    document.addEventListener('visibilitychange', showingChanged);
     setInterval(redrawWaits, REDRAW_MS);
     setInterval(() => {
-      if (document.hidden || !rtWanted || !liveWaitScreenShowing()) return;
-      requestStatsRefresh();
+      if (isShowing() && liveWaitScreenShowing()) requestStatsRefresh();
     }, STATS_POLL_MS);
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden || !rtWanted) return;
-      // Back in the tab: redraw at once, then catch up (also covers a blocked live channel).
-      redrawWaits();
-      if (Date.now() - lastStatsRefreshAt > 20000) requestStatsRefresh();
-    });
   }
 
   // ---- Tutorial (app: OnboardingScreen, then LocationIntroScreen) ----
@@ -3802,7 +3836,6 @@ function mountPickupRadarPreview(container, options) {
         openDeepLinkVenue();
       }
       startLiveUpdates();
-      startLiveTimers();
     } catch (error) {
       console.error(error);
       loadError = "Live data isn't available right now.";

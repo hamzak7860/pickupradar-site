@@ -232,7 +232,9 @@ summary:focus-visible {
 .w-header-cta[aria-current='page'] { box-shadow: none; }
 
 .w-nav a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* big enough for every thumb (1.0.4) */
   padding: 7px 10px;
   border-radius: 999px;
   color: var(--w-mist);
@@ -999,6 +1001,9 @@ body.page-home #live-preview {
 
 .w-footer-region strong { color: var(--w-paper); font-weight: 700; }
 
+/* A link in a sentence is not recognised by its colour alone (1.0.4). */
+.w-footer-region a { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ---------- Inner pages ---------- */
 
 .w-page-hero {
@@ -1649,13 +1654,15 @@ body.w-lang-open { overflow: hidden; }
   margin: 0 14px 10px;
   min-height: 44px;
   padding: 0 14px;
-  border: 1px solid var(--w-line-2);
+  border: 1px solid #5e7488;
   border-radius: 12px;
   background: var(--w-deep);
   color: var(--w-paper);
   font: inherit;
   font-size: 16px;
 }
+
+.w-lang-search::placeholder { color: #89a0b8; opacity: 1; }
 
 .w-lang-search:focus { outline: 2px solid var(--w-signal); outline-offset: 2px; }
 

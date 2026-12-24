@@ -46,10 +46,21 @@
     return LANGS.indexOf(base) >= 0 ? base : "en";
   }
 
+  // fetch() has no time limit of its own: without one, a stalled connection leaves the button dead.
+  // The limit covers reading the answer too.
+  function fetchJson(url, init, limitMs) {
+    var stop = new AbortController();
+    var timer = setTimeout(function () { stop.abort(); }, limitMs);
+    init.signal = stop.signal;
+    return fetch(url, init)
+      .then(function (r) { return r.json().then(function (body) { return { ok: r.ok, body: body }; }); })
+      .finally(function () { clearTimeout(timer); });
+  }
+
   function loadDict(lang) {
     if (dictCache[lang]) return Promise.resolve(dictCache[lang]);
-    return fetch("/alert-i18n/" + encodeURIComponent(lang) + ".json?v=" + I18N_V, { credentials: "same-origin" })
-      .then(function (r) { if (!r.ok) throw new Error("i18n"); return r.json(); })
+    return fetchJson("/alert-i18n/" + encodeURIComponent(lang) + ".json?v=" + I18N_V, { credentials: "same-origin" }, 10000)
+      .then(function (r) { if (!r.ok) throw new Error("i18n"); return r.body; })
       .then(function (d) { dictCache[lang] = d; return d; });
   }
 
@@ -76,7 +87,8 @@
     ".prca-title{margin:0;font-size:20px;line-height:26px;font-weight:700}",
     ".prca-x{flex:none;background:transparent;border:0;color:#89A0B8;font-size:26px;line-height:22px;cursor:pointer;padding:2px 4px}",
     ".prca-label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px;color:#F5F7FA}",
-    ".prca-input,.prca-select{width:100%;box-sizing:border-box;min-height:46px;border-radius:10px;border:1px solid #2A3E52;background:#071018;color:#F5F7FA;padding:10px 12px;font:inherit;font-size:16px}",
+    ".prca-input,.prca-select{width:100%;box-sizing:border-box;min-height:46px;border-radius:10px;border:1px solid #5E7488;background:#071018;color:#F5F7FA;padding:10px 12px;font:inherit;font-size:16px}",
+    ".prca-input::placeholder{color:#89A0B8;opacity:1}",
     ".prca-input:focus,.prca-select:focus{outline:2px solid #13DB85;outline-offset:1px}",
     ".prca-choices{display:flex;gap:8px}",
     ".prca-choice{flex:1;min-height:44px;border-radius:10px;border:1px solid #2A3E52;background:#071018;color:#F5F7FA;font:inherit;font-weight:600;cursor:pointer}",
@@ -321,7 +333,7 @@
         // A person needs a moment to fill the form; wait out the rest instead of failing them.
         var wait = Math.max(0, MIN_MS - (Date.now() - started));
         setTimeout(function () {
-          fetch("https://" + SITE.project + ".supabase.co/functions/v1/city-alert-signup", {
+          fetchJson("https://" + SITE.project + ".supabase.co/functions/v1/city-alert-signup", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             credentials: "omit",
@@ -331,7 +343,10 @@
               source: mode === "request" ? "request_city" : "coming_soon", language: lang,
               consent: true, website: hp.value, elapsedMs: Date.now() - started, turnstile: token
             })
-          }).then(function (r) { return r.json().catch(function () { return { code: "error" }; }); })
+          }, 30000).then(function (r) { return r.body; })
+            // No answer, or not in time. Nothing is sent again by itself; pressing the button again is
+            // safe, the same email and city are only saved once.
+            .catch(function () { return { code: "error" }; })
             .then(function (res) {
               if (open !== state) return;
               if (res && res.ok && res.code === "saved") { success(placeName); return; }
@@ -346,11 +361,6 @@
               else show(errForm, S["form.errGeneric"]);
               token = "";
               try { if (state.widget != null && window.turnstile) window.turnstile.reset(state.widget); } catch (err) {}
-              busy = false;
-              go.disabled = false;
-            }, function () {
-              if (open !== state) return;
-              show(errForm, S["form.errGeneric"]);
               busy = false;
               go.disabled = false;
             });
