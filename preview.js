@@ -2990,8 +2990,10 @@ function mountPickupRadarPreview(container, options) {
       const dx = (event.clientX - start.x) / k;
       const dy = (event.clientY - start.y) / k;
       start = null;
+      // A drag is not a tap (with a mouse the browser would still count it as one).
+      if (Math.hypot(dx, dy) > 10) skipClick = true;
+      window.setTimeout(() => { skipClick = false; }, 400);
       if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
-      skipClick = true;
       const chips = rootFindAll('.filter-chip');
       const now = Array.prototype.findIndex.call(chips, (chip) => chip.getAttribute('data-filter') === selectedFilter);
       const rtl = window.getComputedStyle(chips[0].parentElement).direction === 'rtl';
@@ -3011,6 +3013,106 @@ function mountPickupRadarPreview(container, options) {
       if (start && start.touch && event.target.closest('.venue-card')) event.preventDefault();
     });
     area.addEventListener('dragstart', (event) => event.preventDefault());
+  })();
+
+  // Swipe back, like the app: from left to right (right to left in right-to-left languages) leaves
+  // Language, Browse cities, Search, a pickup point and the practice report. The screen follows the
+  // finger; 70 px, or a quick flick of 30 px, goes back (app: PracticeReportScreen.tsx).
+  (function setupBackSwipe() {
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+    const backButton = {
+      city: '[data-city-close]',
+      search: '[data-search-back]',
+      language: '[data-language-close]',
+      'report-wait': '[data-report-back]',
+      practice: '[data-practice-back]',
+    };
+    Object.keys(backButton).forEach((name) => {
+      const screen = rootFind('[data-screen="' + name + '"]');
+      if (!screen) return;
+      let start = null;
+      let moving = false;
+      let pressed = null;
+      let skipClick = false;
+      const settle = () => { screen.style.transition = ''; screen.style.transform = ''; };
+      // The movement to the "back" side, in the preview's own pixels.
+      const inward = (event) => {
+        const box = screen.getBoundingClientRect();
+        const k = screen.offsetWidth ? box.width / screen.offsetWidth : 1;
+        const dx = (event.clientX - start.x) / k;
+        return { back: start.rtl ? -dx : dx, dx: dx, dy: (event.clientY - start.y) / k };
+      };
+      const slideTo = (x, then) => {
+        if (reduced && reduced.matches) { then(); return; }
+        screen.style.transition = 'transform 0.16s ease-out';
+        screen.style.transform = x ? 'translateX(' + x + 'px)' : '';
+        window.setTimeout(then, 170);
+      };
+      const goBack = () => {
+        const finished = name === 'practice' && practiceState && practiceState.complete;
+        const button = rootFind(finished ? '[data-practice-continue]' : backButton[name]);
+        if (button) button.click();
+        // Back goes through the browser's history: wait until the other screen shows.
+        const clear = (tries) => {
+          if (screen.classList.contains('hidden') || tries === 0) settle();
+          else window.setTimeout(() => clear(tries - 1), 25);
+        };
+        clear(20);
+      };
+
+      screen.addEventListener('pointerdown', (event) => {
+        skipClick = false;
+        start = null;
+        moving = false;
+        pressed = { x: event.clientX, y: event.clientY };
+        if (!event.isPrimary || event.button > 0 || activeDialog) return;
+        if (event.target.closest && event.target.closest('input, textarea, select')) return;
+        start = { x: event.clientX, y: event.clientY, at: Date.now(), rtl: window.getComputedStyle(screen).direction === 'rtl' };
+      });
+      window.addEventListener('pointermove', (event) => {
+        if (!start || !event.isPrimary) return;
+        const m = inward(event);
+        if (!moving) {
+          if (Math.abs(m.dy) > 12 && Math.abs(m.dy) > Math.abs(m.dx)) { start = null; return; }
+          if (m.back < 12 || Math.abs(m.dx) < Math.abs(m.dy) * 1.5) return;
+          moving = true;
+        }
+        if (reduced && reduced.matches) return;
+        screen.style.transition = 'none';
+        screen.style.transform = 'translateX(' + (start.rtl ? -1 : 1) * Math.max(0, m.back) + 'px)';
+      });
+      window.addEventListener('pointerup', (event) => {
+        // A drag is not a tap (with a mouse the browser would still count it as one).
+        if (pressed && Math.hypot(event.clientX - pressed.x, event.clientY - pressed.y) > 10) {
+          skipClick = true;
+          window.setTimeout(() => { skipClick = false; }, 400);
+        }
+        pressed = null;
+        if (!start || !event.isPrimary) return;
+        const m = inward(event);
+        const quick = m.back / Math.max(1, Date.now() - start.at) > 0.5;
+        const side = start.rtl ? -1 : 1;
+        const wasMoving = moving;
+        start = null;
+        moving = false;
+        if (!wasMoving) return;
+        if (m.back > 70 || (quick && m.back > 30)) slideTo(side * screen.offsetWidth, goBack);
+        else slideTo(0, settle);
+      });
+      window.addEventListener('pointercancel', () => {
+        if (moving) slideTo(0, settle);
+        start = null;
+        moving = false;
+      });
+      // The finger that swiped must not also press what is under it.
+      screen.addEventListener('click', (event) => {
+        if (!skipClick || !event.isTrusted) return;
+        skipClick = false;
+        event.preventDefault();
+        event.stopPropagation();
+      }, true);
+      screen.addEventListener('dragstart', (event) => event.preventDefault());
+    });
   })();
 
   cityPillBtn.addEventListener('click', openCityPicker);

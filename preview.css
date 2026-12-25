@@ -3003,6 +3003,14 @@
 
 .hold-cancel { justify-content: center; margin-top: 8px; color: #8fd0ff; }
 
+/* Swipe back on the other screens: up and down still scrolls */
+:is([data-screen="city"], [data-screen="search"], [data-screen="language"], [data-screen="report-wait"], [data-screen="practice"]),
+:is([data-screen="city"], [data-screen="search"], [data-screen="language"], [data-screen="report-wait"], [data-screen="practice"]) *:not(input):not(textarea) {
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
 /* The location line is a button, as in the app */
 button.nearby-status-line {
   display: block;
