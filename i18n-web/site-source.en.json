@@ -216,6 +216,36 @@
       "app": "common.backToTop",
       "note": "App dictionary label. Do not translate it in the website file."
     },
+    "shared.term.example": {
+      "en": "Example",
+      "app": "onboarding.example",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.sampleRestaurant": {
+      "en": "Restaurant",
+      "app": "onboarding.sample.restaurant",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.sampleCafe": {
+      "en": "Café",
+      "app": "onboarding.sample.cafe",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.sampleStore": {
+      "en": "Store",
+      "app": "onboarding.sample.store",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.helpNextTitle": {
+      "en": "Help the next driver — they help you",
+      "app": "onboarding.slide3.title",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
+    "shared.term.helpNextBody": {
+      "en": "Report your wait in seconds. Your report helps other drivers choose better pickups — and their reports help you on your next job. You earn RadarPoints for contributing.",
+      "app": "onboarding.slide3.body",
+      "note": "App dictionary label. Do not translate it in the website file."
+    },
     "shared.ui.language": {
       "en": "Language",
       "app": "language.title",

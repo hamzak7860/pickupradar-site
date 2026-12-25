@@ -62,6 +62,12 @@
     app('shared.term.tenToFifteen', '10–15 min', 'wait.range.tenToFifteen', appLabel);
     app('shared.term.fifteenPlus', '15+ min', 'wait.range.fifteenPlus', appLabel);
     app('shared.term.backToTop', 'Back to top', 'common.backToTop', appLabel);
+    app('shared.term.example', 'Example', 'onboarding.example', appLabel);
+    app('shared.term.sampleRestaurant', 'Restaurant', 'onboarding.sample.restaurant', appLabel);
+    app('shared.term.sampleCafe', 'Café', 'onboarding.sample.cafe', appLabel);
+    app('shared.term.sampleStore', 'Store', 'onboarding.sample.store', appLabel);
+    app('shared.term.helpNextTitle', 'Help the next driver — they help you', 'onboarding.slide3.title', appLabel);
+    app('shared.term.helpNextBody', 'Report your wait in seconds. Your report helps other drivers choose better pickups — and their reports help you on your next job. You earn RadarPoints for contributing.', 'onboarding.slide3.body', appLabel);
     app('shared.ui.language', 'Language', 'language.title', 'Accessible name and dialog title for the website language button. ' + appLabel);
     app('shared.ui.close', 'Close', 'common.close', appLabel);
     app('shared.ui.search', 'Search languages', 'language.search', appLabel);
