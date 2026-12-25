@@ -134,7 +134,7 @@ const PREVIEW_MARKUP = `
                 <button type="button" class="filter-chip" data-filter="Slow" role="tab" aria-selected="false">${prIcon('hourglass', 16)}<span data-i18n="home.tab.slow">Slow</span></button>
                 <button type="button" class="filter-chip" data-filter="Saved" role="tab" aria-selected="false">${prIcon('bookmark', 16)}<span data-i18n="home.tab.saved">Saved</span></button>
               </div>
-              <p class="nearby-status-line hidden" data-location-line role="status"></p>
+              <div role="status"><button type="button" class="nearby-status-line hidden" data-location-line></button></div>
               <button type="button" class="use-location-btn hidden" data-use-location>${prIcon('location', 16)}<span data-use-location-label>Use my location to see nearby pickup points</span></button>
               <button type="button" class="search-row" data-open-search>
                 ${prIcon('search', 17)}
@@ -154,6 +154,19 @@ const PREVIEW_MARKUP = `
               <button type="button" class="help-sheet-row" data-how-it-works data-i18n="home.help.howItWorks">How it works</button>
               <a class="help-sheet-row" data-support href="support.html" data-i18n="home.help.support">Support</a>
               <button type="button" class="help-sheet-close" data-help-close data-i18n="common.close">Close</button>
+            </div>
+          </div>
+          <div class="hold-overlay hidden" data-location-sheet>
+            <div class="hold-sheet" role="dialog" aria-modal="true" aria-labelledby="locationSheetText">
+              <div class="loc-where" data-location-where aria-hidden="true">
+                <span class="loc-bar" dir="ltr"><span class="loc-spot" data-location-spot></span><span data-location-host></span></span>
+                <span class="loc-down">${prIcon('chevron', 20)}</span>
+                <span class="loc-switch">${prIcon('location', 20)}<i></i></span>
+              </div>
+              <p id="locationSheetText" class="loc-text" data-location-text></p>
+              <button type="button" class="hold-row" data-location-retry>${prIcon('location', 22)}<span data-location-retry-label></span></button>
+              <button type="button" class="hold-row" data-location-cities>${prIcon('list', 22)}<span data-i18n="city.title">Browse cities</span></button>
+              <button type="button" class="hold-cancel" data-location-cancel data-i18n="common.cancel">Cancel</button>
             </div>
           </div>
           <div class="hold-overlay hidden" data-hold-sheet>
@@ -1947,7 +1960,7 @@ function mountPickupRadarPreview(container, options) {
     if (!cityScreen.classList.contains('hidden')) renderCityList();
   }
 
-  function requestLocation() {
+  function requestLocation(whenRefused) {
     if (!HAS_LOCATION_LOGIC || locationStatus === 'finding' || locationStatus === 'granted') return;
     if (locationStatus === 'error') locationStatus = 'idle';
     locationStatus = 'finding';
@@ -1969,9 +1982,102 @@ function mountPickupRadarPreview(container, options) {
         userCoords = null;
         locationStatus = error && error.code === 1 ? 'denied' : 'error';
         refreshForLocation();
+        if (typeof whenRefused === 'function') whenRefused();
       },
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 }
     );
+  }
+
+  // App: a tap on the location line opens the phone's location settings. A website is not
+  // allowed to open the browser's settings, so: ask again where the browser still may, and
+  // otherwise show where the visitor can switch it on.
+  function locationPermission() {
+    if (!navigator.permissions || !navigator.permissions.query) return Promise.resolve('');
+    return navigator.permissions.query({ name: 'geolocation' }).then((result) => (result ? result.state : ''), () => '');
+  }
+
+  function locationPermissionChanged(state) {
+    if (state === 'granted') {
+      closeLocationSheet();
+      requestLocation();
+    } else if (state === 'prompt' && locationStatus === 'denied') {
+      closeLocationSheet();
+      locationStatus = 'idle';
+      refreshForLocation();
+    }
+  }
+
+  // Changed in the browser's settings while the page is open: carry on without a reload.
+  function watchLocationPermission() {
+    if (!HAS_LOCATION_LOGIC || !navigator.permissions || !navigator.permissions.query) return;
+    navigator.permissions.query({ name: 'geolocation' }).then((result) => {
+      if (result) result.onchange = () => locationPermissionChanged(result.state);
+    }).catch(() => {});
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden || locationStatus !== 'denied') return;
+      locationPermission().then((state) => { if (state === 'granted') locationPermissionChanged(state); });
+    });
+  }
+
+  // The button in the address bar that opens this site's settings: two sliders in Chrome, a padlock
+  // in Edge, Firefox and Samsung Internet. Safari, iPhone browsers and browsers inside other apps
+  // keep it elsewhere, so there only the text is shown.
+  function locationSpotIcon() {
+    const ua = navigator.userAgent || '';
+    if (/iPhone|iPad|iPod|FBAN|FBAV|Instagram|BytedanceWebview|musical_ly|TikTok|; wv\)|Electron/i.test(ua)) return '';
+    if (/Edg|Firefox|SamsungBrowser/.test(ua)) return '<path fill="none" stroke="currentColor" stroke-width="2" d="M7.5 10.5V8a4.5 4.5 0 0 1 9 0v2.5"/><rect x="5" y="10.5" width="14" height="10" rx="2" fill="currentColor"/>';
+    if (/Chrome\//.test(ua)) return '<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7.5h8M18.5 7.5H20M4 16.5h1.5M12 16.5h8"/><circle cx="15.2" cy="7.5" r="2.8"/><circle cx="8.8" cy="16.5" r="2.8"/></g>';
+    return '';
+  }
+
+  function openLocationSheet() {
+    const sheet = rootFind('[data-location-sheet]');
+    const icon = locationSpotIcon();
+    rootFind('[data-location-where]').classList.toggle('hidden', !icon);
+    rootFind('[data-location-spot]').innerHTML = icon ? '<svg viewBox="0 0 24 24" width="20" height="20">' + icon + '</svg>' : '';
+    rootFind('[data-location-host]').textContent = location.hostname.replace(/^www\./, '');
+    renderLocationSheet();
+    if (!sheet.classList.contains('hidden')) return;
+    sheet.classList.remove('hidden');
+    beginDialog(sheet, rootFind('[data-location-line]'));
+  }
+
+  function renderLocationSheet() {
+    const text = rootFind('[data-location-text]');
+    text.textContent = webText('location.deniedBrowser');
+    markWebLanguage(text, 'location.deniedBrowser');
+    const label = rootFind('[data-location-retry-label]');
+    label.textContent = webText('location.retryButton');
+    markWebLanguage(label, 'location.retryButton');
+  }
+
+  function closeLocationSheet() {
+    const sheet = rootFind('[data-location-sheet]');
+    if (sheet.classList.contains('hidden')) return;
+    sheet.classList.add('hidden');
+    if (activeDialog === sheet) restoreDialogFocus();
+  }
+
+  function askLocationAgain() {
+    if (locationStatus === 'finding' || locationStatus === 'granted') return;
+    locationPermission().then((state) => {
+      if (state === 'denied') {
+        if (locationStatus !== 'denied') { locationStatus = 'denied'; refreshForLocation(); }
+        openLocationSheet();
+        // Pressed again without a change: point at the place once more.
+        const where = rootFind('[data-location-where]');
+        where.classList.remove('again');
+        void where.offsetWidth;
+        where.classList.add('again');
+        return;
+      }
+      closeLocationSheet();
+      const asked = Date.now();
+      requestLocation(() => {
+        // No question was shown (blocked in the phone's settings, or an older browser).
+        if (locationStatus === 'denied' && Date.now() - asked < 700) openLocationSheet();
+      });
+    });
   }
 
   function setupLocation() {
@@ -1979,7 +2085,8 @@ function mountPickupRadarPreview(container, options) {
     // Already allowed earlier: use it straight away without a prompt.
     if (navigator.permissions && navigator.permissions.query) {
       navigator.permissions.query({ name: 'geolocation' }).then((result) => {
-        if (result && result.state === 'granted') requestLocation();
+        if (!result) return;
+        if (result.state === 'granted') requestLocation();
       }).catch(() => {});
     }
     // Otherwise the browser only asks after the visitor taps "Use my location".
@@ -2920,7 +3027,13 @@ function mountPickupRadarPreview(container, options) {
   });
 
   rootFind('[data-report-wait-btn]').addEventListener('click', openReportWaitSearch);
-  rootFind('[data-use-location]').addEventListener('click', requestLocation);
+  rootFind('[data-use-location]').addEventListener('click', askLocationAgain);
+  watchLocationPermission();
+  rootFind('[data-location-line]').addEventListener('click', askLocationAgain);
+  rootFind('[data-location-retry]').addEventListener('click', askLocationAgain);
+  rootFind('[data-location-cancel]').addEventListener('click', closeLocationSheet);
+  rootFind('[data-location-cities]').addEventListener('click', () => { closeLocationSheet(); openCityPicker(); });
+  rootFind('[data-location-sheet]').addEventListener('click', (event) => { if (event.target === event.currentTarget) closeLocationSheet(); });
   rootFindAll('[data-open-app]').forEach((button) => {
     button.addEventListener('click', function () {
       openDownloadModal(button);
@@ -3013,6 +3126,7 @@ function mountPickupRadarPreview(container, options) {
       else if (activeDialog === infoModal) closeInfoModal();
       else if (activeDialog === supportModal) closeSupportModal();
       else if (activeDialog === holdSheet) closeHoldSheet();
+      else if (activeDialog === rootFind('[data-location-sheet]')) closeLocationSheet();
       else closeHelpSheet();
       return;
     }
