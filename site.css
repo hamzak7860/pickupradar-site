@@ -121,7 +121,7 @@ summary:focus-visible {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(7, 16, 24, 0.9);
+  background: rgba(7, 16, 24, 0.96);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid transparent;
@@ -424,7 +424,7 @@ summary:focus-visible {
   grid-template-rows: 1fr 1.05fr;
   align-items: start;
   gap: 24px 0;
-  padding-inline-start: max(var(--w-gutter), calc((100vw - var(--w-max)) / 2));
+  padding-inline-start: max(var(--w-gutter), calc((100% - var(--w-max)) / 2));
   min-height: min(700px, calc(100vh - 72px));
 }
 
@@ -480,7 +480,8 @@ summary:focus-visible {
   transform: translateX(-50%);
 }
 
-.w-tag-1 { --c: var(--w-wait-1); left: 12.6%; top: 18%; }
+.w-tag-1 { --c: var(--w-wait-1); left: 12.6%; top: 18%; --half: min(50%, 11.4cqw); transform: translate(calc(-1 * var(--half)), -100%); } /* long words stay on the screen */
+.w-tag-1::after { left: var(--half); }
 .w-tag-3 { --c: var(--w-wait-3); left: 56.6%; top: 22.6%; }
 .w-tag-4 { --c: var(--w-wait-4); left: 82%; top: 34.2%; }
 
@@ -687,8 +688,12 @@ summary:focus-visible {
 .w-waits-section { padding: clamp(56px, 7vw, 104px) 0 0; }
 
 .w-waits {
+  container-type: inline-size;
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* Four equal parts of the page's width; the first and last colour run on to the edges of the screen. */
+  --w-side: max(var(--w-gutter), calc((100% - var(--w-max)) / 2));
+  --w-part: calc((100% - 2 * var(--w-side)) / 4);
+  grid-template-columns: calc(var(--w-side) + var(--w-part)) var(--w-part) var(--w-part) minmax(0, 1fr);
   margin: clamp(40px, 5vw, 72px) 0 0;
   padding: 0;
   list-style: none;
@@ -701,11 +706,11 @@ summary:focus-visible {
   justify-content: flex-end;
   gap: 8px;
   min-height: clamp(150px, 15vw, 220px);
-  padding: 22px clamp(16px, 2vw, 32px) 24px;
+  padding: 22px clamp(16px, 2vw, 28px) 24px;
   color: #0b0a05;
 }
 
-.w-wait-1 { background: var(--w-wait-1); padding-inline-start: max(var(--w-gutter), calc((100vw - var(--w-max)) / 2)); }
+.w-wait-1 { background: var(--w-wait-1); padding-inline-start: max(var(--w-gutter), calc((100cqw - var(--w-max)) / 2)); }
 .w-wait-2 { background: var(--w-wait-2); }
 .w-wait-3 { background: var(--w-wait-3); }
 .w-wait-4 { background: var(--w-wait-4); }
@@ -714,10 +719,10 @@ summary:focus-visible {
   font-family: var(--w-display);
   font-stretch: 112%;
   font-weight: 800;
-  font-size: clamp(26px, 3.1vw, 46px);
+  font-size: clamp(26px, 3.1vw, 41px);
   line-height: 1;
   letter-spacing: -0.035em;
-  white-space: nowrap;
+  text-wrap: balance;
 }
 
 .w-wait span { font-size: clamp(16px, 1.4vw, 19px); font-weight: 600; line-height: 1.25; }
@@ -731,7 +736,7 @@ summary:focus-visible {
     min-height: 74px;
     padding: 12px var(--w-gutter);
   }
-  .w-wait strong { font-size: 30px; }
+  .w-wait strong { font-size: 30px; white-space: nowrap; }
   .w-wait span { font-size: 17px; text-align: end; }
 }
 
@@ -739,12 +744,16 @@ summary:focus-visible {
 .w-see {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 418px;
-  gap: clamp(32px, 6vw, 96px);
-  align-items: center;
-  margin-top: 28px;
+  grid-template-areas: "title app" "labels app";
+  grid-template-rows: auto auto;
+  align-content: center;
+  gap: 44px clamp(32px, 6vw, 96px);
 }
 
-.w-see .w-example { order: 2; margin: 0; pointer-events: none; user-select: none; }
+.w-see > .w-h2 { grid-area: title; align-self: end; margin: 0; }
+.w-see > .w-signals { grid-area: labels; }
+
+.w-see .w-example { grid-area: app; margin: 0; pointer-events: none; user-select: none; }
 
 .w-see .preview-root {
   height: 640px;
@@ -791,8 +800,9 @@ summary:focus-visible {
 .w-signal p { margin: 6px 0 0; color: var(--w-mist); }
 
 @media (max-width: 960px) {
-  .w-see { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 22px; }
-  .w-see .w-example { order: 0; display: flex; justify-content: center; }
+  .w-see { grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "app" "labels"; grid-template-rows: none; gap: 28px; }
+  .w-see > .w-h2 { margin-bottom: -6px; }
+  .w-see .w-example { display: flex; justify-content: center; }
   .w-see .preview-root {
     flex: 0 0 auto;
     width: 418px;
@@ -904,6 +914,13 @@ summary:focus-visible {
   .w-scene { height: auto; padding: 20px; margin-bottom: 16px; }
   .w-scene-app { padding-block: 26px 20px; }
   .w-scene-app img { width: 84px; height: 84px; border-radius: 20px; }
+}
+
+@media (max-width: 380px) {
+  .w-scene { padding-inline: 14px; }
+  .w-buckets { gap: 8px; }
+  .w-bucket { gap: 6px; padding-inline: 8px; font-size: 16px; }
+  .w-bucket i { width: 12px; height: 12px; margin: 0 3px; }
 }
 
 /* ---------- Home: drivers help drivers ---------- */
