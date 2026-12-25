@@ -3011,6 +3011,9 @@
   user-select: none;
 }
 
+/* The points are their own piece of the label: keep the space before them */
+.report-rp-prompt { gap: 0.28em; }
+
 /* The location line is a button, as in the app */
 button.nearby-status-line {
   display: block;

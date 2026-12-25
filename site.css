@@ -759,12 +759,12 @@ summary:focus-visible {
 .w-see .w-example { grid-area: app; margin: 0; pointer-events: none; user-select: none; }
 
 .w-see .preview-root {
-  --preview-phone-height: 686px;
-  height: 716px;
+  --preview-phone-height: 804px;
+  height: 834px;
 }
 
-/* A whole screen: two cards and the "Report wait" bar, like the app. */
-.w-see .phone-screen { height: 686px; min-height: 686px; }
+/* A whole screen: three cards and the "Report wait" bar, like the app. */
+.w-see .phone-screen { height: 804px; min-height: 804px; }
 
 .w-example .help-btn { display: inline-flex; align-items: center; justify-content: center; }
 
@@ -811,8 +811,8 @@ summary:focus-visible {
     flex: 0 0 auto;
     width: 418px;
     max-width: 418px;
-    height: 716px;
-    margin-bottom: calc(-716px * (1 - var(--preview-fit-scale, 1)));
+    height: 834px;
+    margin-bottom: calc(-834px * (1 - var(--preview-fit-scale, 1)));
     transform: scale(var(--preview-fit-scale, 1));
     transform-origin: top center;
   }
