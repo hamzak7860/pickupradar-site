@@ -2937,3 +2937,68 @@
   font-size: 12px;
   font-weight: 800;
 }
+
+/* Home: swipe between the tabs, hold a pickup point (app: components/OptionSheet.tsx) */
+[data-screen="home"] > .app-scroll { touch-action: pan-y pinch-zoom; }
+
+[data-screen="home"] .venue-card {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.hold-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  align-items: flex-end;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.hold-overlay.hidden { display: none; }
+
+.hold-sheet {
+  width: 100%;
+  padding: 12px 16px 16px;
+  border: 1px solid #182837;
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  background: #0e1822;
+  animation: hold-up 0.22s ease-out;
+}
+
+@keyframes hold-up { from { transform: translateY(100%); } }
+
+@media (prefers-reduced-motion: reduce) { .hold-sheet { animation: none; } }
+
+.hold-title,
+.hold-area { margin: 0; padding: 0 4px; text-align: center; overflow-wrap: anywhere; }
+
+.hold-title { color: #f6faff; font-size: 22px; line-height: 28px; font-weight: 800; }
+
+.hold-area { margin: 2px 0 8px; color: #89a0b8; font-size: 15px; line-height: 20px; font-weight: 600; }
+
+.hold-row,
+.hold-cancel {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 8px;
+  border: 0;
+  border-top: 1px solid #182837;
+  background: none;
+  color: #f6faff;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: start;
+  cursor: pointer;
+}
+
+.hold-row { gap: 14px; }
+
+.hold-row svg { flex: 0 0 auto; color: #8fb5d7; }
+
+.hold-cancel { justify-content: center; margin-top: 8px; color: #8fd0ff; }

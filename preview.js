@@ -156,6 +156,15 @@ const PREVIEW_MARKUP = `
               <button type="button" class="help-sheet-close" data-help-close data-i18n="common.close">Close</button>
             </div>
           </div>
+          <div class="hold-overlay hidden" data-hold-sheet>
+            <div class="hold-sheet" role="dialog" aria-modal="true" aria-labelledby="holdSheetTitle">
+              <p id="holdSheetTitle" class="hold-title" dir="auto" data-hold-title></p>
+              <p class="hold-area" dir="auto" data-hold-area></p>
+              <button type="button" class="hold-row" data-hold-save>${prIcon('bookmark-outline', 22)}<span data-i18n="radar.name.save">Save</span></button>
+              <button type="button" class="hold-row" data-hold-share>${prIcon('share', 22)}<span data-i18n="common.share">Share</span></button>
+              <button type="button" class="hold-cancel" data-hold-cancel data-i18n="common.cancel">Cancel</button>
+            </div>
+          </div>
         </div>
         <div data-screen="language" class="screen hidden language-screen">
           <div class="language-header">
@@ -2514,9 +2523,9 @@ function mountPickupRadarPreview(container, options) {
     }
 
     const saveBtn = reportBody.querySelector('[data-save-venue]');
-    if (saveBtn) saveBtn.addEventListener('click', openDownloadModal);
+    if (saveBtn) saveBtn.addEventListener('click', () => openDownloadModal(saveBtn, 'saved.appOnly'));
     const shareBtn = reportBody.querySelector('[data-share-venue]');
-    if (shareBtn) shareBtn.addEventListener('click', options.deepLink ? shareVenue : openDownloadModal);
+    if (shareBtn) shareBtn.addEventListener('click', options.deepLink ? () => shareVenue(currentReportVenue) : openDownloadModal);
 
     const changeBtn = reportBody.querySelector('[data-report-change]');
     if (changeBtn) {
@@ -2791,6 +2800,112 @@ function mountPickupRadarPreview(container, options) {
     });
   });
 
+  // --- Touch, like the app's Home screen (app 1.0.3): swipe sideways for the next tab, hold a
+  // pickup point for Save and Share. Same numbers as the app: 50 px, 1.5 times more sideways than
+  // up or down, no jump from the last tab to the first, mirrored in right-to-left languages; 0.8 s.
+  const holdSheet = rootFind('[data-hold-sheet]');
+  let heldVenue = null;
+  let fingerStillDown = false;
+
+  function openHoldSheet(card) {
+    const venue = venueStats.find((item) => item.id === card.getAttribute('data-venue-id'));
+    if (!venue) return;
+    loadVenuePageIds(); // for the shared link, as when a pickup point is opened
+    heldVenue = venue;
+    const text = (selector) => { const el = card.querySelector(selector); return el ? el.textContent : ''; };
+    rootFind('[data-hold-title]').textContent = text('.venue-name');
+    rootFind('[data-hold-area]').textContent = text('.venue-area');
+    holdSheet.classList.remove('hidden');
+    if (navigator.vibrate) { try { navigator.vibrate(10); } catch (error) { /* not allowed: no matter */ } }
+    beginDialog(holdSheet, card);
+  }
+
+  function closeHoldSheet() {
+    holdSheet.classList.add('hidden');
+    if (activeDialog === holdSheet) restoreDialogFocus();
+  }
+
+  // Letting go after holding must not press anything in the sheet that has just opened.
+  holdSheet.addEventListener('click', (event) => {
+    if (!fingerStillDown) return;
+    event.preventDefault();
+    event.stopPropagation();
+  }, true);
+  holdSheet.addEventListener('pointerdown', () => { fingerStillDown = false; }, true);
+  const fingerUp = () => { if (fingerStillDown) window.setTimeout(() => { fingerStillDown = false; }, 60); };
+  window.addEventListener('pointerup', fingerUp);
+  window.addEventListener('pointercancel', fingerUp);
+  rootFind('[data-hold-cancel]').addEventListener('click', closeHoldSheet);
+  holdSheet.addEventListener('click', (event) => { if (event.target === holdSheet) closeHoldSheet(); });
+  rootFind('[data-hold-save]').addEventListener('click', () => {
+    closeHoldSheet();
+    openDownloadModal(null, 'saved.appOnly');
+  });
+  rootFind('[data-hold-share]').addEventListener('click', () => {
+    const venue = heldVenue;
+    closeHoldSheet();
+    if (options.deepLink) shareVenue(venue);
+    else openDownloadModal();
+  });
+
+  (function setupHomeTouch() {
+    const area = homeScreen.querySelector('.app-scroll');
+    if (!area) return;
+    let start = null;
+    let holdTimer = null;
+    let skipClick = false;
+    const stopHold = () => { window.clearTimeout(holdTimer); holdTimer = null; };
+    const scale = () => { const box = area.getBoundingClientRect(); return area.offsetWidth ? box.width / area.offsetWidth : 1; };
+
+    area.addEventListener('pointerdown', (event) => {
+      skipClick = false;
+      stopHold();
+      start = null;
+      if (!event.isPrimary || event.button > 0) return;
+      start = { x: event.clientX, y: event.clientY, touch: event.pointerType !== 'mouse' };
+      const card = event.target.closest ? event.target.closest('.venue-card') : null;
+      if (!card) return;
+      holdTimer = window.setTimeout(() => {
+        holdTimer = null;
+        start = null;
+        skipClick = true;
+        fingerStillDown = true;
+        openHoldSheet(card);
+      }, 800);
+    });
+    area.addEventListener('pointermove', (event) => {
+      if (start && Math.hypot(event.clientX - start.x, event.clientY - start.y) > 10) stopHold();
+    });
+    window.addEventListener('pointerup', (event) => {
+      stopHold();
+      if (!start) return;
+      const k = scale();
+      const dx = (event.clientX - start.x) / k;
+      const dy = (event.clientY - start.y) / k;
+      start = null;
+      if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      skipClick = true;
+      const chips = rootFindAll('.filter-chip');
+      const now = Array.prototype.findIndex.call(chips, (chip) => chip.getAttribute('data-filter') === selectedFilter);
+      const rtl = window.getComputedStyle(chips[0].parentElement).direction === 'rtl';
+      const next = chips[now + ((rtl ? dx > 0 : dx < 0) ? 1 : -1)];
+      if (now >= 0 && next) next.click();
+    });
+    area.addEventListener('pointercancel', () => { stopHold(); start = null; });
+    // The finger that held or swiped must not also open the card under it.
+    area.addEventListener('click', (event) => {
+      if (!skipClick || !event.isTrusted) return;
+      skipClick = false;
+      event.preventDefault();
+      event.stopPropagation();
+    }, true);
+    // A held finger opens our sheet, not the browser's own menu.
+    area.addEventListener('contextmenu', (event) => {
+      if (start && start.touch && event.target.closest('.venue-card')) event.preventDefault();
+    });
+    area.addEventListener('dragstart', (event) => event.preventDefault());
+  })();
+
   cityPillBtn.addEventListener('click', openCityPicker);
   rootFind('[data-city-close]').addEventListener('click', previewBack);
   citySearchInput.addEventListener('input', renderCityList);
@@ -2897,6 +3012,7 @@ function mountPickupRadarPreview(container, options) {
       if (activeDialog === downloadModal) closeDownloadModal();
       else if (activeDialog === infoModal) closeInfoModal();
       else if (activeDialog === supportModal) closeSupportModal();
+      else if (activeDialog === holdSheet) closeHoldSheet();
       else closeHelpSheet();
       return;
     }
@@ -3779,8 +3895,7 @@ function mountPickupRadarPreview(container, options) {
   }
 
   // Read-only: sharing never sends a report, changes data or asks for location.
-  function shareVenue() {
-    const venue = currentReportVenue;
+  function shareVenue(venue) {
     if (!venue) return;
     const text = venueShareMessage(venue);
     if (navigator.share) {
