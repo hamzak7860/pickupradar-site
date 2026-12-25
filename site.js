@@ -1216,6 +1216,31 @@
     else document.body.insertBefore(bar, document.body.firstChild);
   })();
 
+  // Home, step 3: choose a wait, as in the app. The list in step 2 then shows it.
+  (function setupWaitChoice() {
+    var group = document.querySelector('.w-buckets');
+    if (!group) return;
+    var shown = document.querySelector('[data-wait-shown]');
+    var points = document.querySelector('.w-rp');
+    group.addEventListener('click', function (event) {
+      var chosen = event.target.closest ? event.target.closest('.w-bucket') : null;
+      if (!chosen) return;
+      var all = group.querySelectorAll('.w-bucket');
+      for (var i = 0; i < all.length; i += 1) all[i].setAttribute('aria-pressed', all[i] === chosen ? 'true' : 'false');
+      var label = chosen.querySelector('[data-site-i18n]');
+      if (shown && label) {
+        shown.setAttribute('data-site-i18n', label.getAttribute('data-site-i18n'));
+        shown.textContent = label.textContent;
+        shown.style.setProperty('--c', chosen.style.getPropertyValue('--c'));
+      }
+      if (points) {
+        points.classList.remove('w-pop');
+        void points.offsetWidth;
+        points.classList.add('w-pop');
+      }
+    });
+  })();
+
   var savedLanguage = readSaved();
   var initialLanguage = savedLanguage || detectBrowser() || 'en';
   if (initialLanguage === 'en') applyLanguage('en', { persist: false, notify: false });
