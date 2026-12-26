@@ -1252,6 +1252,7 @@
       if (isOff() || !/(^|\.)pickupradar\.(com|co\.uk)$/.test(location.hostname)) return;
       var from = '';
       try { from = new URLSearchParams(location.search).get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : ''); } catch (error) { from = ''; }
+      if (from && (!/^[a-z0-9.-]{1,60}$/i.test(from) || /(?:^|\.)\d{1,3}(?:\.\d{1,3}){3}\.?$/.test(from))) from = 'Other';
       var own = from.replace(/^www\./, '') === location.hostname.replace(/^www\./, '');
       var body = JSON.stringify({
         p: document.querySelector('[data-site-i18n^="notfound."]') ? '/404' : location.pathname.toLowerCase().replace(/\.html$/, '').replace(/\/index$/, '/').slice(0, 60) || '/',
