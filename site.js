@@ -1241,6 +1241,58 @@
     });
   })();
 
+  // Our own visit counter (no cookie, no IP address stored). What it keeps: privacy page, "Website statistics".
+  (function countVisits() {
+    var COUNTER = 'https://pickupradar-visits.pages.dev/api/visit';
+    var OFF_KEY = 'pickupradar_visits_off';
+    function isOff() {
+      try { return window.localStorage.getItem(OFF_KEY) === '1'; } catch (error) { return false; }
+    }
+    function send(kind, inside) {
+      if (isOff() || !/(^|\.)pickupradar\.(com|co\.uk)$/.test(location.hostname)) return;
+      var from = '';
+      try { from = new URLSearchParams(location.search).get('utm_source') || (document.referrer ? new URL(document.referrer).hostname : ''); } catch (error) { from = ''; }
+      var own = from.replace(/^www\./, '') === location.hostname.replace(/^www\./, '');
+      var body = JSON.stringify({
+        p: document.querySelector('[data-site-i18n^="notfound."]') ? '/404' : location.pathname.toLowerCase().replace(/\.html$/, '').replace(/\/index$/, '/').slice(0, 60) || '/',
+        k: kind, r: own ? '' : from.slice(0, 60), i: own || inside ? 1 : 0, l: document.documentElement.lang || ''
+      });
+      try {
+        if (navigator.sendBeacon && navigator.sendBeacon(COUNTER, body)) return;
+        fetch(COUNTER, { method: 'POST', mode: 'no-cors', keepalive: true, body: body }).catch(function () {});
+      } catch (error) { /* not counted */ }
+    }
+    var counted = false;
+    function countPage() {
+      if (counted || document.visibilityState !== 'visible') return;
+      counted = true;
+      send('page', false);
+    }
+    // A second later, so that the page comes first and a page opened by mistake is not a visit.
+    function soon() { window.setTimeout(countPage, 1000); }
+    if (document.readyState === 'complete') soon(); else window.addEventListener('load', soon);
+    document.addEventListener('visibilitychange', soon);
+    document.addEventListener('click', function (event) {
+      var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+      if (!link) return;
+      if (/^https:\/\/(apps|itunes)\.apple\.com\//.test(link.href)) send('ios', true);
+      else if (/^https:\/\/play\.google\.com\/store\//.test(link.href)) send('android', true);
+    }, true);
+    var button = document.querySelector('[data-visits-off]');
+    if (!button) return;
+    var note = document.querySelector('[data-visits-note]');
+    function show() {
+      button.textContent = isOff() ? 'Count my visits again' : 'Don\u2019t count my visits';
+      if (note) note.textContent = isOff() ? 'Your visits are not counted in this browser.' : 'Your visits are counted in this browser.';
+    }
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      try { if (isOff()) window.localStorage.removeItem(OFF_KEY); else window.localStorage.setItem(OFF_KEY, '1'); } catch (error) { /* storage is blocked */ }
+      show();
+    });
+    show();
+  })();
+
   var savedLanguage = readSaved();
   var initialLanguage = savedLanguage || detectBrowser() || 'en';
   if (initialLanguage === 'en') applyLanguage('en', { persist: false, notify: false });

@@ -60,7 +60,7 @@
       </nav>
       <article class="w-doc">
         <h1 class="w-display w-display-page" data-site-i18n="legal.privacyPolicy">Privacy Policy</h1>
-        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-12-12">12 December 2026</time></div>
+        <div class="updated" data-site-i18n="legal.updated">Last updated: <time data-site-slot="date" data-site-date datetime="2026-12-26">26 December 2026</time></div>
         <p class="w-legal-note" data-site-translated-only hidden data-site-i18n="privacy.notice">The summary and section headings are translated. The full privacy policy is in English, which is the official version.</p>
 
         <section>
@@ -170,7 +170,17 @@
         <p lang="en" dir="ltr"><strong>This website.</strong> The live preview on pickupradar.co.uk loads public venue information from our database in your browser and
         remembers the city you selected in your browser&rsquo;s storage. If you allow your browser to share your location, the live preview uses it
         only inside your browser to sort pickup points and show distances. It is never sent to PickupRadar and the website does not save it. Apart from the
-        early-access page described above, the website does not use cookies. It does not use analytics, and you cannot submit reports through it.</p>
+        early-access page described above, the website does not use cookies. You cannot submit reports through it.</p>
+        <p lang="en" dir="ltr" id="website-statistics"><strong>Website statistics.</strong> We count visits to our websites with our own counter, to see which pages
+        are useful and how people find us, and to improve the websites. When you open a page, or tap an app store button, we record the time, the
+        page, the website or app you came from (for example Instagram), your approximate country, region and city, the kind of device (for example
+        iPhone) and the language of the page. The country, region and city are worked out from your IP address, so they are only a rough guide.
+        We do not store your IP address. To count each visitor once a day, we mix the IP address and browser type with a random value that changes
+        every day and keep only the scrambled result. The random value is deleted within two days, so we cannot recognise you on another day.
+        We use these statistics only to understand and improve our websites. We do not use them for advertising, and we do not combine them with
+        anything from the app.</p>
+        <p lang="en" dir="ltr"><span data-visits-note>You can ask us not to count your visits.</span> <button type="button" data-visits-off hidden style="min-height:44px;margin:6px 0;padding:8px 16px;border:1px solid currentColor;border-radius:10px;background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer">Don&rsquo;t count my visits</button><br>
+        Your choice is remembered in this browser&rsquo;s storage, separately for each of our websites.</p>
         </section>
 
         <section>
@@ -192,7 +202,7 @@
         <li><strong>Legitimate interests</strong>: running a useful and reliable pickup-information service for drivers, keeping reports accurate
         (including using your location, if you have allowed the app to access it, to sort nearby pickup points, detect your city and check
         that live reports are made at the venue, and the location checks saved with wait reports), preventing abuse, running RadarPoints, the leaderboard, referrals and
-        in-app messages, and responding to support requests;</li>
+        in-app messages, counting visits to our websites, and responding to support requests;</li>
         <li><strong>Providing the service you asked for</strong>: your optional email account;</li>
         <li><strong>Consent</strong>: usage statistics (only if you allow them in the app), city launch alerts, early-access emails and the optional email updates you choose on the early-access form. You can
         withdraw it at any time: in the app for usage statistics, in the app or with the cancel link in our emails for city launch alerts, with the unsubscribe link in our emails, or by emailing us;</li>
@@ -209,7 +219,9 @@
         <li><strong>Supabase</strong>: our database, sign-in and server functions. Our database is hosted in London, UK.</li>
         <li><strong>Resend</strong>: sends sign-in code emails and city launch alert emails.</li>
         <li><strong>Cloudflare</strong>: runs the Turnstile security check on our website&rsquo;s city alert form. It receives technical information
-        from your browser to tell people from automated programs, and handles it under its own privacy terms.</li>
+        from your browser to tell people from automated programs, and handles it under its own privacy terms. Cloudflare also runs our visit counter:
+        it receives your IP address and browser type when you open a page, works out the approximate country, region and city, and passes the visit
+        to our database.</li>
         <li><strong>Google</strong>: when you search for a venue to suggest, the text you type and, if available, your location (to show nearby
         results first) are sent through our server to Google Places. We don&rsquo;t store them in our database; Google handles them under its
         own privacy terms.</li>
@@ -227,7 +239,7 @@
         <h2 id="international-transfers" data-site-i18n="privacy.h.transfers">International transfers</h2>
         <p lang="en" dir="ltr">Some of our service providers are based in the United States or may process data outside the UK. Supabase and Resend process personal data for us under
         data processing terms that include the European Commission&rsquo;s Standard Contractual Clauses together with the UK Addendum issued by the
-        Information Commissioner. Google (for venue searches), Cloudflare (for the website security check) and GitHub (for website hosting) handle data under their own privacy terms. Contact us
+        Information Commissioner. Google (for venue searches), Cloudflare (for the website security check and visit counter) and GitHub (for website hosting) handle data under their own privacy terms. Contact us
         if you would like more information.</p>
         <p lang="en" dir="ltr">EmailOctopus stores early-access sign-ups in the European Union, which UK law treats as providing adequate protection for personal
         data. Google may process reCAPTCHA information in the United States and other countries.</p>
@@ -243,6 +255,7 @@
         The app details (phone type, app version, language and selected city) are kept only while you allow usage statistics. Everything is
         deleted straight away when you switch usage statistics off or delete your Radar profile or account. The note that you switched them
         off is kept until you delete your Radar profile or account.</li>
+        <li><strong>Website statistics</strong>: 13 months. The random value used to count a visitor once a day is deleted within two days.</li>
         <li><strong>Reports (including the location checks saved with wait reports), tags, notes and venue suggestions</strong>: kept to provide venue history and statistics. We do not currently delete them
         after a fixed period. When you delete your profile or account, we replace the device ID on the records linked to your profile with a
         random value and erase the notes on your problem reports and suggestions. The remaining records are de-identified rather than fully
@@ -366,6 +379,6 @@
   </footer>
 
   <script src="pickupradar-logic.js?v=c096956"></script>
-  <script src="/site.js?v=20261225i"></script>
+  <script src="/site.js?v=20261226a"></script>
 </body>
 </html>
