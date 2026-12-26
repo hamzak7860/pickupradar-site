@@ -26,3 +26,12 @@ test('a late page or error from an earlier city cannot replace the selected city
     assert.equal(cityLoadInFlight,false);
   }
 });
+test('scheduled refresh stops when the preview is hidden', async () => {
+  let statsRefreshTimer, statsRefreshInFlight=false, statsRefreshQueued=false, cityLoadInFlight=false;
+  let lastStatsRefreshAt, lastVenueRows=[], lastStatsRows, venueStats, calls=0;
+  const activeCity='Chicago', cityLoadGeneration=1, isShowing=()=>false, rerenderAfterLiveUpdate=()=>{};
+  const fetchStatsRows=async()=>{calls++;return [];}, buildVenueStats=()=>[];
+  const run = eval(section('async function runStatsRefresh','function rerenderAfterLiveUpdate')+';runStatsRefresh');
+  await run();
+  assert.equal(calls,0);
+});

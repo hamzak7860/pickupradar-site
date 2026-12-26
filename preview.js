@@ -3481,7 +3481,7 @@ function mountPickupRadarPreview(container, options) {
   }
 
   function requestStatsRefresh() {
-    if (statsRefreshTimer) return;
+    if (!isShowing() || !lastVenueRows || statsRefreshTimer) return;
     const jitter = STATS_DELAY_MIN_MS + Math.floor(Math.random() * (STATS_DELAY_MAX_MS - STATS_DELAY_MIN_MS + 1));
     const wait = Math.max(jitter, lastStatsRefreshAt + STATS_MIN_REFRESH_MS - Date.now());
     statsRefreshTimer = setTimeout(runStatsRefresh, wait);
@@ -3489,6 +3489,7 @@ function mountPickupRadarPreview(container, options) {
 
   async function runStatsRefresh() {
     statsRefreshTimer = null;
+    if (!isShowing()) return;
     if (statsRefreshInFlight || cityLoadInFlight || !lastVenueRows) {
       statsRefreshQueued = true;
       if (!statsRefreshInFlight) setTimeout(() => { if (statsRefreshQueued) { statsRefreshQueued = false; requestStatsRefresh(); } }, 1000);
@@ -3500,7 +3501,7 @@ function mountPickupRadarPreview(container, options) {
     try {
       const generation = cityLoadGeneration;
       const rows = await fetchStatsRows(city);
-      if (generation !== cityLoadGeneration) return;
+      if (!isShowing() || generation !== cityLoadGeneration) return;
       if (city !== activeCity || !lastVenueRows) return;
       lastStatsRows = rows;
       venueStats = buildVenueStats(lastVenueRows, rows);
@@ -3661,6 +3662,9 @@ function mountPickupRadarPreview(container, options) {
 
   function showingChanged() {
     if (!isShowing()) {
+      clearTimeout(statsRefreshTimer);
+      statsRefreshTimer = null;
+      statsRefreshQueued = false;
       stopRealtimeSocket();
       return;
     }
