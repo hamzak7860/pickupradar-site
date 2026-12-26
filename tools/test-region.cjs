@@ -3,7 +3,7 @@
 const fs = require('fs'); const vm = require('vm');
 const src = fs.readFileSync(process.argv[2], 'utf8').replace(/\r\n/g, '\n');
 const SITE = process.argv[3];
-const start = src.indexOf('  // Regional websites:'); const end = src.indexOf('  var savedLanguage = readSaved();');
+const start = src.indexOf('  // Regional websites:'); const end = src.indexOf('  // Our own visit counter', start);
 if (start < 0 || end < 0) throw new Error('region block not found');
 const block = src.slice(start, end);
 let pass = 0, fail = 0;
