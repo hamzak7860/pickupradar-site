@@ -840,6 +840,7 @@ function mountPickupRadarPreview(container, options) {
   let lastVenueRows = null;
   let lastStatsRows = null;
   let cityLoadInFlight = false;
+  let cityLoadGeneration = 0;
   let lastStatsRefreshAt = 0;
   // Tutorial (app.html only): true while the tutorial or the location screen is showing.
   let onboardingActive = false;
@@ -1480,15 +1481,20 @@ function mountPickupRadarPreview(container, options) {
   }
 
   async function loadCityData(city) {
+    const generation = ++cityLoadGeneration;
     cityLoadInFlight = true;
+    lastVenueRows = lastStatsRows = null;
+    venueStats = [];
     try {
-      await loadCityDataNow(city);
+      await loadCityDataNow(city, generation);
+    } catch (error) {
+      if (generation === cityLoadGeneration) throw error;
     } finally {
-      cityLoadInFlight = false;
+      if (generation === cityLoadGeneration) cityLoadInFlight = false;
     }
   }
 
-  async function loadCityDataNow(city) {
+  async function loadCityDataNow(city, generation) {
     loadError = null;
     homeBody.innerHTML = '<div class="state-box"><strong>' + escapeHtml(t('startup.loading.title', 'Loading PickupRadar')) + '</strong><span>' +
       escapeHtml(t('startup.loading.body', 'Syncing live pickup points…')) + '</span></div>';
@@ -1540,6 +1546,7 @@ function mountPickupRadarPreview(container, options) {
       // waited for, and one of them failing can't fail a complete list.
       for (const request of requests) {
         const page = await request;
+        if (generation !== cityLoadGeneration) return;
         venueRows.push.apply(venueRows, page);
         if (page.length < pageSize) {
           complete = true;
@@ -1550,6 +1557,7 @@ function mountPickupRadarPreview(container, options) {
     }
 
     const statsRows = await statsPromise;
+    if (generation !== cityLoadGeneration) return;
 
     lastVenueRows = sortVenueRows(venueRows);
     lastStatsRows = statsRows;
@@ -3490,7 +3498,9 @@ function mountPickupRadarPreview(container, options) {
     lastStatsRefreshAt = Date.now();
     const city = activeCity;
     try {
+      const generation = cityLoadGeneration;
       const rows = await fetchStatsRows(city);
+      if (generation !== cityLoadGeneration) return;
       if (city !== activeCity || !lastVenueRows) return;
       lastStatsRows = rows;
       venueStats = buildVenueStats(lastVenueRows, rows);
